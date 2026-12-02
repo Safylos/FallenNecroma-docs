@@ -37,3 +37,15 @@ Les comptes rendus conservent leur date et leurs anciens chemins. L’état V27 
 - Organisation actuelle des assets
 
 Organisation documentaire du 23 octobre 2026 · État du projet V27.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Mains adaptées sur la tenue Originale · 4 novembre 2026
+
+Les deux mains Hunyuan sont intégrées à la tenue Originale et au modèle de démarrage du joueur. Les cinq doigts sont articulés, les poignets raccordés et la couleur des gants reste personnalisable. Le squelette de 65 os, les 52 morphs et les sockets sont conservés.
+
+Le modèle retenu est SKM_Avatar_Originale_Mains ; les sources finales sont dans SourceArt/Ateliers_Codex/atelier-03/ControleMains. Le réimport indépendant et la recharge dans Unreal sont vérifiés. Les autres tenues conservent leur propre géométrie.
+
+Preuves et retour : rapport local des mains.

@@ -1,3 +1,17 @@
+Pourquoi un recrutement peut être refusé
+
+Approche d’une créature recrutable vaincue et vise le cadavre dont le panneau est sélectionné. R demande le pacte. En réseau, le jeu vérifie notamment le propriétaire de l’élimination, la distance, la visibilité, les 25 points de mana et la capacité de la collection. Le panneau peut donc être visible avant que tu sois assez près pour agir. Pour l’aigle des forts, le pacte a été refusé à un peu plus de 4,50 m entre les centres des personnages lors des essais de novembre.
+
+Le réglage temporaire du projet, toujours présent au 2 décembre, fixe à 100 % la chance de réussite d’une tentative autorisée. La valeur de référence de 50 % indiquée dans les anciennes règles correspond au réglage sans cette dérogation. Avec les trois places d’équipe et les vingt places de réserve occupées, la tentative est refusée avant la dépense de mana.
+
+Rappel, KO et suppression
+
+T rappelle les alliés en gardant leurs places. Y redéploie les membres vivants de l’équipe. Une ombre KO occupe toujours sa case. Pour la retrouver en état de combattre, entre à pied sur ta propre plaque de réapparition. Toute la collection récupère ses PV, réserve comprise. Une ombre rappelée ou en réserve conserve sa place après le soin. Quitte la plaque puis reviens dessus pour déclencher un nouveau soin.
+
+La suppression demande une confirmation, individuelle ou après sélection multiple. La confirmer efface aussi le niveau et l’expérience des ombres choisies. Pour libérer un emplacement d’équipe tout en gardant l’allié, utilise le transfert en réserve. Reconnaître les sept espèces sur leurs cartes · Ce que conserve la reprise
+
+Consulter les fiches des sept espèces recrutables et des cinq autres espèces de la galerie.
+
 Soigner et retrouver ses compagnons
 
 Le loup, l’ours, l’aigle, le tigre, la murène, le corbeau et la mouette disposent d’une forme ombrale. Après une mort naturelle, R lance la tentative de recrutement pour 25 points de mana. Dès l’apparition du portail, le joueur peut de nouveau bouger pendant que la créature termine son rituel. Les trois places d’équipe occupées, la recrue rejoint la réserve, qui comporte vingt places.
@@ -257,3 +271,113 @@ Les niveaux, PV, statistiques et l’ours KO des captures sont des données de t
 16 contrôles du comparatif local du socle · 19 contrôles natifs V25h · Import du socle et anciens assets préservés · Provenance du nouveau socle · 10 contrôles des commandes superposées V25g
 
 Activation finale V25h vérifiée · Préférences solo et collection préservées
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Collection et transitions réseau · V35
+
+24 octobre 2026 · V35 en préparation et validation locale. Cette section décrit les changements présents dans les sources et les raccords à vérifier. Elle ne constitue pas un bilan de tests réussi. Les sections V34 et antérieures conservent leurs résultats datés ; elles ne prouvent pas le fonctionnement de V35 à huit joueurs.
+
+Le socle reste une collection personnelle de 3 ombres dans l’équipe + 20 en réserve, avec clic droit, glisser-déposer, statistiques et suppression confirmée. Un KO garde sa vignette, ses PV à zéro et sa progression. Le voile rouge discret s’ajoute au fond bleu ; il ne remplace pas le portrait.
+
+Le port réseau prépare une chronologie serveur du recrutement de 6,2 s : apparition ombrale à 1,1 s, dissolution du cadavre naturel jusqu’à 1,85 s et masquage à 1,90 s. Le cadavre est une copie visuelle locale ; un joueur arrivé après la mort rejoint la phase courante sans inventer une ancienne pose. Les flèches incrustées suivent le masque du cadavre puis sont retirées par le serveur.
+
+Le rappel T et l’arrivée en réserve utilisent l’absorption de 1,65 s. Le serveur termine ensuite le transfert de la fiche ; Y reçu pendant un rappel est mis en attente. La notification de la quatrième recrue arrive après son rangement. Les états temporaires sont à contrôler lors des voyages, déconnexions et sauvegardes.
+
+La palette ombrale et la pose sont préparées avant de rendre l’allié visible ; les réserves restaurées utilisent un spawn différé. Les essais réseau hôte / invité restent à consigner. Les captures et durées validées plus bas appartiennent aux campagnes solo indiquées.
+
+Matrice des vérifications solo / multijoueur V35 · Conditions et preuves à compléter.
+
+Cadavre et flèches pendant le recrutement · solo V32
+
+Après un recrutement réussi en solo, le cadavre naturel du loup, de l’ours ou de l’aigle se dissout jusqu’à 1,85 s, puis son corps est masqué à 1,90 s. Les flèches qui y sont incrustées suivent les mêmes masques de disparition. La durée totale du rituel reste de 6,2 s et le repère de son proxy à 1,1 s est conservé ; le coût et les chances de recrutement ne sont pas modifiés.
+
+Cette disparition du cadavre naturel est distincte du rappel manuel T et de l’arrivée d’une nouvelle ombre en réserve, qui conservent leur absorption spectrale sur 1,65 s. Un échec de recrutement laisse le cadavre ; les présentations V31 et leurs captures ci-dessous restent des références historiques.
+
+Ces nouveautés V32 concernent uniquement le solo. Aucun port de ces mouvements, impacts ou masques de disparition vers le multijoueur n’est annoncé. La protection des forts en réseau reste le correctif distinct déjà documenté.
+
+Campagnes V32 terminées le 24 octobre 2026 : les six rapports de tests locaux et les trois tests natifs sont réussis ; les captures ont été inspectées. Cette validation solo ne constitue ni un benchmark global de FPS ni une approbation du ressenti en partie libre. Les rapports V29 et V31 conservés plus bas restent des résultats historiques distincts.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.
+
+Rappeler et invoquer · solo V31
+
+Sous les alliés, les commandes T · Rappeler et Y · Invoquer apparaissent dans deux cases compactes alignées sur les portraits. Fond bleu nuit, filet doré discret, touche dans un badge distinct et texte clair reprennent le style de la gestion des ombres. Ce sont des repères clavier.
+
+[Image : Deux encadrés T Rappeler et Y Invoquer sous les trois cartes alliées] Images/Actuel/Commandes_Allies_V31.jpg
+
+Capture native 1 280 × 720 avec trois alliés préparés dans une session de test. Le même affichage a aussi été vérifié en 960 × 540.
+
+En solo, le rappel manuel avec T reprend la dissolution spectrale de l’arrivée en réserve : fragments et filaments convergent vers le joueur pendant environ 1,65 s. Les alliés conservent leurs places d’équipe, leurs identifiants, leurs niveaux, leurs PV et leur taille ; ils n’occupent pas les vingt cases de réserve. Les fiches KO restent conservées. Y invoque de nouveau les alliés rappelés. Un Y pressé pendant la dissolution attend la fin de l’effet ; si I est aussi demandé, l’invocation en attente passe d’abord, puis le menu peut s’ouvrir à la fin de la transition. Aucun message « rejoint la réserve » n’est affiché pour un simple rappel.
+
+Vérification V31e : 110 contrôles réussis. Le banc solo utilise les entrées réelles T, Y et I, les trois espèces et un véritable rechargement de carte. Il vérifie notamment les doubles appuis T, la conservation des fiches et des échelles, Y demandé pendant l’effet, l’attente du menu, les fiches KO, l’interruption à la mort du joueur et la reprise après changement de monde sans réinvocation spontanée. La collection, les états KO et le cas de mort ont été préparés par le banc : ce ne sont pas tous des scénarios de combat libre. Les sauvegardes de test ont été restaurées après la fermeture complète de la partie.
+
+Le rappel animé V31 et la disparition du cadavre ci-dessous concernent uniquement le solo. Le menu de collection commun au solo et au multijoueur reste décrit plus bas. Les captures V30 montrent le transfert d’une nouvelle recrue vers la réserve ; elles illustrent l’effet réutilisé, mais ne sont pas des captures du rappel T. Résultats et conditions des essais V31.
+
+Historique · disparition du cadavre avant l’invocation V31
+
+Après un recrutement réussi, le corps naturel se dissout progressivement avec un fin bord cyan irrégulier. Une brume basse accompagne sa disparition et fait le raccord avec l’apparition de l’allié spectral. Le loup, l’ours et l’aigle gardent leurs textures naturelles, légèrement assombries, sur les fragments encore visibles.
+
+La dissolution commence après le résultat du recrutement et se termine avant le masquage prévu par le rituel. En cas d’échec, le cadavre reste visible. Les chances de réussite, le coût en mana et les temps du rituel restent inchangés. Si l’équipe est pleine, le transfert spectral vers la réserve intervient ensuite, après l’invocation, selon le fonctionnement V30.
+
+Des variantes dédiées et des instances temporaires pilotent la transition ; les textures sont partagées et les matériaux d’origine restent conservés. Le contrôle d’installation a retrouvé les mêmes empreintes pour les 52 fichiers sources surveillés. Le dossier des nouveaux matériaux est inclus dans les ressources à empaqueter, car ils sont chargés par nom ; aucun nouvel exécutable distribuable n’a été créé ni vérifié.
+
+Vérifications fonctionnelles : 123 contrôles ont réussi avec le module V31a dans une partie solo isolée : vraies fonctions de mort et de recrutement des trois espèces, nouvelle recrue dirigée vers la réserve après le rituel, échec imposé conservant le cadavre et interruption de l’effet. Les espèces, les places de collection et le résultat des tentatives ont été préparés par le banc ; cela ne mesure pas les probabilités de recrutement en partie libre. Les sauvegardes de test ont été restaurées après la fermeture complète de la partie. Rapport consolidé et limites des essais V31.
+
+Le corps naturel avant et pendant la dissolution
+
+Ces images natives sont copiées sans retouche depuis la carte Base en session isolée. La caméra était temporaire, le temps ralenti à ×0,35 et le recrutement forcé à réussir pour photographier les étapes : ce ne sont pas des captures d’une partie libre. La campagne visuelle V31a a réussi 66 contrôles. L’ours a ensuite été photographié de nouveau avec V31d après stabilisation au sol avant sa mort : cette reprise distincte a réussi 26 contrôles. Les images de loup et d’aigle proviennent de la première campagne, celles de l’ours de cette reprise ; les anciens clichés d’ours mal positionné sont exclus. L’interface visible date de ces prises et ne sert pas à valider les derniers encadrés T/Y.
+
+[Image : Loup : cadavre naturel avant le recrutement. Capture native dans une scène de test de Base, caméra temporaire et temps ralenti.] Images/Actuel/Cadavre_V31_Loup_Avant.jpg
+
+[Image : Loup : corps partiellement dissous pendant le rituel réussi. Capture native dans une scène de test de Base, caméra temporaire et temps ralenti.] Images/Actuel/Cadavre_V31_Loup_Dissolution.jpg
+
+Loup — en haut, le cadavre avant le recrutement ; en bas, sa dissolution vers 0,45 s de rituel. Captures natives sans retouche. Cliquez pour agrandir.
+
+[Image : Ours : cadavre naturel avant le recrutement. Capture native dans une scène de test de Base, caméra temporaire et temps ralenti.] Images/Actuel/Cadavre_V31_Ours_Avant_Sol.jpg
+
+[Image : Ours : corps partiellement dissous pendant le rituel réussi. Capture native dans une scène de test de Base, caméra temporaire et temps ralenti.] Images/Actuel/Cadavre_V31_Ours_Dissolution_Sol.jpg
+
+Ours — en haut, le cadavre avant le recrutement ; en bas, sa dissolution vers 0,45 s de rituel. Captures natives sans retouche. Cliquez pour agrandir.
+
+[Image : Aigle : cadavre naturel avant le recrutement. Capture native dans une scène de test de Base, caméra temporaire et temps ralenti.] Images/Actuel/Cadavre_V31_Aigle_Avant.jpg
+
+[Image : Aigle : corps partiellement dissous pendant le rituel réussi. Capture native dans une scène de test de Base, caméra temporaire et temps ralenti.] Images/Actuel/Cadavre_V31_Aigle_Dissolution.jpg
+
+Aigle — en haut, le cadavre avant le recrutement ; en bas, sa dissolution vers 0,45 s de rituel. Captures natives sans retouche. Cliquez pour agrandir.
+
+Arrivée d’une nouvelle ombre en réserve · Solo V30
+
+Validation initiale du 24 octobre 2026 — 105 contrôles de recrutement et 35 contrôles de changement de carte réussis ; présentation V30c vérifiée sur captures. Ce fonctionnement de réserve reste conservé dans V31. Cette nouvelle présentation concerne le solo. Son port multijoueur n’est pas effectué ; le menu de collection commun au solo et au réseau reste décrit dans la section V27.
+
+Quand les trois places d’équipe sont occupées et qu’il reste une case de réserve, une réanimation réussie termine d’abord son rituel normal. L’ombre se dissout ensuite en lumière cyan pendant 1,65 seconde. Ses éclats rejoignent le joueur, avec 96 particules au total — 64 fragments et 32 petites lueurs — et 16 filaments lumineux. L’acteur n’est retiré du monde qu’à la fin de ce passage. Avec une place libre dans l’équipe, la recrue reste près du joueur et cet effet ne se déclenche pas.
+
+La fiche de réserve conserve la même identité, l’espèce, le niveau, l’XP, les PV, les statistiques et l’échelle du mob. Elle reste marquée comme étant en transition pendant l’effet ; elle ne peut pas être déplacée ou supprimée à cet instant. La dissolution ne réduit pas sa taille réelle et ne crée pas un second allié.
+
+Une notification de 4,2 secondes confirme l’arrivée avec le portrait de l’espèce et un texte tel que « Loup rejoint la réserve. », « Ours rejoint la réserve. » ou « Aigle rejoint la réserve. ». Son fond bleu nuit, ses accents cyan et son encadrement doré reprennent la présentation du menu. Le compteur indique les places occupées parmi les vingt cases de réserve.
+
+Appuyer sur I pendant le rituel ou cette dissolution demande l’ouverture du menu à leur fin. Le monde continue de tourner pendant l’attente : la pause solo ne fige donc pas l’effet. Un nouvel appui sur I annule la demande. Si l’équipe et les vingt cases de réserve sont déjà pleines, le recrutement est refusé sans dépense de mana.
+
+Portée de la vérification : les 105 contrôles de la campagne V30a ont réussi dans une partie solo isolée, avec les vraies fonctions de mort, de recrutement et de rituel des Blueprints. L’équipe et les cas de capacité ont été préparés par le test. Les essais couvrent une place libre sans dissolution, l’arrivée en réserve du loup, de l’ours et de l’aigle après leur rituel, un seul débit de mana, la progression de l’effet sans changement d’échelle, la conservation des fiches, les notifications par espèce, l’attente avec I puis la pause à l’ouverture, le refus sans dépense lorsque les 23 places sont pleines, ainsi que la sauvegarde et la relecture des identifiants et statistiques.
+
+Changement de carte V30b : 35 contrôles supplémentaires ont réussi avec une équipe de trois alliés et une fiche de réserve préparées par le test. Une dissolution réellement active a été interrompue par la destruction du joueur puis le rechargement effectif de la carte, dans la même session de jeu. La fiche a conservé son identifiant, son espèce, ses statistiques, sa classe et son échelle ; son verrou de transition a été libéré au nettoyage du monde. Aucun effet n’a été transféré au nouveau monde. Les trois membres d’équipe ont été rétablis, les compteurs sont restés corrects et le menu a pu être rouvert après le nouveau choix du mode solo, sans attente bloquée. Ce scénario vérifie un changement de monde ; il ne simule pas un arrêt brutal du programme. Les deux campagnes et la restauration des sauvegardes de test se sont terminées sans erreur.
+
+Vérification visuelle V30c : la campagne finale a produit 18 captures sans erreur après l’ajustement des dimensions des particules et filaments. L’inspection des images de l’ours, du loup et de l’aigle confirme une dissolution visible, une trajectoire cyan lisible vers le joueur et des notifications par espèce correctes. Les trois images ci-dessous sont copiées sans retouche depuis ce test visuel dans la carte L_Base_Nexus. Les créatures ont été placées pour le test, la caméra était temporaire et le temps ralenti à ×0,35 pour photographier les étapes ; il ne s’agit pas de captures d’une partie libre. Aucun asset de la scène n’a été sauvegardé par ce test.
+
+[Image : Ours ombral en cours de dissolution cyan dans la cour de Base, pendant le test visuel V30c.] Images/Actuel/Reserve_V30_Ours_Dissolution.jpg
+
+V30c — dissolution de l’ours, encore partiellement visible. Scène de test dans Base, caméra temporaire et temps ralenti pour la capture ; ce n’est pas une partie libre. Cliquez sur l’image pour l’agrandir.
+
+[Image : Fragments et filaments cyan de l’ours rejoignant le joueur après sa dissolution, pendant le test visuel V30c.] Images/Actuel/Reserve_V30_Ours_Transfert.jpg
+
+V30c — les fragments et filaments de l’ours convergent vers le joueur. Même scène de test dans Base, caméra temporaire et temps ralenti ; ce n’est pas une partie libre. Cliquez sur l’image pour l’agrandir.
+
+[Image : Notification Loup rejoint la réserve, avec le portrait et le compteur 1 sur 20, dans l’éditeur pendant le test V30c.] Images/Actuel/Reserve_V30_Loup_Notification.jpg
+
+V30c — notification réelle « Loup rejoint la réserve. », avec son portrait et le compteur de réserve. L’interface de l’éditeur est visible : scène de test dans Base avec caméra temporaire et temps ralenti, pas une partie libre. Cliquez sur l’image pour l’agrandir.
+
+Activation initiale V30, conservée ici comme trace datée : l’éditeur habituel avait été relancé avec le module ReserveArrivalV30c. La carte Base avait alors été ouverte hors partie, avec une configuration solo à un joueur et aucun package modifié à sauvegarder. La marche arrière V29f était conservée. L’état actif V31 est décrit dans les sections en tête de page et dans le rapport consolidé. Les empreintes des onze fichiers de sauvegarde utilisateur contrôlés sont identiques avant et après l’intervention. Les campagnes fonctionnelles et visuelles décrites plus haut ont été réalisées en sessions isolées ; aucun essai multijoueur n’est revendiqué. Cette section locale n’a pas été publiée sur GitHub.
+
+Références locales : AvatarShadowReserveEffect pour la présentation et AvatarShadowRoster pour la collection. Protocole et résultats de test : le dossier de vérification du lot.

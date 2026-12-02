@@ -1,3 +1,9 @@
+Retrouver la preuve qui correspond à une version
+
+Pour le jeu Windows du 2 décembre, les notes de version prennent comme point de comparaison le paquet du 14 novembre au soir. Un résultat obtenu dans l’éditeur indique les conditions de cet essai. Les contrôles du paquet de décembre ont ensuite porté sur son lanceur, son menu, l’entrée dans le Nexus et la connexion de deux processus locaux au salon et aux forts. Les deux cartes réseau ont fait l’objet de lancements distincts. Notes de version · Essais datés
+
+Un même animal peut exister sous forme d’exposition en galerie, de créature sauvage en partie et de compagnon recruté. Pour suivre un changement, consulte la fiche de l’espèce puis la carte où le comportement a été observé. Une photo du socle documente le modèle exposé. Les essais de rencontre, de recrutement et de reprise renseignent séparément sur le combat et la progression. Retrouver le guide correspondant
+
 Retrouver une version ou une sauvegarde
 
 Le dossier Windows du 2 décembre contient le lanceur, les données du jeu et les trois documents joueur. Pour le déplacer sur un autre PC, conserver le dossier complet. La version réseau est 261201001. Les notes de version identifient le paquet précédent et les essais précisent les conditions de vérification.

@@ -1,3 +1,9 @@
+Vie, endurance et mana
+
+Le personnage dispose de 300 PV. Après trois secondes sans nouveau dégât, il récupère trois PV par seconde jusqu’au maximum. Un autre coup relance le délai. En multijoueur, la mort interrompt l’attaque et la visée. Le personnage revient à son point de départ, puis termine son relevé avant de récupérer ses commandes.
+
+L’endurance atteint 2 000 points. Une course effective au sol en dépense 12,5 par seconde. La récupération vaut 45 par seconde au sol ou pendant la descente d’un saut, quand la course ne consomme plus. Le mana peut atteindre 100 points et se régénère de cinq points par minute. Une tentative de recrutement coûte 25 points. Recruter et soigner un allié.
+
 Le joueur du Nexus au 2 décembre 2026
 
 Dans le Nexus solo, on joue BP_Avatar_Joueur. Le démarrage de la version Windows du 2 décembre le confirme dans la partie chargée. La tenue Originale emploie SKM_Avatar_Originale_Retravaillee. On peut retirer sa ceinture dans le vestiaire, puis retrouver ce choix sur le personnage en jeu. Retrouver les réglages du vestiaire.
@@ -381,3 +387,17 @@ Document établi à partir du code, des assets et des essais locaux du projet. L
 La caméra de visée de l’arc se relève progressivement lorsque l’avatar vise en hauteur, avec un décalage latéral supplémentaire. Le réticule reste dégagé sur les captures à 45°, 75° et 85°. La caméra et les décalages sont restaurés en quittant la visée. Les protections des commandes d’arc précédentes restent présentes. Les essais confirment la pleine charge, le tir unique au relâchement et le retour de caméra.
 
 Captures et validation
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+État vérifié · solo V32 · 24 octobre 2026
+
+Le lot V32 ajoute l’orientation du combo principal vers la caméra avec des pas latéraux, une dissolution du cadavre naturel jusqu’à 1,85 s avec les flèches incrustées, et des impacts de sang/étincelles sur les pertes effectives de PV. Il concerne le solo. Les six campagnes locales et les trois tests natifs du rapport V32 sont réussis ; les captures finales ont été inspectées. Le ressenti en partie libre reste à apprécier par l’équipe, sans benchmark global de FPS ni validation réseau dans ce lot.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches.
+
+Les rapports et captures V27 à V31 ci-dessous décrivent leurs campagnes datées. Le bilan V32 et ses captures de test s’ajoutent à cet historique ; aucune publication Git/GitHub ni livraison distribuable n’a été faite dans ce lot.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

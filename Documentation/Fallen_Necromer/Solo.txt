@@ -1,3 +1,5 @@
+Consulter les fiches des sept espèces recrutables et des cinq autres espèces de la galerie.
+
 Défendre le Nexus en solo
 
 Dans /Game/Maps/Base/L_Base_Nexus, la préparation dure jusqu’à ce que le joueur lance la vague. Une fois prêt, maintenir Verr. Maj deux secondes, avec le joueur et le Nexus en vie, la vague précédente terminée et les menus fermés. Relâcher avant la fin annule le départ. La minuterie de dix minutes reste désactivée.
@@ -379,3 +381,27 @@ Recette de vérification du mode solo
 Cette liste est une recette de maintenance. Elle ne signifie pas que chaque scénario solo a été rejoué lors de la dernière session dédiée à la sauvegarde réseau. Les essais réellement exécutés et leurs rapports sont listés dans les annexes.
 
 Document établi à partir du code, des assets et des essais locaux du projet. Les valeurs d’asset, de classe et d’instance sont distinguées lorsqu’elles diffèrent. Les évolutions ultérieures nécessitent une mise à jour de cette documentation.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Sang et contact d’épée · solo V34 en cours
+
+Point du 24 octobre 2026 : les contrôles locaux V34-D du sang et des surfaces animées sont réussis. Le flash de contact à l’épée reste en correction visuelle ; le lot V34 complet n’est donc pas clôturé. Aucun état de l’éditeur normal n’est déduit de ces scènes isolées. Les rapports V32 et V33 gardent leurs preuves datées.
+
+V34 reprend le rendu des projections de sang et leur adhérence aux corps animés : formes et tailles variées, grandes nappes et filets accompagnés de gouttes, taches sur le pelage, le duvet et l’avatar. Les six cas de surface ont montré une déformation réelle de leurs taches dans le test final du sang. Le flash de contact à l’épée est encore trop peu visible sur les captures D : sa correction reste ouverte.
+
+Le déclenchement reste lié à une perte réelle de PV. Les projections restent cosmétiques, les ombres ne produisent pas de sang, et les dégâts, les commandes et les mouvements établis ne sont pas modifiés par ce travail visuel. Ce lot concerne uniquement le solo.
+
+Détails des projections et des surfaces · Vérifications V34 et limites.
+
+État vérifié · solo V32 · 24 octobre 2026
+
+Le lot V32 ajoute l’orientation du combo principal vers la caméra avec des pas latéraux, une dissolution du cadavre naturel jusqu’à 1,85 s avec les flèches incrustées, et des impacts de sang/étincelles sur les pertes effectives de PV. Il concerne le solo. Les six campagnes locales et les trois tests natifs du rapport V32 sont réussis ; les captures finales ont été inspectées. Le ressenti en partie libre reste à apprécier par l’équipe, sans benchmark global de FPS ni validation réseau dans ce lot.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches.
+
+Les rapports et captures V27 à V31 ci-dessous décrivent leurs campagnes datées. Le bilan V32 et ses captures de test s’ajoutent à cet historique ; aucune publication Git/GitHub ni livraison distribuable n’a été faite dans ce lot.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

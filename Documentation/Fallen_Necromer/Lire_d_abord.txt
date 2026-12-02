@@ -1,3 +1,5 @@
+Bestiaire.html réunit les 7 espèces recrutables et les 5 autres espèces de la galerie. Les 12 dossiers suivent le même ordre : Modèle et apparence, Attaques, Animations, IA et alliés, Version ombrale et IA alliée. Galerie_Creatures.html décrit les 34 socles. Environnement.html donne accès aux quatre guides de carte. Inventaire_Ressources.html, Sauvegardes_Progression.html, Interface_Chargement.html et Effets_Communs.html détaillent les systèmes de jeu.
+
 FALLEN NECROMER — DOCUMENTATION PUBLIQUE
 Édition du 2 décembre 2026. Ouvrir index.html pour parcourir les guides.
 Premiers pas sur Windows : Projet.html#premiers-pas

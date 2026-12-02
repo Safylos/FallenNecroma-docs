@@ -1,3 +1,9 @@
+Pourquoi une saccade de l’éditeur ne donne pas la cadence du jeu Windows
+
+Le 14 novembre, une capture du Nexus en solo dans l’éditeur a enregistré une attente d’environ 1,43 seconde dans un outil de l’éditeur. D’autres images très longues contenaient plusieurs attentes en même temps sur des tâches d’interface, de simulation ou de rendu. Le temps écoulé dans ces appels ne suffit pas à attribuer chaque blocage au HUD ou à un animal précis.
+
+La deuxième vue a échoué au contrôle d’avancement du monde. Cette capture permet de localiser des pauses, mais ne fournit pas de comparaison valide de cadence avant et après correction. La durée de préparation graphique au lancement de décembre, le coût du premier effet et le temps par image en combat correspondent à trois mesures distinctes. La tenue de 144 images/s à 2 560 × 1 440 avec le paquet de décembre reste à mesurer en partie. Effets visibles en combat · Déroulement du chargement Windows
+
 Démarrage du paquet Windows et fluidité du Nexus
 
 Le 2 décembre 2026, l’attente de préparation graphique du paquet Windows a atteint sa limite de 60 s au premier lancement sur ce PC. À la seconde mesure, cette étape a duré 0,29 s. Ces durées concernent la préparation graphique avant le menu. La cadence en partie du paquet de décembre à 2 560 × 1 440 reste à mesurer. Voir les conditions de l’essai Windows.
@@ -169,3 +175,35 @@ Captures et validation
 À-coup au début de la réanimation
 
 Réanimation des mobs : à-coup reproduit à la première invocation. La création du rituel prenait 195.8 ms, avec une image à 199,5 ms. Niagara compilait son système lors de cette première apparition. Les deux systèmes d’invocation sont désormais chargés, préparés et conservés en mémoire dès le chargement de L_Base_Nexus, avant le menu et les commandes de combat. La compilation éventuelle en session éditeur/standalone est attendue à ce moment ; les PSO sont préparés également. Le rendu, le nombre de particules, le pelage et les règles de recrutement sont inchangés. Après correction, première création mesurée à 5.2 ms ; quatre invocations complètes loup/ours avec nettoyage mémoire entre essais, image la plus longue 24.1 ms. Essais en session séparée en 2560 × 1440, scène contrôlée ; ne pas extrapoler une garantie de FPS en combat. Rapports : Art/Combat_Polish_V3/Ritual_Profile.json, Ritual_Prepared.json et RitualPrepared_Measures.json. La préparation ajoute un coût ponctuel au chargement. Portée : directeur solo de la carte de base, réseau non modifié.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Contrôle final : Unreal relancé sur L_Base_Nexus ; chargement du module PerformanceV107 confirmé, aucun package non enregistré. Le test supplémentaire des impacts en jeu (Impacts.log) s'est arrêté après environ 180 secondes sans produire son rapport ni capture : il n'est pas compté comme validation. Les variations gouttes/taches sont couvertes uniquement par les tests automatisés de ce lot.
+
+V107 · Effets de combat
+
+Les tableaux de géométrie des traînées, du halo et des effets de vitesse sont réutilisés par effet au lieu d'être réalloués chaque image. Les impacts de sang réutilisent également leurs tableaux et leurs résultats de collision. Les mises à jour du flash cessent une fois celui-ci invisible. Les effets déjà vides ne sont plus effacés à répétition. Les buffers sont libérés avec leur acteur : aucun cache global ne conserve les anciens combats.
+
+Les positions, indices, normales, UV, couleurs, particules, durées, collisions, animations et réglages graphiques sont conservés. Les transformations des particules restent mises à jour comme auparavant ; pas de changement de leur historique de mouvement.
+
+Validation : compilation réussie, quatre tests automatisés réussis (géométrie FX, mémoire réutilisée, variation des gouttes et taches), et quatre sorties de dash en solo contrôlées avec les entrées de jeu (repos, marche, course, clic gauche mémorisé). Le premier banc de test conservait le focus du menu ; le test final rétablit explicitement l'entrée de jeu et passe. Les fichiers d'essais ratés sont conservés comme diagnostic, sans être présentés comme des validations.
+
+Mesure ciblée : sur 480 images synthétiques, 7 299 220 octets de capacités de tableaux recréées cumulativement dans la version sans réutilisation, contre 26 440 octets conservés après trois agrandissements dans la version réutilisée. Cette mesure n'est ni une comparaison de RAM totale ni un gain de FPS en jeu.
+
+Limites : pas de nouveau benchmark GPU, de campagne à huit joueurs ou de test Steam/Internet. Aucun nouvel exécutable distribuable. Le code visuel est partagé par les présentations solo et réseau, mais ce lot ne constitue pas une nouvelle validation réseau.
+
+Preuves et retour : le dossier de vérification du lot (Automation.log, Runtime_Final.json, Changes.json, RETOUR.txt).
+
+Mesures à renouveler · huit joueurs V35
+
+24 octobre 2026 · V35 en préparation et validation locale. Cette section décrit les changements présents dans les sources et les raccords à vérifier. Elle ne constitue pas un bilan de tests réussi. Les sections V34 et antérieures conservent leurs résultats datés ; elles ne prouvent pas le fonctionnement de V35 à huit joueurs.
+
+V35 prépare l’indexation des recherches de structures et de sauvegardes, ainsi que la préparation des matériaux, pipelines graphiques et index de surfaces avant les impacts. Aucun gain chiffré n’est attribué à ces changements avant comparaison.
+
+Les mesures historiques à quatre joueurs et en 1440p ci-dessous ne sont pas une mesure de huit joueurs actifs avec population doublée. Le futur bilan doit distinguer un monde réseau autonome, deux pairs locaux, huit pairs et un serveur dédié ; compter les vues réellement rendues et annoncer la résolution de chaque passage.
+
+La qualité visuelle et les fréquences de gameplay sont conservées dans les changements préparés. Les temps de création d’une tache V34 et les FPS d’une partie complète sont deux mesures différentes ; une simplification ciblée à 1 024 triangles n’est pas un plafond strict par tache, le plafond de scène restant 24 576.
+
+Matrice des vérifications solo / multijoueur V35 · Conditions et preuves à compléter.

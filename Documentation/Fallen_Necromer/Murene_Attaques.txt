@@ -1,0 +1,12 @@
+Du début de la charge à l’impact
+
+La murène tourne sa gueule vers sa cible. Une lueur annonce la charge de 0,65 seconde, puis un arc électrique part à 9,5 m/s dans la direction engagée. Au premier contact, le projectile disparaît. S’il touche le joueur, il lui retire 4 PV et le fige pendant 0,5 seconde.
+
+[Image : Projectile électrique blanc entre la tête de la murène et un joueur debout face à elle.] Images/Guide_Decembre/Murene_Arc_En_Vol.jpg
+
+L’arc en vol entre la gueule et sa cible. C’est pendant ce trajet que le joueur peut sortir de son axe.
+
+Esquiver ou s’abriter
+
+Un pas sur le côté après le départ de l’arc a permis de l’éviter. Un mur interposé a également arrêté le projectile. Les deux défenses ont fonctionné côté hôte et côté invité en partie locale. Quand la murène recommence à fuir, elle peut ensuite se retourner pour préparer un autre tir. Suivre le cycle de fuite et de tir.
+

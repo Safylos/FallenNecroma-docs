@@ -1,3 +1,25 @@
+Choisir une carte dans la version du 2 décembre 2026
+
+Dans le jeu Windows, Solo ouvre la cour du Nexus. Pour jouer à plusieurs, créez ou rejoignez un salon. C’est l’hôte qui emmène le groupe sur la carte des huit forts. Pour comparer les versions des créatures à pied, ouvrez la galerie dans le navigateur de contenu d’Unreal.
+
+Sculpter le terrain autour de la base
+
+Deux cartes de l’éditeur portent le nom L_Base_Nexus. Sous Content → Maps → Base se trouve la carte solo. Sous Content → Maps → Base → Sculpture se trouve la copie dotée d’un terrain sculptable de 320 × 320 m. Pour travailler sur cette copie, ouvrez-la puis choisissez Landscape Mode → Sculpt → Sculpt. Le clic gauche soulève le sol. Maj et clic gauche permettent de le creuser.
+
+Le 30 novembre, un creux temporaire d’un mètre a permis de vérifier que la collision suivait le fond du relief. Le terrain enregistré a retrouvé sa surface plane à la réouverture. Les touffes d’herbe sont placées indépendamment du terrain et demandent un recalage après la sculpture.
+
+Reconnaître les cartes d’essai
+
+Maps/Base/L_MondePrincipal est le prototype historique du monde. Il sert de référence pour l’eau stylisée, l’herbe, le vent et les feuilles. Les paramètres du matériau d’eau permettent d’en modifier la couleur. Les références artistiques pour l’eau et le vent figurent dans les crédits.
+
+Les niveaux Maps/Tests/Glissade/L_Test_Glissade et Maps/Tests/DuelGriffe/L_Duel_Griffe_Loup isolent respectivement les déplacements sur le relief et le duel avec le loup. Dans Maps/Base, les scènes L_EntrainementLoups, L_Presentation_Necromancie, L_ComparaisonInvocations et L_ReferenceInvocationSideFX servent à l’entraînement des loups et à l’étude des effets de nécromancie. On ouvre ces scènes depuis l’éditeur.
+
+Où en sont les régions du monde ?
+
+Le plan des biomes du 1er décembre situe huit régions autour du Nexus, avec des routes, un col et des passages d’eau. Le plateau enneigé, les montagnes, le volcan, la forêt des géants, le cimetière, les champs, le désert et la zone aquatique sont des propositions de décor. Le nombre de bases par région, les distances à parcourir et les liaisons entre ces régions restent à définir. Les huit enceintes accessibles aujourd’hui appartiennent toutes à la carte multijoueur des forts.
+
+Consulter les fiches des sept espèces recrutables et des cinq autres espèces de la galerie.
+
 Où aller dans le projet
 
 Solo et défense du Nexus
@@ -106,3 +128,61 @@ Les matériaux d’eau et les effets de vent/feuilles de la première map sont d
 Les tutoriels Rimaye fournis par Florian sont crédités dans Communication. Les anciennes captures ne prouvent pas que chaque réglage est identique sur les nouvelles maps.
 
 Références relues dans le projet local. Les archives conservent leur date et ne remplacent pas les guides actuels. Aucun exécutable distribuable créé.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Huit forts et population doublée · V35
+
+24 octobre 2026 · Prêt pour essai utilisateur — validation partielle. Les tests ont été arrêtés à la demande de l’équipe. L’éditeur normal est ouvert sur Base, hors partie, avec un joueur solo et le module V35 utilisateur. Aucune validation globale à huit joueurs n’est annoncée.
+
+Les huit forts sont installés et relus depuis les cartes enregistrées. Le niveau conserve son chemin historique /Game/Maps/Multijoueur/L_Quatre_Forts. Il contient 56 créatures naturelles : 40 loups, 8 ours et 8 aigles, soit le double des 28 créatures initiales. Les huit points de départ du terrain et du salon sont présents ; les identités et placements des éléments originaux surveillés sont conservés. La relecture MultiplayerEightV35/Verify_Installed.json est réussie.
+
+La navigation enregistrée permet les trajets contrôlés dans les cours des huit forts et depuis leur extérieur vers le centre. Les 48 créatures terrestres sont projetées sur une surface navigable. La génération reste dynamique ; seul le recalcul forcé au chargement est désactivé après construction et sauvegarde des données. Dans une comparaison de rechargements du même éditeur, à carte et réglages identiques, la navigation est prête en 8,094 s contre 37,797 s. Ce résultat concerne ce rechargement à chaud, pas les FPS, un premier lancement du jeu ni un exécutable distribué.
+
+Le cristal du nexus ne provoque plus de reconstruction permanente. L’audit natif retrouve 3 496 lignes de zones sales provenant exactement des huit composants Coeur sur environ deux secondes. Seule leur contribution à la navigation est désactivée ; socle, collisions, rotation, vie et destruction sont conservés. Base et terrain multijoueur ont été reconstruits et enregistrés. La rotation du cristal reste locale à chaque poste et peut être décalée d’un joueur à l’autre, comme demandé ; les dégâts et la destruction restent autoritaires.
+
+Avant correction, aucun des 86 relevés entre 3 et 89,391 s n’atteignait un état stable. Après correction, le premier relevé à 3 s est stable : zéro tâche et zéro zone sale, 2 204 tuiles et génération dynamique conservées. Ce sont des observations bornées, pas un temps exact d’achèvement « 90 → 3 s ». Un audit pendant le mouvement d’une porte montre des mises à jour de son battant, aucune du cristal : les recalculs utiles restent actifs.
+
+Navigation dynamique en partie : 19 contrôles réussis sur deux pairs locaux. Portes fermées puis ouvertes et remparts détruits produisent les chemins attendus sur les forts 0 et 7 ; la destruction autoritaire est répliquée. Les commandes de porte sont injectées par le banc. Preuve : Runtime_DynamicNavigation_20261024_190127.json.
+
+Les premières mesures d’images par seconde ont chevauché des travaux de navigation ; elles ne permettent pas d’attribuer un gain à l’optimisation. Deux nouveaux relevés comparent les charges courantes 28 créatures / 4 forts et 56 / 8, dans le même éditeur, avec une seule partie et une vue interne déclarée par Unreal en 1 280 × 720, qualité 3, résolution interne 100 %, même caméra et zéro tâche de navigation pendant les fenêtres.
+
+| Scénario | 28 créatures / 4 forts | 56 créatures / 8 forts
+
+| Repos · 15 s | Médiane 8,334 ms ; p95 9,576 ms | Médiane 8,584 ms ; p95 10,297 ms
+
+| Trois recrutements · 12 s | Médiane 8,788 ms ; p95 10,422 ms | Médiane 9,297 ms ; p95 11,140 ms
+
+Surcoût médian observé de la carte agrandie : +0,250 ms au repos et +0,509 ms pendant les recrutements. Les trois demandes sont espacées de 0,30 s, leurs effets se chevauchent. Aucune image au-delà de 33,33 ms dans ces quatre fenêtres. Ce sont des mesures uniques, avec coût de l’éditeur et du même échantillonneur, sans essai statistique répété. Elles ne mesurent ni huit joueurs réseau ni un gain par rapport à l’ancienne version. Les captures du banc incluent l’interface de l’éditeur et un viewport affiché plus petit ; elles ne sont pas des images plein écran de jeu. La capture nommée Idle est exécutée après la préparation des cadavres et ne prouve pas l’état visuel de la fenêtre CSV de repos. Aucun gain global de FPS ni fluidité garantie n’est annoncé. Preuves : 20261024_190852_after_control, 20261024_191008_after_expanded et Comparison.json sous PerformanceParityV35.
+
+Les quatre forts existants gardent leurs indices 0 à 3. Les ajouts utilisent les indices 4 à 7, sans déplacer les anciens forts. La migration doit ajouter uniquement la nouvelle population une fois, sans réanimer les anciennes créatures mortes ou absentes. Les règles natives sont testées ; sa reprise réelle en partie est différée à la demande de l’équipe. Les anciennes vues à quatre forts restent des captures historiques.
+
+Les protections des structures restent fondées sur le fort propriétaire et l’autorité du serveur. La relecture de la carte et de ses chemins ne constitue pas un test de huit joueurs actifs.
+
+Comparaison solo / multijoueur · Preuves V35 et contrôles restants.
+
+Correctif récent de l’aigle réseau : ses matériaux CimesV2/DuvetV12 n’étaient pas tous couverts par les variantes de dissolution initiales. Six variantes privées manquantes, bases et instances, complètent cette couverture sans remplacer les sources naturelles. L’installation EagleCorpseCoverage_20261024_201634_199419/Validation.json est réussie ; les textures, masques et réglages RT des composants source sont conservés. Le dernier contrôle étendu des transitions, antérieur à cette correction, échoue sur quatre observations du corps temporaire de l’aigle. Aucun nouveau résultat de transition après correction n’est revendiqué.
+
+Deux points restent ouverts : le dernier banc à huit joueurs a passé le voyage, la navigation et la préparation des déplacements, puis s’est arrêté car la géométrie Prisme n’a pas été observée pour une paire joueur/observateur. Le test complet de présentation à huit n’est donc pas validé et les huit recrutements simultanés n’ont pas été exécutés. Les variantes manquantes du cadavre d’aigle réseau ont été ajoutées et leur installation vérifiée, mais les transitions n’ont pas été rejouées après cette correction.
+
+La migration réelle des anciennes sauvegardes reste différée à la demande de l’équipe ; ses règles natives seulement ont été testées. Les essais locaux ne prouvent pas une partie Steam sur huit PC. Les rapports en échec sont conservés. Documentation locale, sans publication, Git ni nouvel exécutable.
+
+Projections de combat dans le décor · solo V32
+
+Les jets de sang sur un contact confirmé peuvent laisser des marques cosmétiques temporaires sur le sol, les murs et les arbres. Elles n’ajoutent ni dégâts aux structures ni modification permanente à la carte. Le budget est de 64 projections de décor, avec disparition progressive.
+
+Fonctionnement et limites. Les captures finales montrent des contours organiques irréguliers au sol et sur le mur, sans les anciens aplats rectangulaires. Les images ci-dessous proviennent de scènes de test isolées, pas de la carte du fort en partie libre. Le coût global en jeu n’a pas fait l’objet d’un benchmark FPS.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.
+
+Sol et mur · captures V32
+
+[Image : Scène de test isolée V32 : projections de sang irrégulières au sol après des dégâts positifs répétés. La caméra est temporaire ; les gouttes suivent leurs trajectoires et collisions naturelles. Capture native brute.] Images/V32/Sang_Sol.jpg
+
+Scène de test isolée V32 : projections de sang irrégulières au sol après des dégâts positifs répétés. La caméra est temporaire ; les gouttes suivent leurs trajectoires et collisions naturelles. Capture native brute.
+
+[Image : Scène de test isolée V32 : marques de sang sur un mur de test après des dégâts positifs répétés. Les contours irréguliers remplacent les anciens aplats rectangulaires. Caméra temporaire et capture native brute.] Images/V32/Sang_Mur.jpg
+
+Scène de test isolée V32 : marques de sang sur un mur de test après des dégâts positifs répétés. Les contours irréguliers remplacent les anciens aplats rectangulaires. Caméra temporaire et capture native brute.

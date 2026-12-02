@@ -1,0 +1,22 @@
+Le monde et la progression envisagés
+
+Le Nexus se défend déjà par vagues. On peut récolter du bois et de la pierre, combattre autour des enceintes et endommager les structures adverses aux forts. Les prochaines idées relient ces activités entre elles. Leurs règles et leur calendrier restent ouverts.
+
+- Construire et améliorer. Dépenser des ressources pour améliorer sa base ou ses statistiques, choisir des paliers de fortification et transformer du minerai dans un atelier de métallurgie.
+
+- Explorer. Relier les régions volcanique, désertique, forestière et aquatique figurant sur le plan. La nage, le peuplement dynamique autour du joueur et la position des bases restent à définir. Cartes et plan de biomes.
+
+- Organiser la défense. Alterner automatiquement préparation et assaut, proposer des quêtes et tenir un journal. Dans le Nexus du paquet du 2 décembre, le joueur décide quand déclencher chaque vague. Défendre le Nexus actuel.
+
+Créatures proposées et modèles déjà visibles
+
+Le gorille, l’éléphant, le lama et le varan de Komodo ont chacun un modèle exposé. Les gestes imaginés pour eux incluent le piétinement du gorille, la charge et le jet d’eau de l’éléphant, le crachat du lama et le souffle du varan. Le statut de chaque espèce figure dans le bestiaire.
+
+Les idées de biomes citent aussi une tortue aquatique qui soignerait le Nexus, un mini-boss par région, un dragon volcanique, un loup légendaire, une créature du Loch Ness, un griffon et un phénix végétal. Ce sont des pistes de conception. Les sept espèces que l’on peut déjà recruter sont détaillées dans Gestion des ombres.
+
+Combat, ombres et multijoueur
+
+Fusionner avec une ombre, contrôler directement un allié, traîner un corps ou ranimer automatiquement une ombre après un délai font partie des propositions. Dans la version jouable, on donne des ordres au groupe et sa propre plaque soigne les ombres, y compris celles qui sont KO. Rappel, soin et réserve.
+
+Les projets multijoueur comprennent un assaut organisé autour d’une base, une condition de victoire par élimination et un terrain de sport au salon. Le salon, l’attribution des forts et les combats entre adversaires sont déjà documentés. Les contrôles réalisés sur un même PC et les essais Internet restant à faire sont détaillés dans les résultats du 2 décembre.
+

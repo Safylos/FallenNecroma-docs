@@ -1,0 +1,10 @@
+Nager au-dessus du terrain
+
+Au repos, une ondulation parcourt le corps jusqu’à la queue sur un cycle d’environ 3,2 secondes. Lorsque la murène avance, l’axe du corps tourne progressivement dans le sens du trajet. En espace libre, le ventre flotte à environ un mètre du sol, même pendant l’ondulation. Sous un obstacle bas, elle abaisse sa nage.
+
+Bouche ouverte, puis retour au repos
+
+Le mouvement de l’attaque dure environ 2,4 secondes. La tête reste orientée vers la cible pendant l’ouverture de la mâchoire. La trajectoire et le moment de l’impact se lisent sur le projectile électrique. Une murène alliée dont la cible disparaît pendant ce geste retrouve son ondulation de suivi.
+
+À la mort, la sustentation cesse. Après la chute, le corps pivote et se relâche, puis la tête et la queue se posent. Ce mouvement final au sol dure environ 1,5 seconde. Recruter la murène après sa chute.
+

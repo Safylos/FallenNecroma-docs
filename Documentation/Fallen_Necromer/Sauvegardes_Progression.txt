@@ -1,0 +1,24 @@
+Ce que tu retrouves en solo
+
+Dans le vestiaire, Enregistrer mon avatar conserve l’apparence choisie. Le stock solo est enregistré séparément, avec les objets des vingt cases, leurs quantités, la case sélectionnée et l’attribution des outils de départ. La collection d’ombres garde les identités individuelles, les places d’équipe ou de réserve et la progression. Deux ombres d’une même espèce peuvent ainsi conserver des niveaux et des PV différents.
+
+Revenir avec ses objets et ses compagnons ne reprend pas une vague du Nexus au moment où elle a été quittée. La sauvegarde complète du monde décrite ci-dessous concerne la partie multijoueur hébergée.
+
+Reprendre le monde de l’hôte
+
+Avec le compte qui hébergeait la partie, ouvre Multijoueur, saisis ton pseudo et choisis Reprendre la partie. Cette option apparaît quand le jeu trouve une sauvegarde valide pour cet hôte sur le PC. La partie reprend sur la carte enregistrée. Transmets le code affiché aux invités. Le jeu réutilise le code sauvegardé lorsqu’il est valide. Une ancienne partie qui ne contenait pas encore de code en reçoit un nouveau.
+
+Les invités reviennent avec leur compte Steam habituel. Le compte identifie leur personnage même après un changement de pseudo. L’hôte garde l’association au fort, la position, les ressources du personnage, l’apparence, l’inventaire et les ombres de chacun. Le monde conserve aussi l’état des structures et des créatures enregistrées. Les frappes commencées, les projectiles en vol et les poses intermédiaires prennent fin à la reprise.
+
+Après une déconnexion ou une interruption
+
+Si l’invité quitte seul, l’hôte peut continuer à jouer. Si l’hôte s’arrête, c’est lui qui doit rouvrir le monde. Le jeu demande un enregistrement environ toutes les cinq secondes, ainsi qu’au changement de carte ou lors de certains départs. Il alterne entre deux générations et vérifie leur intégrité à la lecture. Après une coupure, la reprise choisit la plus récente qui soit complète et valide. Les actions survenues depuis sa dernière écriture peuvent être perdues.
+
+Créer un salon commence un nouveau monde et archive les générations précédentes. Pour continuer le monde en cours, choisis Reprendre la partie. Les fichiers restent sur le poste de l’hôte. Steam Cloud et le transfert automatique du monde entre PC ne sont pas pris en charge.
+
+Comment les anciennes populations sont reprises
+
+Aux forts, les anciennes parties peuvent recevoir le tigre, la murène, la mouette et le corbeau ajoutés en novembre. Si une ancienne sauvegarde contient déjà la trace de l’un des quatre, même mort, les autres absences sont respectées. Si elle ne garde aucune trace des quatre ni de leur ajout, ils sont introduits une seule fois. Cette règle peut aussi les réintroduire dans une très ancienne partie où les quatre cadavres avaient déjà disparu avant le premier enregistrement de leur ajout.
+
+En novembre, trois reprises locales sur une sauvegarde de test ont vérifié l’ajout unique. Un aigle a gardé ses 17 PV et un rempart ses 123 PV. En décembre, une autre reprise à deux joueurs a retrouvé les trois mêmes alliés, dans le même ordre, avec leurs niveaux et leur expérience après un gain de 25 XP. Essais en solo et en multijoueur
+

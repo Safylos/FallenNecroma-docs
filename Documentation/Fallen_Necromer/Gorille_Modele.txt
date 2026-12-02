@@ -1,0 +1,12 @@
+Pourquoi le dessin 04
+
+La série comprenait un dos argenté, un brun noir élancé, un charbon trapu, un gris sombre aux épaules hautes et un noir chaud à large poitrine. Le quatrième dessin a donné au gorille sa haute carrure, sa tête massive et la crête qui prolonge la ligne du front.
+
+[Image : Gorille gris sombre de trois quarts, les épaules hautes et les phalanges au sol.] Images/Guide_Decembre/Galerie_Gorille04_Concept.jpg
+
+Référence de Gorille 04. La hauteur du dos par rapport au bassin reste lisible de profil.
+
+La fourrure et le visage exposés
+
+La version de galerie compte 96 060 triangles. Le relief des mèches donne du volume aux épaules et au sommet du crâne. Les pupilles ont été précisées dans la texture pour rester visibles sous l’arcade. Le portrait en galerie montre cette retouche en gros plan.
+

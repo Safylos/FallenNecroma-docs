@@ -1,0 +1,20 @@
+Entrer dans la cour du Nexus
+
+Dans le menu de la version Windows du 2 décembre 2026, choisissez Solo. Vous arrivez dans la cour fortifiée. Le cristal rouge est le Nexus à défendre. Le disque bleu au sol marque votre plaque de réapparition. Y marcher soigne aussi vos ombres, y compris celles qui sont KO ou en réserve.
+
+[Image : L’avatar se tient sur la plaque bleue, face au cristal rouge. Un escalier à gauche monte sur le rempart.] Images/Guide_Decembre/Cartes_Cour_Windows_20261202.jpg
+
+La cour au lancement du jeu Windows, le 2 décembre 2026. La barre en haut de l’écran indique la vie du Nexus.
+
+Sortir avant la première vague
+
+Approchez de la porte et faites un clic gauche lorsque l’invite propose de l’ouvrir. Vous pouvez sortir explorer, récolter du bois à la hache et de la pierre à la pioche, puis rentrer par le même passage. Quatre rochers de récolte se trouvent hors de l’enceinte. Les escaliers intérieurs donnent accès au chemin de ronde.
+
+La faune sauvage vit déjà autour de la base pendant la préparation. Le relevé de novembre compte neuf loups, un ours, un aigle, un tigre, un corbeau, une mouette et quatre murènes. Un animal attiré près de la porte peut poursuivre le joueur jusque dans la cour.
+
+Lancer la défense
+
+Vous décidez quand commence l’assaut. Fermez les menus et maintenez Verr. Maj pendant deux secondes, avec le personnage et le Nexus en vie. Relâcher plus tôt annule la demande. Six loups apparaissent dehors. Deux traquent le joueur et quatre cherchent à atteindre le cristal, en attaquant un passage si nécessaire. Une fois la vague terminée, vous pouvez préparer la suivante. La destruction du Nexus met fin aux vagues. Déroulement des vagues.
+
+Dans l’éditeur, la carte de cette partie est Maps/Base/L_Base_Nexus. Un niveau du même nom se trouve sous Maps/Base/Sculpture pour travailler le relief. Ouvrir la copie de sculpture.
+

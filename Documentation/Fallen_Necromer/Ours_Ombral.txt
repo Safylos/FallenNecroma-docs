@@ -37,3 +37,15 @@ Invocation et présentation
 Le recrutement applique l’apparence ombrale ; le rappel et l’invocation utilisent la dissolution et le portail. La surface sombre du portail se fissure avant de disparaître. L’aperçu du menu est une copie séparée : le zoom et la rotation du socle ne changent pas la taille de l’allié dans le monde.
 
 Modèle naturel · IA générale · Gestion des ombres · Méthode des portraits
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Recrutement, rappel et impacts · solo V32
+
+Le cadavre naturel disparaît selon la nouvelle transition V32 avant la présence de sa version ombrale. Le rappel T et l’arrivée en réserve restent des absorptions spectrales distinctes de 1,65 s. Les ombres ne sont pas une source de sang dans le nouveau système d’impacts.
+
+Cadavre et flèches · Impacts et limites solo. Contrôles V32 réussis dans les scènes de test isolées.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

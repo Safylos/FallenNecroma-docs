@@ -1,0 +1,4 @@
+Un gorille à observer de près
+
+On peut s’approcher du gorille depuis le socle de l’Éléphant 02 et examiner son visage sans déclencher de rencontre. La galerie installe un modèle fixe, sans comportement de poursuite. Situer le gorille dans l’allée.
+

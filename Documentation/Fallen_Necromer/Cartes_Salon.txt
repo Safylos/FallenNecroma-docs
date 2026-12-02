@@ -1,0 +1,16 @@
+Se retrouver dans le salon
+
+Dans le menu Windows, choisissez Multijoueur et entrez votre pseudo. Pour commencer un nouveau monde, l’hôte sélectionne Créer un salon. Le salon accueille jusqu’à huit personnes, hôte compris. Le panneau affiche le nombre de joueurs, le code à partager et la version réseau. Pour la version du 2 décembre 2026, celle-ci est 261201001.
+
+Pour entrer par code, choisissez Rejoindre un salon, saisissez ou collez les huit caractères communiqués par l’hôte, puis validez avec Entrée. Dans le salon, l’hôte peut aussi choisir Inviter des amis Steam lorsque le bouton est disponible. La liste sous le code permet de voir qui est arrivé. Recevoir et accepter une invitation.
+
+S’entraîner en attendant les autres
+
+Le salon est une petite carte où le groupe peut se déplacer et essayer l’épée ou l’arc. Un tir réussi consomme une flèche. Le lancer, le dépôt et la suppression d’objets sont bloqués dans cet espace. Appuyez sur Tab pour libérer le pointeur et cliquer sur un bouton. Appuyez de nouveau pour reprendre le contrôle de la caméra.
+
+Partir ensemble ou reprendre un monde
+
+Quand le groupe est prêt, l’hôte clique sur Jouer. Les joueurs voyagent ensemble et chacun arrive au fort qui lui est attribué. Pour retrouver un monde enregistré, l’hôte peut choisir Reprendre la partie depuis le menu multijoueur. En cas de reprise directement aux forts, il peut communiquer le code de la session aux invités. Se repérer sur la carte des huit forts.
+
+Le 2 décembre, deux joueurs sur le même PC ont vérifié le départ d’un invité, une nouvelle arrivée au salon et le voyage du groupe en conservant les pseudos et les affectations. Dans le jeu Windows, deux processus ont également rejoint le même salon en local. Un compte Steam a créé un salon compatible. La connexion par Internet entre deux comptes distincts reste à confirmer.
+

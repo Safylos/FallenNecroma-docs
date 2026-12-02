@@ -1,3 +1,9 @@
+Ce que vérifient les deux essais Windows du 2 décembre
+
+Dans l’éditeur, deux joueurs ont voyagé ensemble du salon aux huit forts. Avec le jeu Windows, deux processus ont d’abord rejoint le même salon sur un PC. Un second essai distinct les a connectés directement à la carte des forts. Le voyage continu entre les deux cartes a donc été observé dans l’éditeur. Les essais du paquet ont vérifié la connexion sur chacune des deux cartes.
+
+Les deux joueurs disposent du même inventaire à vingt cases et des mêmes commandes de gestion. En solo, ouvrir le menu suspend la partie. Aux forts, le menu d’un joueur laisse les autres agir. Chaque propriétaire administre sa collection et soigne ses ombres sur sa propre plaque. L’apparence et les actions d’un compagnon déployé restent visibles aux autres joueurs. Lire les panneaux et ouvrir les menus · Progression des joueurs et des compagnons
+
 Ce que les deux joueurs voient aux forts · 1er et 2 décembre 2026
 
 Dans l’éditeur, l’hôte et l’invité ont vu les deux pseudos à des emplacements distincts dans le hub. L’invité a quitté le salon, puis un client l’a rejoint de nouveau. Quand l’hôte a choisi Jouer, les deux joueurs sont arrivés ensemble sur la carte des huit forts avec leurs pseudos et leurs affectations. Cette carte porte encore le nom technique L_Quatre_Forts. La défense du Nexus contre les vagues reste propre au solo.
@@ -189,3 +195,69 @@ L’IA native des loups n’est pas une copie complète des décisions du Bluepr
 L’équilibrage des deux décideurs doit rester synchronisé lors des prochaines modifications. Le scénario réseau à forte latence est un test local contrôlé, pas une validation d’Internet ou de Steam entre deux PC.
 
 Projet local · 21 octobre 2026 · Correctifs V17
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+État V35 · bilan antérieur
+
+24 octobre 2026 · Prêt pour essai utilisateur — validation partielle. Les tests ont été arrêtés à la demande de l’équipe. L’éditeur normal est ouvert sur Base, hors partie, avec un joueur solo et le module V35 utilisateur. Aucune validation globale à huit joueurs n’est annoncée.
+
+| Système | Solo | Multijoueur · état des sources | Preuve acquise / contrôle restant
+
+| Commandes et menus | I : collection ; T : rappel ; Y : invocation ; commandes de combat et de déplacement conservées. | Entrées natives du joueur local ; le menu réseau ne suspend pas la partie. | I et T/Y réels contrôlés dans les campagnes 90 et 162 contrôles, à 60 ms / 3 % de pertes. Relâchement et changements arc/épée couverts par le banc combat 135.
+
+| Collection · 3 + 20 | Trois places d’équipe, vingt de réserve ; glisser-déposer, échange, clic droit, suppression confirmée. | Collection personnelle, transferts et suppressions validés par le serveur ; une transition bloque la fiche concernée. | Menu réseau : 90 contrôles, 23 fiches, quatre recrues, transferts, confirmation et contrat serveur de dépôt. Pas de preuve de glisser-déposer physique à la souris.
+
+| KO et présentation | Portrait maintenu au HUD et dans I, fond bleu avec voile rouge discret, étiquette KO ; progression conservée. | Les fiches répliquées portent les PV, le niveau et l’XP ; une ombre KO ne devient pas vivante par transfert. | KO conservé par le banc de collection ; captures à juger séparément. Aucun contrôle de pixels KO ni preuve de reconnexion dans ce banc.
+
+| Recrutement | Rituel de 6,2 s ; cadavre naturel dissous, apparition ombrale ; 4e recrue dirigée vers la réserve. | Chronologie serveur et présentation locale portées en V35 ; un arrivant tardif ne fabrique pas un faux cadavre. | Campagne antérieure de 162 contrôles sur deux pairs. Le contrôle RT étendu a ensuite révélé des variantes manquantes du cadavre d’aigle ; installation corrigée, transitions non rejouées après correction.
+
+| Rappel, invocation et réserve | Absorption de 1,65 s vers le joueur ; T conserve les places d’équipe ; Y déploie les alliés vivants. | Effet partagé, destination validée côté serveur ; Y pendant le rappel est mis en attente. | T/Y réels, Y différé et rituel de 6,2 s vérifiés sur deux pairs à 60 ms / 3 % de pertes. Voyage, déconnexion et sauvegarde pendant transition restent distincts.
+
+| Cadavres et flèches | Masque de disparition commun au corps et aux flèches incrustées, puis nettoyage. | Présentation réseau ajoutée, retrait des flèches décidé par le serveur ; fin de vie naturelle conservée. | Masques et matériaux suivis dans les campagnes antérieures. Couverture des matériaux du cadavre d’aigle réseau complétée et installation vérifiée ; comportement après ce correctif non rejoué.
+
+| Épée · direction et pas | Avant de la caméra, rotation progressive ; marche avant conservée, lecture arrière et pas latéraux V32. | Même montage, variables de jambes et rotation native préparés ; raccord de l’AnimBP réseau installé et testé sur les deux pairs locaux. | 135 contrôles combat : vraies entrées invité ZQSD/souris, caméra, pas arrière/latéraux, quatrième geste, relâchement et changements d’armes. Animation distante : 68 contrôles avec déplacement réel ; lissage 80/60 ms conservé.
+
+| Épée · contact et esquive | Quatrième geste ×1,20 ; fenêtre de contact de 0,24 s dans la source ; esquive rapprochée brève après récupération. | Règles partagées, dégâts calculés par le serveur ; une seule touche positive par cible et par geste. | Contact devant le corps, obstacle, absence de double dégât, quatrième geste, esquive et rejet des actions impossibles.
+
+| Arc | Visée, charge et tirs ; raccord de jambes hors visée sans remplacer les sources de marche choisies. | Présentation prédite conservée, projectiles et dégâts autoritaires ; raccord du bas du corps préparé en V35. | Changements arc/épée contrôlés dans combat 135 ; restitution de visée dans poings 47. Les cas de récupération de flèche, mort et menu gardent leur portée distincte.
+
+| Impacts et Prisme | Ruban Prisme ; flash de contact et projections V34 seulement après perte effective de PV. | Événement confirmé par le serveur, reconstruction cosmétique sur les postes rendus ; aucun effet rendu sur serveur dédié. | Premier clic solo après lancement neuf : 10 contrôles. Impacts des trois espèces et clic d’épée distant : 32 contrôles sur hôte + client. Pas de preuve Steam/Internet ni de toutes les attaques.
+
+| Forts et population | Nexus et vagues restent le mode solo ; règles de protection des structures conservées. | Capacité de huit dans les sources. Cartes relues : huit forts, huit départs par carte et 56 créatures ; anciens éléments surveillés conservés. | Huit forts et 56 créatures relus. Admission huit/refus neuvième réussis ; voyage à huit et navigation passés dans le dernier banc, arrêté ensuite sur une observation Prisme. Stress à huit et huit rituels non validés ; migration réelle différée.
+
+| Endurance et vie | 2 000 endurance, récupération 45/s dans les états autorisés ; 1 PV/s après 3 s sans dégâts. | Endurance côté serveur et récupération vitale partagée sur l’autorité ; coûts d’action conservés. | Capacité 2 000 et vie/endurance répliquées contrôlées dans la campagne menu. Aucun résultat global déduit pour tous les états de course, KO, pause ou dégâts répétés.
+
+| Invitations Steam | L’invitation acceptée rejoint le salon exact ; pseudonyme et disponibilité du voyage contrôlés. | Flux V33 conservé ; compatibilité et capacité de salon mises à jour pour V35. | Mocks rejoués parmi 12 tests natifs réussis. Deux comptes / deux PC toujours non prouvés ; le smoke V33 à un compte ne suffit pas.
+
+| Sauvegardes et migration | Collection, identités, stats, KO et échelle préservés ; profils de test séparés des profils utilisateur. | Attribution des huit forts et ajout de population une seule fois préparés ; les anciens morts / absents ne doivent pas revenir. | Règles et enveloppes simulées couvertes par les tests natifs. Migration réelle différée à la demande utilisateur, sans résultat revendiqué ni condition de clôture. Profils utilisateur préservés.
+
+| Performances | Qualité visuelle conservée ; préparation anticipée des matériaux et index de surfaces. | Préparation aussi sur les clients rendus ; optimisation des recherches de structures / sauvegardes sans baisse de fréquence annoncée. | Rechargement chaud 37,797 → 8,094 s ; recalcul permanent du cristal supprimé. Charge courante 28/4 → 56/8 : +0,250 ms médian au repos, +0,509 ms pendant recrutements, une seule vue locale. Aucun gain FPS global ni fluidité à huit promis.
+
+| Poings · visée | Visée clic droit, limites de buste et caméra, zoom et restitution avant l’arc préparés. | Raccord réseau contrôlé sur deux pairs locaux. | 47 contrôles réels sur deux pairs : visée, limites du buste, réticule, zoom, sensibilité et restitution avant arc/épée. Pas de validation d’équilibrage dégâts/portée.
+
+| Aigle · IA et piqué | Comportement de référence du Blueprint solo. | Approche, préparation, trajectoire de piqué et sortie natives ; banc réel dédié réussi dans sa portée. | 17 contrôles réseau : recrutement invité réel, acquisition autonome, trajectoire et contact autoritaires sur cible préparée. Pas de partie à huit ou d’Internet.
+
+| Alliés terrestres · décisions | IA Blueprint et décisions de meute historiques. | Acquisition et contact natifs autoritaires du loup et de l’ours ; pas de sélection de cible côté client. | 50 contrôles : acquisition sans F, obstacle, rayons bornés, propriétaire KO, cible amie protégée, contact et rappel T. Affiliations/PV/positions préparés et marche bloquée ; ni navigation ni toute la meute solo validées.
+
+Lecture : les preuves citées s’appliquent uniquement à leur scénario. Le port des sources, la présence d’une animation ou la carte installée ne suffisent pas à déclarer la parité intégrale. Les vagues et le nexus solo restent distincts de la partie à forts ; les décisions de meute Blueprint ne sont pas automatiquement reproduites par l’IA réseau native.
+
+Comparaison solo / multijoueur · Preuves V35 et contrôles restants.
+
+Correctif récent de l’aigle réseau : ses matériaux CimesV2/DuvetV12 n’étaient pas tous couverts par les variantes de dissolution initiales. Six variantes privées manquantes, bases et instances, complètent cette couverture sans remplacer les sources naturelles. L’installation EagleCorpseCoverage_20261024_201634_199419/Validation.json est réussie ; les textures, masques et réglages RT des composants source sont conservés. Le dernier contrôle étendu des transitions, antérieur à cette correction, échoue sur quatre observations du corps temporaire de l’aigle. Aucun nouveau résultat de transition après correction n’est revendiqué.
+
+Deux points restent ouverts : le dernier banc à huit joueurs a passé le voyage, la navigation et la préparation des déplacements, puis s’est arrêté car la géométrie Prisme n’a pas été observée pour une paire joueur/observateur. Le test complet de présentation à huit n’est donc pas validé et les huit recrutements simultanés n’ont pas été exécutés. Les variantes manquantes du cadavre d’aigle réseau ont été ajoutées et leur installation vérifiée, mais les transitions n’ont pas été rejouées après cette correction.
+
+La migration réelle des anciennes sauvegardes reste différée à la demande de l’équipe ; ses règles natives seulement ont été testées. Les essais locaux ne prouvent pas une partie Steam sur huit PC. Les rapports en échec sont conservés. Documentation locale, sans publication, Git ni nouvel exécutable.
+
+Portée des nouveautés V32
+
+Ces nouveautés V32 concernent uniquement le solo. Aucun port de ces mouvements, impacts ou masques de disparition vers le multijoueur n’est annoncé. La protection des forts en réseau reste le correctif distinct déjà documenté.
+
+Les données et règles communes décrites dans le socle V27 restent une référence distincte : elles ne signifient pas que la nouvelle orientation d’épée, les pas latéraux, les impacts de sang ou la disparition des flèches sont portés en réseau.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches. Contrôles V32 réussis en solo isolé ; cette campagne ne valide pas le multijoueur.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

@@ -1,0 +1,28 @@
+Du lancement au choix Solo ou Multijoueur
+
+Le jeu Windows démarre en plein écran. Au lancement et lors des voyages entre cartes, une boucle de huit secondes montre l’avatar dans une crypte bleue. Le texte en bas de l’écran précise l’étape en cours, du chargement du monde à la préparation du menu ou de l’affichage. La barre cyan s’anime tant que la durée restante est inconnue.
+
+Lorsque la carte, le menu éventuel et les préparations graphiques connues sont prêts, la barre se remplit et la vidéo laisse place aux commandes. Une limite d’attente permet aussi de quitter l’écran si le pilote tarde à terminer. Sur le PC du test Windows du 2 décembre, la préparation graphique a atteint 60 secondes au premier passage, puis 0,29 seconde au deuxième. Il s’agit du temps de cette étape sur ce PC. Au démarrage, choisis ensuite Solo ou Multijoueur.
+
+Ouvrir un menu et reprendre le contrôle
+
+I ouvre la gestion sur le dernier onglet consulté. Ombres réunit la fiche de la créature, l’équipe et la réserve. Fais glisser dans l’aperçu pour tourner le modèle et utilise la molette pour rapprocher la caméra. Inventaire présente quatre lignes de cinq cases. Les flèches y déplacent la sélection. Tab et Maj + Tab parcourent les boutons. Entrée ou Espace activent celui qui a le focus.
+
+[Image : Onglet Ombres ouvert sur un loup, avec l’aperçu et les statistiques à gauche, trois portraits d’équipe et les cases de réserve à droite.] Images/Guide_Decembre/Systemes_Menu_Ombres.jpg
+
+L’aperçu du loup, les portraits d’équipe et les cases de réserve dans le menu en jeu de novembre.
+
+I, Échap ou la croix ferment la gestion. Pendant un déplacement d’objet ou une confirmation, la touche annule d’abord l’action en cours. En solo, le menu de gestion suspend la partie. En réseau, chaque joueur gère son menu pendant que le monde continue. Échap donne aussi accès aux sensibilités de caméra et de visée, à l’inversion verticale, à la personnalisation et aux réglages d’affichage.
+
+Lire l’écran pendant le jeu
+
+Les jauges suivent la vie, l’endurance et le mana. La barre rapide indique l’équipement sélectionné. Les cartes des alliés restent en haut à droite avec leurs états et les commandes de rappel. La liste des joueurs se place à gauche, sous le compteur de présence. Au salon, le panneau propose aussi de copier le code. En frappant un support de récolte, le joueur qui frappe voit sa barre de vie le temps de l’action.
+
+Une invitation affiche le nom de l’ami et les choix Rejoindre et Refuser. On peut cliquer dans le menu ou utiliser F6 et F7 lorsque le jeu est au premier plan. La fenêtre laisse la caméra et le déplacement disponibles en partie. Le jeu vérifie la destination avant de quitter la session en cours. Cette interface a été essayée avec une invitation simulée sur ce PC. Créer ou rejoindre un salon · Toutes les commandes
+
+Interpréter le viseur et les barres dans le monde
+
+Le viseur indique la direction de la frappe ou du tir. Un ennemi peut rester hors de portée même au centre du cercle. Le nom et la barre au-dessus d’une créature renseignent sur la cible visible. Chez le tigre, la murène, la mouette et le corbeau, cette barre suit les PV de l’animal et disparaît à sa mort. Le panneau de recrutement peut ensuite s’afficher à l’approche d’un cadavre éligible.
+
+Sur un arbre ou un rocher, la barre temporaire concerne le support que tu viens de frapper. Elle n’apparaît pas à travers un obstacle. Les commandes de réglage de la caméra agissent sur les sensibilités de vue libre et de visée. Dans Affichage, tu peux choisir 1 920 × 1 080 ou 2 560 × 1 440, le plein écran ou le mode fenêtré et l’un des trois niveaux de qualité.
+

@@ -1,0 +1,30 @@
+Choisir entre la barre rapide et les vingt cases
+
+La molette fait défiler le poing et les cinq premières cases. Le poing permet de revenir aux mains nues même quand l’inventaire est plein. Sur un clavier AZERTY français, les cinq touches de la rangée supérieure, de & à (, sélectionnent directement les cases 1 à 5. Pour prendre un outil rangé plus loin, ouvre I, choisis Inventaire, sélectionne la case puis Équiper.
+
+[Image : Inventaire en quatre rangées de cinq cases, avec l’épée sélectionnée et les boutons Équiper, Déposer et Supprimer.] Images/Guide_Decembre/Systemes_Inventaire.jpg
+
+L’inventaire en jeu. La sélection montre les commandes disponibles pour l’objet. Les quantités illustrées proviennent d’une partie de test de novembre.
+
+Déposer une partie d’une pile
+
+Les flèches s’empilent par 100. La suivante occupe une autre case disponible. Dans la grille, Déposer… ouvre le choix de quantité. Pour partager 31 flèches sur une pile de 100, règle le curseur à 31 puis confirme. Le paquet apparaît devant toi et il reste 69 flèches dans la case. Annuler garde la pile entière. Supprimer… efface définitivement la quantité confirmée.
+
+Pour envoyer un objet plus loin, maintiens A avec une case d’objet sélectionnée. Pendant la préparation, la molette règle la distance. La trajectoire pointillée et le repère au sol indiquent où tu vises. Relâche la touche pour lancer. Le salon multijoueur protège l’inventaire en bloquant lancer, dépôt et suppression. Aux forts, un arc déposé peut être ramassé puis équipé à nouveau.
+
+Récupérer les flèches et les matériaux
+
+Un tir consomme une flèche, y compris au salon. Une flèche plantée dans le décor devient récupérable après 0,6 seconde. Approche à environ un mètre avec la voie dégagée. Les flèches fichées dans une créature y restent. Le contour ivoire signale un objet ramassable. Des particules blanches et un halo sur l’avatar confirment la prise. Si une pile ne tient qu’en partie dans ton inventaire, son reliquat demeure au sol.
+
+[Image : Une pioche, une hache, une épée et un arc disposés au sol, chacun signalé par un fin contour clair.] Images/Guide_Decembre/Systemes_Contour_Objets.jpg
+
+Vue rapprochée du contour de ramassage sur quatre objets, après le réglage de sa teinte ivoire en novembre.
+
+La hache et la pioche font partie de l’équipement de départ. Approche d’un arbre récoltable avec la hache ou d’un rocher de récolte avec la pioche. Un clic frappe, un maintien répète le geste. Chaque contact accepté fait vibrer le support et retire un point de sa barre. Sur un support neuf, trois impacts produisent un lot de trois bois ou trois pierres. Approche du lot pour le ramasser. Le 2 décembre, un invité a répété ce parcours sur deux parties neuves et les deux joueurs ont vu les mêmes quantités.
+
+Lire les jauges du personnage
+
+L’endurance peut atteindre 2 000 points. Une course effective la réduit de 12,5 points par seconde et la récupération de référence est de 45 par seconde. La silhouette cyan au-dessus de la jauge indique le mode course choisi. La vie remonte de 3 PV par seconde après trois secondes sans blessure. Un nouveau dégât relance le délai.
+
+Le mana a un plafond de 100. Il revient à raison de 5 points par minute, avec 5 points supplémentaires par élimination. Prévois 25 points pour tenter un recrutement. Recruter et gérer une ombre · Retrouver son stock à la reprise
+

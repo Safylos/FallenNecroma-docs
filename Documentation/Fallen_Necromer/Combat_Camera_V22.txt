@@ -35,3 +35,17 @@ Les essais utilisent une session solo temporaire avec des créatures positionné
 Captures natives : Art/Combat_Camera_V22. Rapports et sauvegardes : Saved/CodexTools/CombatCameraV22. Retour récupérable avant modification des animations et des 64 matériaux parents. Le module V22a contient ces corrections ; elles sont incluses dans le module V23 ultérieur.
 
 Caméra : rapport · Épée : commandes · Ours : rapport
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+État vérifié · solo V32 · 24 octobre 2026
+
+Le lot V32 ajoute l’orientation du combo principal vers la caméra avec des pas latéraux, une dissolution du cadavre naturel jusqu’à 1,85 s avec les flèches incrustées, et des impacts de sang/étincelles sur les pertes effectives de PV. Il concerne le solo. Les six campagnes locales et les trois tests natifs du rapport V32 sont réussis ; les captures finales ont été inspectées. Le ressenti en partie libre reste à apprécier par l’équipe, sans benchmark global de FPS ni validation réseau dans ce lot.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches.
+
+Les rapports et captures V27 à V31 ci-dessous décrivent leurs campagnes datées. Le bilan V32 et ses captures de test s’ajoutent à cet historique ; aucune publication Git/GitHub ni livraison distribuable n’a été faite dans ce lot.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

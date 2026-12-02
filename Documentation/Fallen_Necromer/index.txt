@@ -1,3 +1,14 @@
+Explorer le jeu
+
+Bestiaire · les douze espèces→
+Nexus, salon, forts et galerie→
+Inventaire, outils et récolte→
+Sauvegardes et progression→
+
+Les fiches du tigre, de la murène, de la mouette et du corbeau détaillent leurs attaques et leurs formes ombrales. Le catalogue des 34 socles rassemble aussi les robes et les modèles historiques.
+
+Pour commencer, ouvre les premiers pas. Pour comprendre ce que tu vois à l’écran, consulte l’interface et les effets de jeu. Les idées en développement sont réunies dans les perspectives du projet.
+
 Essayer Fallen Necromer · 2 décembre 2026
 
 Tu commences dans la cour du fort. Le cristal orange est le Nexus à défendre. Tu peux te familiariser avec les déplacements et le combat avant de lancer toi-même la première vague.
@@ -117,3 +128,37 @@ Le menu de gauche donne accès à toutes les rubriques. « Dans cette page » af
 Les archives gardent leur date et leurs réglages historiques. Les médias volumineux restent dans Art et SourceArt : copier le seul dossier de documentation ne copie pas ces fichiers.
 
 Projet local · Référence au 19 octobre 2026 · Les résultats historiques gardent leur date.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+État V35 · bilan antérieur
+
+24 octobre 2026 · V35 en préparation et validation locale. Cette section décrit les changements présents dans les sources et les raccords à vérifier. Elle ne constitue pas un bilan de tests réussi. Les sections V34 et antérieures conservent leurs résultats datés ; elles ne prouvent pas le fonctionnement de V35 à huit joueurs.
+
+V35 prépare le passage de quatre à huit joueurs et huit forts, le rapprochement des derniers mouvements de combat et des transitions ombrales, ainsi que les impacts V34 sur les postes réseau. La carte conserve le chemin technique L_Quatre_Forts pour préserver les références ; son ancien nom ne garantit pas que les huit forts sont déjà installés dans l’asset.
+
+Le menu I garde trois alliés actifs et vingt places en réserve. Les ressources, l’inventaire et les sauvegardes existantes doivent être conservés. Les contrôles de migration et les essais réels restent à consigner avant de qualifier le lot de terminé.
+
+Les images ci-dessous et les guides V34 montrent des captures réelles de tests solo isolés. Aucun nouvel exécutable distribuable ni publication de la documentation n’est réalisé par cette mise à jour locale.
+
+Matrice des vérifications solo / multijoueur V35 · Conditions et preuves à compléter.
+
+Invitations Steam · V33 · contrôles locaux réussis
+
+Le nouveau parcours prévoit de rejoindre automatiquement le salon précis d’un ami après l’acceptation de son invitation Steam. Il attend la fin du démarrage ou d’une opération déjà engagée et peut utiliser le pseudo Steam temporairement si aucun pseudo valide n’est choisi.
+
+Pour le prototype AppID 480, ouvrir d’abord le jeu en mode autonome. Le lancement automatique de la bonne application depuis un jeu fermé n’est pas prouvé. Les trois tests natifs et le contrôle Steam à un seul compte sont réussis. Une connexion entre deux comptes sur deux PC reste à vérifier ; les nouveautés solo V32 ne sont pas portées en réseau.
+
+Inviter depuis le hub, accepter et connaître les limites. Résultats et portée des contrôles V33.
+
+État vérifié · solo V32 · 24 octobre 2026
+
+Le lot V32 ajoute l’orientation du combo principal vers la caméra avec des pas latéraux, une dissolution du cadavre naturel jusqu’à 1,85 s avec les flèches incrustées, et des impacts de sang/étincelles sur les pertes effectives de PV. Il concerne le solo. Les six campagnes locales et les trois tests natifs du rapport V32 sont réussis ; les captures finales ont été inspectées. Le ressenti en partie libre reste à apprécier par l’équipe, sans benchmark global de FPS ni validation réseau dans ce lot.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches.
+
+Les rapports et captures V27 à V31 ci-dessous décrivent leurs campagnes datées. Le bilan V32 et ses captures de test s’ajoutent à cet historique ; aucune publication Git/GitHub ni livraison distribuable n’a été faite dans ce lot.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

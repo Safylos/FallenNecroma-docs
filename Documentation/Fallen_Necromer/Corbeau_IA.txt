@@ -1,0 +1,10 @@
+Repérer le cercle d’approche
+
+Le corbeau du Nexus commence à l’ouest du rempart. En multijoueur, les deux corbeaux sauvages commencent près des sorties tournées vers le centre, hors des enceintes des forts. Un corbeau qui a repéré le joueur peut poursuivre à pied, puis prendre l’air.
+
+En vol, il tourne autour de sa cible sur un cercle d’environ 2,2 m de rayon. Lors de l’attaque, il anticipe brièvement la position de la cible et resserre la courbe à environ 1,25 m de rayon. C’est à ce moment qu’il passe à hauteur de frappe. Reconnaître les deux coups d’aile.
+
+Quand il reprend de la hauteur
+
+Après la passe, le corbeau s’écarte en montant avant de pouvoir revenir en cercle. Son changement de hauteur peut donc annoncer une nouvelle approche. Le cycle complet a été observé autour d’une cible. La forme exacte du virage dépend du déplacement de la cible et du passage disponible.
+

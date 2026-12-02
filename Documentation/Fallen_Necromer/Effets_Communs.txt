@@ -1,0 +1,22 @@
+Reconnaître un geste et son point de contact
+
+Les traînées suivent la lame, le pied ou la main pendant l’attaque. Aux poings, le ruban rouge orangé des directs en garde est plus court que celui du crochet, de l’uppercut et du coup de pied. Une onde blanche accompagne le geste dans le vide. Sur une cible qui reçoit effectivement des dégâts, l’onde devient orangée et un nombre indique la perte de PV. Dans l’essai de décembre à deux joueurs, le mur a arrêté le coup et le compagnon interposé a conservé ses PV.
+
+Sur une cible de chair blessée, l’impact peut produire un flash, des étincelles et du sang. La marque sur le corps suit la surface animée. Une goutte qui atteint le décor y laisse une projection qui s’étale. Les ombres ne saignent pas. En réseau, le serveur confirme les dégâts et chaque poste affiche les effets correspondants. Gestes, contacts et dégâts de l’avatar
+
+Reconnaître un objet ou une ombre en cours de transfert
+
+Le contour ivoire épouse les objets à ramasser. L’épée, l’arc, les outils et les flèches récupérables conservent leurs matériaux sous ce contour. Après une prise réussie, les particules blanches et le halo autour du personnage confirment le transfert. Le cercle de visée au sol, lui, sert à régler le lancer d’un objet.
+
+Au recrutement, le cercle et les runes marquent l’apparition de l’ombre. Dès l’ouverture du portail, le joueur retrouve son déplacement pendant que la révélation continue. Les alliés rappelés puis invoqués à nouveau utilisent des portails distincts. Si le terrain est trop étroit, l’ordre reste en attente jusqu’à ce qu’un emplacement soit libre. Recrutement, rappel et réserve
+
+Distinguer deux attaques qui immobilisent
+
+Le cri du tigre projette vers l’avant une onde de choc orange et rouge. Une cible atteinte peut rester figée trois secondes. La murène prépare un projectile à cœur clair, entouré de filaments bleus et violets. La traînée indique le trajet du projectile. Le premier obstacle arrête le tir. Sur un joueur touché, un impact accepté inflige 4 dégâts et le fige une demi-seconde. Le lien électrique continu des premiers essais de novembre appartient à une version antérieure. La paralysie du cri conserve sa propre présentation, sans arcs électriques.
+
+[Image : Tigre de profil face à un personnage, avec une onde orangée qui s’élargit de la gueule vers la cible.] Images/Guide_Decembre/Systemes_Onde_Tigre.jpg
+
+Vue latérale du cri du tigre dans une scène de test de novembre. L’onde se propage devant l’animal et s’élargit vers la cible.
+
+En novembre, les essais locaux du tigre ont observé la disparition de son onde en fin d’attaque et à la mort de la source. Une présentation brève ou une géométrie limitée ne suffit pas à prévoir la cadence de toute une scène. Mesures de fluidité et conditions de comparaison
+

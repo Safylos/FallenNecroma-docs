@@ -1,0 +1,4 @@
+À l’approche du socle
+
+Vous pouvez passer devant le museau puis derrière la queue du varan. Le modèle reste orienté dans sa pose d’exposition. La galerie le charge comme un objet fixe, sans contrôleur d’IA. Retrouver son emplacement.
+

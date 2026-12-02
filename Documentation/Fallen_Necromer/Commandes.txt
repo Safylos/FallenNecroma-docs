@@ -207,3 +207,37 @@ Caméra et souris
 La caméra solo monte jusqu’à 85° et descend jusqu’à 60°. Les murs et le sol gardent leurs collisions caméra. Les créatures n’écourtent pas le bras de caméra ; leur occultation est traitée séparément.
 
 Voir Gestion des ombres, Personnalisation et Comparaison solo / multijoueur. Référence : entrées du menu et du personnage, règles de ressources et configuration du projet vérifiées le 23 octobre 2026.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Commandes conservées · état V35
+
+24 octobre 2026 · V35 en préparation et validation locale. Cette section décrit les changements présents dans les sources et les raccords à vérifier. Elle ne constitue pas un bilan de tests réussi. Les sections V34 et antérieures conservent leurs résultats datés ; elles ne prouvent pas le fonctionnement de V35 à huit joueurs.
+
+I ouvre et ferme Gestion des ombres : trois places d’équipe et vingt de réserve. T rappelle les alliés en conservant leur place ; Y invoque les alliés vivants. Le rappel visuel et l’arrivée en réserve utilisent une absorption de 1,65 s. En réseau, le serveur valide la destination ; une demande Y pendant le rappel est conservée jusqu’à sa fin.
+
+Clic droit sur une vignette : rejoindre la première case libre de l’autre espace. Le glisser-déposer échange aussi deux cases occupées. Les suppressions simples ou multiples restent définitives après confirmation. Les fiches en transition ne peuvent pas être déplacées simultanément.
+
+Clic gauche à l’épée : combo orienté progressivement vers l’avant de la caméra, quatrième geste accéléré de 20 %, recul et pas de côté. E attend la récupération d’un coup principal pour esquiver. Ces règles du solo sont préparées dans le personnage réseau ; leur contrôle sur les deux pairs reste à consigner.
+
+Les tableaux ci-dessous conservent les commandes et les bilans datés. La caméra reste manipulable à la souris ; aucune commande supplémentaire n’est ajoutée. Le menu suspend le solo, tandis que les autres joueurs continuent en réseau.
+
+Matrice des vérifications solo / multijoueur V35 · Conditions et preuves à compléter.
+
+Repères V32 · solo
+
+Épée face à la caméra et pas latéraux · Sang et étincelles sur perte effective de PV · Cadavres et flèches pendant le recrutement. Les touches I, T et Y conservent leurs fonctions.
+
+Campagnes V32 terminées le 24 octobre 2026 : les six rapports de tests locaux et les trois tests natifs sont réussis ; les captures ont été inspectées. Cette validation solo ne constitue ni un benchmark global de FPS ni une approbation du ressenti en partie libre. Les rapports V29 et V31 conservés plus bas restent des résultats historiques distincts.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.
+
+Historique · repères du combat solo V32
+
+Le clic gauche à l’épée engage le combo principal. En solo V32, le personnage tourne progressivement vers l’avant de la caméra : 420°/s en préparation et récupération, 180°/s pendant la fenêtre active. Les pas latéraux accompagnent les déplacements de côté. Les dégâts restent liés au placement, au contact réel et au moment du coup. Direction et règles de contact.
+
+Appuyer sur E pendant un coup principal encore engagé ne l’annule pas ; attendre la récupération pour esquiver. La protection contre une attaque rapprochée admissible est brève : de 0,08 à 0,30 seconde après le départ de l’esquive. Le début et la fin du déplacement restent vulnérables.
+
+Le ressenti de cette variante est encore à faire approuver. Ces nouveautés concernent uniquement le solo ; le multijoueur reste sur ses règles précédentes en attendant validation. Voir attaques et placement et contrôles réalisés et limites.

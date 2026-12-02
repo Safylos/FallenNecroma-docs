@@ -1,0 +1,20 @@
+Retrouver son fort
+
+Depuis le salon multijoueur, l’hôte choisit Jouer. Vous arrivez dans votre propre enceinte. Le nom historique L_Quatre_Forts figure toujours dans le projet, mais la carte de partie contient huit forts. Chacun a sa sortie vers le terrain commun. Votre affectation est conservée avec votre identité lors d’une reprise du monde de l’hôte.
+
+Vos attaques épargnent les structures de votre fort. Vous pouvez endommager celles d’un fort attribué à un adversaire. Une porte ouverte ou une brèche après la destruction d’un rempart change le passage disponible. Ici, on explore, combat, récolte et recrute librement. Le départ des vagues par Verr. Maj appartient au Nexus solo.
+
+Chercher la faune autour des sorties
+
+Sur une partie neuve, la répartition relevée le 14 novembre comprend 23 animaux sauvages répartis en sept loups, trois ours, cinq aigles, deux murènes, deux tigres, deux mouettes et deux corbeaux. Pour rencontrer les quatre dernières espèces, cherchez à l’extérieur des enceintes, du côté tourné vers le centre. Seize rochers de récolte se trouvent également hors des forts.
+
+[Image : Huit enceintes entourent un espace commun. Les deux tigres, deux murènes, deux mouettes et deux corbeaux se répartissent par paires près des quatre forts en diagonale.] Images/Guide_Decembre/Cartes_Huit_Forts_Faune_20261114.png
+
+Plan établi à partir des emplacements du 14 novembre 2026. Les repères montrent les positions de départ de quatre espèces. Les animaux peuvent ensuite quitter ces emplacements.
+
+Ce qui change sur une partie reprise
+
+Le total de 23 concerne un monde neuf. Sur une ancienne sauvegarde de test, la première reprise a déplacé les quatre animaux encore vivants de l’ancien placement et introduit les seconds exemplaires. À la reprise suivante, la murène retirée était toujours absente et le tigre avait gardé sa blessure. Les ombres déjà recrutées et les cadavres encore recrutables sont traités séparément des sauvages vivants.
+
+Le 2 décembre 2026, le passage du salon aux forts a été joué à deux sur le même PC. Dans un essai distinct, deux processus du jeu Windows se sont connectés localement sur la carte des forts. Une partie complète à huit et une connexion entre deux comptes Steam par Internet restent à vérifier.
+

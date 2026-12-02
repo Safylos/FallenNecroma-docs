@@ -29,3 +29,15 @@ Les comptes rendus conservent leur date et leurs anciens chemins. L’état V27 
 - Squelette et poids
 
 Organisation documentaire du 23 octobre 2026 · État du projet V27.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Recrutement et disparition · solo V32
+
+Après un recrutement réussi en solo, le cadavre naturel du loup, de l’ours ou de l’aigle se dissout jusqu’à 1,85 s, puis son corps est masqué à 1,90 s. Les flèches qui y sont incrustées suivent les mêmes masques de disparition. La durée totale du rituel reste de 6,2 s et le repère de son proxy à 1,1 s est conservé ; le coût et les chances de recrutement ne sont pas modifiés.
+
+Le modèle, le squelette et les animations de cette espèce ne sont pas remplacés par cet effet. Durées, flèches incrustées et distinction avec le rappel. Les campagnes V32 de disparition et de réapparition ont réussi dans les scènes de test isolées.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

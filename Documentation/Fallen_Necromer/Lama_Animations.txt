@@ -1,0 +1,8 @@
+Une même pose vue de face et de profil
+
+Le profil du Lama 02 superpose presque exactement ses longues pattes, tandis que la vue de face permet de compter les quatre pieds. Le modèle 3D garde cette pose sur le socle. Il a été livré sans squelette ni cycle de marche.
+
+[Image : Modèle du lama vu de face à gauche et de profil à droite, avec les pattes alignées.] Images/Guide_Decembre/Galerie_Lama02_Appuis.jpg
+
+Deux vues du modèle 3D, prises le 8 novembre 2026. Seul l’angle de vue change.
+

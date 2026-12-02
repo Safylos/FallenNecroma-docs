@@ -1,0 +1,10 @@
+Où la trouver
+
+En solo, le point de départ de la mouette se trouve au sud du Nexus, hors des remparts. En multijoueur, les deux emplacements initiaux se trouvent à l’extérieur des enceintes, près des sorties qui regardent vers le centre de la carte. La poursuite peut ensuite éloigner les oiseaux de ces emplacements.
+
+Distinguer un largage d’une descente au sol
+
+Après avoir pris de l’altitude, la mouette peut passer devant la course de sa cible. Pour larguer l’œuf, elle vise une hauteur d’environ trois mètres au-dessus de la tête, puis remonte. Elle a pu effectuer ce largage et reprendre de l’altitude face à une cible qui courait à 6 m/s. Le point d’impact dépend ensuite de la trajectoire de l’œuf.
+
+Lors de l’autre approche, elle continue sa descente et cherche une place au sol à côté de la cible pour enchaîner les becquées. Si le passage est bloqué et que l’approche se prolonge, elle peut repartir en vol. Identifier les dégâts de chaque passe.
+

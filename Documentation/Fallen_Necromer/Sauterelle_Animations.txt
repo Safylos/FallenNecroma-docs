@@ -1,0 +1,4 @@
+Le saut évoqué pour la sauterelle
+
+La sauterelle a servi d’exemple pour expliquer qu’une autre espèce aurait besoin de ses propres appuis et de ses propres sauts. Cette remarque décrivait un besoin d’animation. La version exposée garde les pattes repliées et ne possède aucun cycle de saut documenté. Voir la pose sur le socle.
+

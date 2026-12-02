@@ -1,0 +1,42 @@
+Parcourir la galerie avec l’avatar
+
+Dans le navigateur de contenu d’Unreal, ouvrez Content → Maps → Galerie → L_Galerie_Creatures, puis cliquez sur Jouer. L’avatar apparaît devant le panneau d’accueil. Avancez avec Z, tournez la caméra avec la souris et suivez l’allée. Le cartel devant chaque socle donne le nom et la version du modèle. On peut en faire le tour pour comparer une robe, une silhouette ou le plumage.
+
+[Image : À l’entrée, l’avatar fait face à une longue allée. Le panneau de la galerie se trouve à gauche et les premiers loups à droite.] Images/Guide_Decembre/Cartes_Entree_Galerie_20261109.jpg
+
+Entrée de la galerie dans le projet, le 9 novembre 2026. Les présentations sont disposées des deux côtés de l’allée.
+
+La visite se lance depuis l’éditeur. Le menu du jeu Windows du 2 décembre propose le Nexus solo et le multijoueur. Dans la galerie, les modèles dotés d’une animation de repos compatible peuvent bouger sur leur socle. Les pièces statiques gardent leur pose. L’ensemble de l’allée se visite sans combat ni vague.
+
+Les 34 présentations, espèce par espèce
+
+Le parcours réunit 12 espèces sur 34 socles. Une robe, une forme ombrale ou un modèle ancien peut avoir son propre cartel. Le pelage, les ornements et les niveaux de détail d’un même modèle comptent ensemble. Les noms ci-dessous correspondent aux présentations vérifiées dans la galerie de novembre.
+
+| Espèce | Socles | Modèles à comparer
+
+| Loup | 15 | Quatre sauvages (loup sauvage, blanc, gris foncé, noir). Sept ombraux (allié, ombre céleste, holographique, noir azur, runique, runique sigillaire, spectral). Quatre anciens (longiligne, combat, expressif, V2).
+
+| Ours | 5 | Grizzly, ours ombral, grizzly V1, grizzly retouché et ours source.
+
+| Aigle | 3 | Aigle des cimes, aigle ombral et aigle source.
+
+| Tigre | 2 | Ancien tigre et Tigre 01.
+
+| Éléphant | 2 | Éléphant historique et Éléphant 02.
+
+| Varan de Komodo | 1 | Komodo 05.
+
+| Murène | 1 | Murène 04.
+
+| Lama | 1 | Lama 02.
+
+| Corbeau | 1 | Corbeau 01.
+
+| Sauterelle | 1 | Ancien modèle, agrandi pour l’exposition.
+
+| Gorille | 1 | Gorille 04.
+
+| Mouette | 1 | Mouette 02.
+
+Les numéros 01, 02, 04 ou 05 identifient le modèle retenu pour l’exposition. Par exemple, la galerie présente un seul Komodo, celui de la version 05. À l’extrémité de l’allée, on retrouve les trois ajouts du 9 novembre, Éléphant 02, Gorille 04 et Mouette 02. Les rencontres avec la faune du jeu se déroulent au Nexus ou sur la carte des forts.
+

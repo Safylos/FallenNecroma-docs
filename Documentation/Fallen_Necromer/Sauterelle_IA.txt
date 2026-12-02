@@ -1,0 +1,4 @@
+Déplacement et réactions
+
+Dans la galerie, la sauterelle agrandie reste sur son socle à l’approche de l’avatar. Aucune IA propre à l’insecte n’a été livrée avec cette présentation. La question de ses appuis est détaillée dans la rubrique Animations.
+

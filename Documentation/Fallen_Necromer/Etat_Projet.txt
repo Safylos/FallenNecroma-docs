@@ -1,3 +1,11 @@
+Ce que tu peux essayer dans cette version
+
+- Dans le Nexus, déclenche une vague, défends le cristal et recrute une créature tombée. Le bestiaire donne les attaques des sept espèces recrutables et montre aussi les modèles de galerie.
+
+- Entre amis, crée un salon, partage son code ou envoie une invitation. Depuis le salon, l’hôte lance le groupe vers les huit forts.
+
+- Entre deux parties, retrouve ce qui est conservé dans le guide des sauvegardes. Les régions et mécaniques encore en projet ont leur rubrique dédiée.
+
 Notes de version · 14 novembre – 2 décembre 2026
 
 Notes de version · fiche imprimable (3 pages)
@@ -287,3 +295,31 @@ L’aigle vole moins vite : vitesses de patrouille, poursuite, préparation et r
 Validation solo : 35 contrôles réussis, deux cycles complets de l’aigle avec dégâts pendant le repos, loup touché par les griffes et contre-attaque après contournement. 1400 images de réanimation échantillonnées. Aucun benchmark FPS ni essai réseau dans ce lot. Rapports : Art/Combat_Equilibrage_V4/Validation_Finale.json. Sauvegardes récupérables : Saved/CodexTools/CombatBalanceV4/Backup. Le module natif RitualPrewarmV1 reste inchangé. Aucun exécutable distribuable créé.
 
 Captures et résultats
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+État V35 · bilan antérieur
+
+24 octobre 2026 · V35 en préparation et validation locale. Cette section décrit les changements présents dans les sources et les raccords à vérifier. Elle ne constitue pas un bilan de tests réussi. Les sections V34 et antérieures conservent leurs résultats datés ; elles ne prouvent pas le fonctionnement de V35 à huit joueurs.
+
+V35 prépare le passage de quatre à huit joueurs et huit forts, le rapprochement des derniers mouvements de combat et des transitions ombrales, ainsi que les impacts V34 sur les postes réseau. La carte conserve le chemin technique L_Quatre_Forts pour préserver les références ; son ancien nom ne garantit pas que les huit forts sont déjà installés dans l’asset.
+
+Le menu I garde trois alliés actifs et vingt places en réserve. Les ressources, l’inventaire et les sauvegardes existantes doivent être conservés. Les contrôles de migration et les essais réels restent à consigner avant de qualifier le lot de terminé.
+
+Les images ci-dessous et les guides V34 montrent des captures réelles de tests solo isolés. Aucun nouvel exécutable distribuable ni publication de la documentation n’est réalisé par cette mise à jour locale.
+
+Les limitations de rendu demeurent : les taches suivent les os et les morphs pris en charge, pas un tissu simulé ni une déformation uniquement GPU. La préparation du premier impact est désormais anticipée, mais sa visibilité après lancement neuf et son coût doivent être contrôlés sur le module final.
+
+Matrice des vérifications solo / multijoueur V35 · Conditions et preuves à compléter.
+
+État vérifié · solo V32 · 24 octobre 2026
+
+Le lot V32 ajoute l’orientation du combo principal vers la caméra avec des pas latéraux, une dissolution du cadavre naturel jusqu’à 1,85 s avec les flèches incrustées, et des impacts de sang/étincelles sur les pertes effectives de PV. Il concerne le solo. Les six campagnes locales et les trois tests natifs du rapport V32 sont réussis ; les captures finales ont été inspectées. Le ressenti en partie libre reste à apprécier par l’équipe, sans benchmark global de FPS ni validation réseau dans ce lot.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches.
+
+Les rapports et captures V27 à V31 ci-dessous décrivent leurs campagnes datées. Le bilan V32 et ses captures de test s’ajoutent à cet historique ; aucune publication Git/GitHub ni livraison distribuable n’a été faite dans ce lot.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

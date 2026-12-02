@@ -141,3 +141,137 @@ Les vidéos sont enregistrées avec un temps de jeu ralenti puis reconstruites �
 - Performances mesurées dans une scène représentative sans application concurrente perturbant la mesure.
 
 Projet local · Référence au 18 octobre 2026 · Les résultats historiques gardent leur date.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+V35 · essai utilisateur et validation partielle
+
+24 octobre 2026 · Prêt pour essai utilisateur — validation partielle. Les tests ont été arrêtés à la demande de l’équipe. L’éditeur normal est ouvert sur Base, hors partie, avec un joueur solo et le module V35 utilisateur. Aucune validation globale à huit joueurs n’est annoncée.
+
+Premier contact à l’épée après lancement neuf : 10 contrôles réussis. Le premier clic infligeant des dégâts utilise l’entrée normale. Les matériaux sont préparés avant ce clic ; flash, étincelles, gouttes et tache sont présents. Quatre images brutes distinctes montrent le flash pendant sa durée naturelle, sans figer la pose ni le temps. Preuve : FirstHitCold_20261024_175217/Validation.json, scène solo isolée.
+
+[Image : Premier contact réel de l’épée sur un loup après lancement neuf, avec flash et ruban Prisme.] Images/V34/Impact_Epee_Premier_Coup.jpg
+
+Capture native du premier clic infligeant des dégâts, banc solo isolé du 24 octobre 2026. Entrée réelle, pose et temps non figés. Le dossier de médias conserve le nom V34 ; cette preuve de premier contact appartient à la campagne V35.
+
+Impacts réseau : 32 contrôles réussis sur un hôte local et un véritable client PIE distant. Sur loup, ours et aigle, le serveur applique la perte de PV, la réplique et confirme une seule fois le contact ; chaque poste rendu présente l’effet et la tache. Un contact sans dégâts ne crée pas d’effet. Un vrai clic d’épée du client atteint aussi le serveur et déclenche les étincelles. Les gerbes expirent sur les deux postes ; les sauvegardes utilisateur, préférences et packages sont préservés. Preuve : NetworkImpacts_20261024_181806/Validation.json. Ce banc ne valide pas toutes les attaques, l’IA de l’aigle ou Steam/Internet.
+
+12 tests natifs réussis : capacité, identités et migration simulée, intégrité des sauvegardes, invitations simulées, protection des forts, contacts sur os mobiles, géométrie du ruban, visée aux poings, passage de l’aigle et limites d’acquisition des alliés terrestres. Ils vérifient des règles de code, pas une partie complète ni une invitation Steam réelle. Preuve : Native_20261024_191326/Validation.json.
+
+Transitions ombrales : campagne antérieure de 162 contrôles réussis sur deux pairs avec 60 ms de latence simulée et 3 % de pertes. Six recrutements des trois espèces, T puis Y, conservation des identités et de la mana, parents de matériaux, masques et poses sont suivis. Y relance bien son rituel de 6,2 s, avec corps révélé à 1,1 s. Placement, chance et mana initiale sont préparés ; dégâts, demandes réseau et touches T/Y suivent les chemins réels. Les images doivent être jugées séparément : ces contrôles ne constituent pas un test de FPS. Preuve : ShadowTransitions_20261024_185658/Validation.json.
+
+Menu et collection : 90 contrôles réussis dans les mêmes conditions réseau : quatre recrutements réels, I, 23 fiches, transfert rapide, confirmation de suppression, contrat serveur de dépôt, KO conservé, zoom optique, endurance et vie répliquées. Ce banc ne prouve pas un glisser-déposer physique à la souris ni les pixels du portrait KO. Preuve : ShadowMenuParity_20261024_190436/Validation.json.
+
+Combat réseau : 135 contrôles réussis. Sur deux pairs locaux, les vraies entrées ZQSD/souris de l’invité vérifient la direction du corps et de la caméra, les pas arrière/latéraux, le quatrième geste, Prisme, le relâchement et les changements arc/épée. Le sol répliqué est une fixture temporaire. Visée aux poings : 47 contrôles réussis avec clics droits/gauches réels, buste borné, réticule, sensibilité partagée, zoom et restitution avant arc/épée. Ce dernier banc ne valide pas l’équilibrage des dégâts ou des portées.
+
+Aigle : 17 contrôles réussis avec recrutement réel par l’invité, acquisition autonome, trajectoire et contact autoritaires sur une cible préparée. Alliés terrestres : 50 contrôles réussis des décisions loup/ours : acquisition sans ordre F, obstacle, distances bornées, propriétaire KO, absence de tir ami, contact et interruption par le vrai rappel T. Affiliations/PV/positions sont injectés, vitesse de marche nulle : ce banc ne valide ni la navigation ni toutes les décisions de meute solo.
+
+Ruban Prisme et ray tracing : consolidation de 13 critères à partir du test natif de géométrie et du banc combat ci-dessus, pas 13 nouvelles parties. Les 31 composants de chaque pair ont tous soumis leur géométrie au rendu RT (776 soumissions hôte, 955 invité), sans attente ni avertissement dans l’extrait de journal surveillé. Le rendu RT est conservé ; cela ne prouve ni gain FPS ni récupération après une éviction forcée.
+
+Animation distante : 68 contrôles réussis dans Runtime_Smoothing_20261024_192552.json. Quatre cas hôte ↔ invité, d’abord sans perturbation puis 60 ms de délai sortant et 3 % de pertes sur chaque liaison (environ 120 ms aller-retour synthétique). De vraies touches produisent une translation dans chaque segment ; le quatrième geste, Prisme et le retour au repos sont observés sur chaque pair. Aucune pose figée, aucun intervalle de translation arrêtée pendant le déplacement ni correction de montage au-delà de 80 ms ne sont observés dans ces fenêtres.
+
+Le lissage natif reste à 80 ms en translation et 60 ms en rotation. L’essai à 120 ms de 19 h 33 n’a pas appliqué ce réglage aux instances : le banc l’a rejeté avant la mesure et les valeurs par défaut ont été restaurées. Aucun gain à 120 ms n’est revendiqué. L’ancien rapport de 19 h 17 est exclu : ses entrées ne déplaçaient pas les acteurs. Les mesures actuelles portent sur deux PIE locales, pas Steam ou huit joueurs, et ne constituent pas une garantie subjective de fluidité. Les captures right_Guest/back_Guest montrent le viewport hôte et ne servent pas de preuve visuelle de fluidité de l’invité.
+
+Les huit forts sont installés et relus depuis les cartes enregistrées. Le niveau conserve son chemin historique /Game/Maps/Multijoueur/L_Quatre_Forts. Il contient 56 créatures naturelles : 40 loups, 8 ours et 8 aigles, soit le double des 28 créatures initiales. Les huit points de départ du terrain et du salon sont présents ; les identités et placements des éléments originaux surveillés sont conservés. La relecture MultiplayerEightV35/Verify_Installed.json est réussie.
+
+Admission au salon : le banc séparé Admission_Ninth.json est réussi : huit joueurs admis, indices et couleurs uniques, neuvième demande refusée avec retour dans Base. Le dernier Runtime_EightPlayers.json a passé le voyage des huit joueurs, leurs forts et la navigation, mais reste en échec sur l’observation Prisme 0:1. Le déplacement, l’animation et le quatrième geste ont été vus pour cette paire ; cela ne valide pas les autres observations interrompues ni les huit rituels non exécutés.
+
+La navigation enregistrée permet les trajets contrôlés dans les cours des huit forts et depuis leur extérieur vers le centre. Les 48 créatures terrestres sont projetées sur une surface navigable. La génération reste dynamique ; seul le recalcul forcé au chargement est désactivé après construction et sauvegarde des données. Dans une comparaison de rechargements du même éditeur, à carte et réglages identiques, la navigation est prête en 8,094 s contre 37,797 s. Ce résultat concerne ce rechargement à chaud, pas les FPS, un premier lancement du jeu ni un exécutable distribué.
+
+Le cristal du nexus ne provoque plus de reconstruction permanente. L’audit natif retrouve 3 496 lignes de zones sales provenant exactement des huit composants Coeur sur environ deux secondes. Seule leur contribution à la navigation est désactivée ; socle, collisions, rotation, vie et destruction sont conservés. Base et terrain multijoueur ont été reconstruits et enregistrés. La rotation du cristal reste locale à chaque poste et peut être décalée d’un joueur à l’autre, comme demandé ; les dégâts et la destruction restent autoritaires.
+
+Avant correction, aucun des 86 relevés entre 3 et 89,391 s n’atteignait un état stable. Après correction, le premier relevé à 3 s est stable : zéro tâche et zéro zone sale, 2 204 tuiles et génération dynamique conservées. Ce sont des observations bornées, pas un temps exact d’achèvement « 90 → 3 s ». Un audit pendant le mouvement d’une porte montre des mises à jour de son battant, aucune du cristal : les recalculs utiles restent actifs.
+
+Navigation dynamique en partie : 19 contrôles réussis sur deux pairs locaux. Portes fermées puis ouvertes et remparts détruits produisent les chemins attendus sur les forts 0 et 7 ; la destruction autoritaire est répliquée. Les commandes de porte sont injectées par le banc. Preuve : Runtime_DynamicNavigation_20261024_190127.json.
+
+Les premières mesures d’images par seconde ont chevauché des travaux de navigation ; elles ne permettent pas d’attribuer un gain à l’optimisation. Deux nouveaux relevés comparent les charges courantes 28 créatures / 4 forts et 56 / 8, dans le même éditeur, avec une seule partie et une vue interne déclarée par Unreal en 1 280 × 720, qualité 3, résolution interne 100 %, même caméra et zéro tâche de navigation pendant les fenêtres.
+
+| Scénario | 28 créatures / 4 forts | 56 créatures / 8 forts
+
+| Repos · 15 s | Médiane 8,334 ms ; p95 9,576 ms | Médiane 8,584 ms ; p95 10,297 ms
+
+| Trois recrutements · 12 s | Médiane 8,788 ms ; p95 10,422 ms | Médiane 9,297 ms ; p95 11,140 ms
+
+Surcoût médian observé de la carte agrandie : +0,250 ms au repos et +0,509 ms pendant les recrutements. Les trois demandes sont espacées de 0,30 s, leurs effets se chevauchent. Aucune image au-delà de 33,33 ms dans ces quatre fenêtres. Ce sont des mesures uniques, avec coût de l’éditeur et du même échantillonneur, sans essai statistique répété. Elles ne mesurent ni huit joueurs réseau ni un gain par rapport à l’ancienne version. Les captures du banc incluent l’interface de l’éditeur et un viewport affiché plus petit ; elles ne sont pas des images plein écran de jeu. La capture nommée Idle est exécutée après la préparation des cadavres et ne prouve pas l’état visuel de la fenêtre CSV de repos. Aucun gain global de FPS ni fluidité garantie n’est annoncé. Preuves : 20261024_190852_after_control, 20261024_191008_after_expanded et Comparison.json sous PerformanceParityV35.
+
+Rapports conservés localement sous le dossier de vérification du lot, PerformanceParityV35 et MultiplayerEightV35. Le comparatif de navigation est Navigation_Reuse_20261024_181639.json. Aucune publication, opération Git ou nouvelle distribution n’accompagne cette mise à jour.
+
+Comparaison solo / multijoueur · Preuves V35 et contrôles restants.
+
+Correctif récent de l’aigle réseau : ses matériaux CimesV2/DuvetV12 n’étaient pas tous couverts par les variantes de dissolution initiales. Six variantes privées manquantes, bases et instances, complètent cette couverture sans remplacer les sources naturelles. L’installation EagleCorpseCoverage_20261024_201634_199419/Validation.json est réussie ; les textures, masques et réglages RT des composants source sont conservés. Le dernier contrôle étendu des transitions, antérieur à cette correction, échoue sur quatre observations du corps temporaire de l’aigle. Aucun nouveau résultat de transition après correction n’est revendiqué.
+
+Deux points restent ouverts : le dernier banc à huit joueurs a passé le voyage, la navigation et la préparation des déplacements, puis s’est arrêté car la géométrie Prisme n’a pas été observée pour une paire joueur/observateur. Le test complet de présentation à huit n’est donc pas validé et les huit recrutements simultanés n’ont pas été exécutés. Les variantes manquantes du cadavre d’aigle réseau ont été ajoutées et leur installation vérifiée, mais les transitions n’ont pas été rejouées après cette correction.
+
+La migration réelle des anciennes sauvegardes reste différée à la demande de l’équipe ; ses règles natives seulement ont été testées. Les essais locaux ne prouvent pas une partie Steam sur huit PC. Les rapports en échec sont conservés. Documentation locale, sans publication, Git ni nouvel exécutable.
+
+Impacts et surfaces · vérification solo V34 en cours
+
+Point du 24 octobre 2026 : les contrôles locaux V34-D du sang et des surfaces animées sont réussis. Le flash de contact à l’épée reste en correction visuelle ; le lot V34 complet n’est donc pas clôturé. Aucun état de l’éditeur normal n’est déduit de ces scènes isolées. Les rapports V32 et V33 gardent leurs preuves datées.
+
+La campagne de surface utilise de vraies collisions de flèches et une perte effective de PV dans une scène préparée. Elle compare le loup, l’ours, l’aigle, le vêtement, la peau nue visée au visage et les cheveux de l’avatar. Ce sont des cas de contrôle isolés, pas une partie jouée librement ni un parcours multijoueur.
+
+Les prises de vue rapprochées, de face et de profil, attendent la disparition des gerbes en vol pour montrer la tache. Le démarrage du repos a été décalé d’une image dans la fixture et l’ours emploie son repos V2 actuel. Les six cas ont ensuite montré une déformation réelle des taches ; les anciens essais immobiles ne servent pas de preuve finale. Les marqueurs d’alerte et les effets d’attaque de l’IA sont masqués seulement pour la lecture des captures ; les matériaux des cibles ne sont pas remplacés. Les flèches restent visibles sur les photos d’impact, puis leur géométrie est masquée pour inspecter la surface. Le cadrage est recentré sur le point réellement atteint.
+
+Le rapport relève la géométrie candidate, celle conservée par le masque et celle retenue après simplification. Il distingue les triangles de surface éventuellement omis des mèches de garde écartées. La simplification vise 1 024 triangles par tache, avec un plafond global de 24 576 triangles et retrait des plus anciennes marques : dépasser la cible individuelle ne constitue pas à lui seul un échec. L’empreinte conservée, l’erreur de surface et la somme de géométrie active doivent être contrôlées. Les sommes d’aires projetées comptent séparément les couches superposées ; elles ne mesurent pas à elles seules la couverture visuelle.
+
+Les captures natives brutes et les diagnostics de déformation, de morphs et de coût local doivent être examinés ensemble. Les vérifications numériques n’approuvent pas automatiquement l’aspect artistique ; aucun benchmark global de FPS n’est déduit du temps de mise à jour d’une tache. Le bilan global et l’état d’activation seront ajoutés après résolution du flash de contact. Sa présence technique et ses compteurs passent, mais les captures D ne confirment pas encore sa lisibilité.
+
+Résultats du sang V34-D : SurfaceQuality_20261024_163211 réussit 118 contrôles, avec deux taches et une déformation mesurée pour chacun des six cas ; aucune surface supportée omise. Maximum simultané relevé : 24 250 triangles pour un plafond de 24 576. Les gardes sont séparées : une tache de loup écarte 67 triangles de mèches de garde. La simplification bornée coûte environ 6,28–6,59 ms lorsqu’elle travaille ; création totale jusqu’à 52,18 ms, sans conclusion sur les FPS globaux. La session de surface s’est terminée sans erreur de nettoyage ni package modifié. Runtime_20261024_162912 réussit 34 contrôles sur contacts, dégâts réels, exclusions et nettoyage ; sept tests natifs D sont réussis. Le banc de projections complémentaires et le flash visuel restent à intégrer au bilan global.
+
+Les sections V33 et V32 ci-dessous restent les résultats de leurs propres campagnes datées. La validation Steam à un compte ne valide pas ce nouveau lot visuel solo, et V34 ne constitue pas un port des impacts vers le réseau.
+
+Changements d’impacts V34 · Surfaces animées.
+
+Invitations Steam · validation locale V33
+
+Rapport du 24 octobre 2026 : validation locale réussie pour le parcours d’invitation. Le contrôle Steam réel utilise un seul compte ; il ne valide pas l’arrivée d’un ami depuis un autre PC.
+
+Trois tests natifs réussis : Avatar.Network.InviteCompatibility, Avatar.Network.Nicknames et Avatar.Network.SteamInviteFlow. Ce dernier emploie des notifications et sessions Steam simulées pour contrôler l’attente au démarrage, la destination précise, les opérations déjà en cours, le changement de salon, les doublons et les refus. Il ne correspond pas à une invitation réellement reçue par un second compte.
+
+Contrôle Steam réel à un compte : hôte prêt ; bouton Inviter disponible ; salon réel compatible ; recherche par code terminée ; pilote SteamSocketsNetDriver en service ; écouteur SDK d’acceptation enregistré. Aucun résultat de connexion distante n’est déduit de ces contrôles.
+
+Relevé de l’éditeur normal le 24 octobre 2026 à 14 h 41 : PID 42204, module UnrealEditor-AvatarRuntime-SteamInvitesV33a.dll, carte L_Base_Nexus, hors partie PIE, démarrage prévu à un joueur et aucun package modifié. Les onze sauvegardes surveillées sont identiques au relevé frais pris après la fin de la partie précédente de l’équipe. Ce constat ne revient pas à restaurer les sauvegardes plus anciennes de V32.
+
+Limites : invitation et arrivée réelles entre deux comptes Steam sur deux PC encore à tester ; AppID de développement 480 ; lancement automatique de la bonne application depuis l’état fermé non certifié. Aucun nouveau distribuable, aucune publication et aucun port multijoueur des mouvements, impacts ou disparitions solo V32. Les rapports V32 ci-dessous gardent leur date, leur module observé et leurs propres conditions.
+
+Rapport final des invitations Steam V33 · Parcours depuis le hub et limites Steam.
+
+État vérifié · solo V32 · 24 octobre 2026
+
+Le lot V32 ajoute l’orientation du combo principal vers la caméra avec des pas latéraux, une dissolution du cadavre naturel jusqu’à 1,85 s avec les flèches incrustées, et des impacts de sang/étincelles sur les pertes effectives de PV. Il concerne le solo. Les six campagnes locales et les trois tests natifs du rapport V32 sont réussis ; les captures finales ont été inspectées. Le ressenti en partie libre reste à apprécier par l’équipe, sans benchmark global de FPS ni validation réseau dans ce lot.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches.
+
+Les rapports et captures V27 à V31 ci-dessous décrivent leurs campagnes datées. Le bilan V32 et ses captures de test s’ajoutent à cet historique ; aucune publication Git/GitHub ni livraison distribuable n’a été faite dans ce lot.
+
+Bilan de validation V32
+
+Le rapport final V32 du 24 octobre 2026 est réussi. Les six campagnes ci-dessous restent distinctes : leurs nombres de contrôles ne représentent pas autant de situations de partie libre.
+
+| Campagne | Contrôles réussis | Conditions et portée
+
+| Direction et pas latéraux de l’épée | 36 / 36 | Vraies entrées Enhanced Input dans huit directions ; caméra et sélection d’arme. Contrôles géométriques de contact, sans application de dégâts dans ce scénario.
+
+| Cadavres et flèches : fonctionnement | 236 / 236 | Impacts de flèches réels, mort et recrutement Blueprint. Créatures préparées et immobilisées ; flèches de test sans dégâts ni gravité ; réussite/échec et interruptions contrôlés.
+
+| Cadavres et flèches : campagne avec captures | 107 / 107 | Scènes isolées avec caméra temporaire et temps ralenti à × 0,35 ; contrôles séparés des captures.
+
+| Taches du cadavre et réapparition de l’allié | 161 / 161 | Trois recrutements réels préparés : flèches à 7 dégâts avant la mort, apparition puis observation à +1 s et +3 s. Positions tenues pour le cadrage ; animations et matériaux continuent à évoluer ; temps × 0,35.
+
+| Impacts de sang et d’épée | 24 / 24 | Mélange d’entrées naturelles et de cas de dégâts préparés : contact réel, absence d’effet sans perte de PV, trois espèces, déformation et nettoyage des taches.
+
+| Projections et surfaces réceptrices | 30 / 30 | Dégâts positifs déclenchés explicitement ; trajectoires et collisions naturelles des gouttes. Sol, mur, arbre, avatar, autre créature, plafonds et expiration. Ce scénario ne valide pas les entrées de jeu normales.
+
+Trois tests natifs sont réussis : Avatar.Combat.BloodPatch.ClipAndDeform, Avatar.Combat.ImpactSurfaceIndex.ConservativeWeights et Avatar.Combat.ImpactSurfaceIndex.RealMeshes. Le microbanc des maillages réels porte sur 108 rayons dans des poses de référence fixes ; il ne mesure pas les FPS globaux du jeu.
+
+Inspection visuelle : les projections au sol et au mur ont des contours organiques rouge sombre et de petites gouttes satellites ; les anciens rectangles de projection et le diagnostic UV jaune sont absents. Les taches sur les corps restent plus ou moins visibles selon le pelage, la lumière et l’angle de vue. Certaines surfaces de l’avatar et de l’autre ours sont masquées par le cadrage ; les assertions fonctionnelles complètent ces images.
+
+Relevé en lecture seule du 24 octobre 2026 à 14 h 14 : l’éditeur normal de l’équipe, PID 35608, exécutait une partie sur L_Base_Nexus avec un joueur et le module UnrealEditor-AvatarRuntime-ImpactsV32f.dll ; aucun package modifié n’était signalé. Cette partie a été préservée, sans enregistrement d’asset par le contrôle. Ce constat décrit l’instant du relevé, pas un éditeur laissé hors partie.
+
+Les 75 assets sources surveillés sont préservés. Parmi les cinq fichiers de sauvegarde relevés, trois étaient identiques au relevé initial ; Ombres_Solo_V23.sav et sa copie .bak avaient changé pendant la partie de l’équipe. Les fichiers courants ont été conservés et copiés, sans retour à une ancienne sauvegarde.
+
+Limites : scènes locales contrôlées, aucun essai Steam/Internet ni port multijoueur de V32, aucun benchmark global de FPS et aucun nouvel exécutable distribuable. Les taches suivent la déformation par les os, pas le tissu simulé ni les morphs GPU. Les effets sont procéduraux et originaux ; les packs payants cités n’ont pas été achetés ou importés. Le ressenti artistique reste à apprécier en jouant.
+
+Rapport final V32 : preuves, sauvegardes et limites · Capture du contact à l’épée · Captures des projections au sol et au mur.

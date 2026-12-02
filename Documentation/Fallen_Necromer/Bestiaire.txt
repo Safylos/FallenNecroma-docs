@@ -1,0 +1,74 @@
+Choisis une espèce pour ouvrir son dossier. Tu y retrouveras les cinq mêmes rubriques, dans le même ordre : Modèle et apparence, Attaques, Animations, IA et alliés et Version ombrale et IA alliée.
+
+Les sept espèces recrutables
+
+Dans le Nexus et sur la carte des forts, ces créatures existent à l’état sauvage et peuvent rejoindre ton équipe sous forme d’ombres. Ouvre une fiche pour reconnaître une attaque, savoir comment y réagir et retrouver le comportement de l’allié.
+
+-
+[Image : Loup] Images/Actuel/Loup_Modele.png
+Loup
+La meute, le bond et la griffe boréale.
+
+-
+[Image : Ours] Images/Actuel/Ours_Modele.png
+Ours
+La charge du grizzly et les deux griffes en posture debout.
+
+-
+[Image : Aigle] Images/Actuel/Aigle_Modele.png
+Aigle
+Les passes de serres et le piqué.
+
+-
+[Image : Tigre] Images/Guide_Decembre/Tigre_Duel_Nexus.jpg
+Tigre
+Le bond griffé et le hurlement qui immobilise.
+
+-
+[Image : Murène] Images/Guide_Decembre/Murene_04_Profil_Galerie.jpg
+Murène
+La nage ondulante et le tir électrique annoncé.
+
+-
+[Image : Mouette] Images/Guide_Decembre/Mouette_02_Profil_Galerie.jpg
+Mouette
+Le survol avec largage d’œuf et les coups de bec.
+
+-
+[Image : Corbeau] Images/Guide_Decembre/Corbeau_01_Profil_Galerie.jpg
+Corbeau
+Les coups d’ailes et les cercles autour de la cible.
+
+Pour former ton groupe, consulte le guide du recrutement, de la réserve et du soin.
+
+Les cinq autres espèces de la galerie
+
+Tu peux examiner ces cinq espèces sur les socles de la galerie. Leur fiche distingue les modèles exposés, les variantes étudiées et les comportements envisagés pour le jeu.
+
+-
+[Image : Varan de Komodo] Images/Guide_Decembre/Galerie_Komodo_Portrait.jpg
+Varan de Komodo
+La variante 05 à la robe ocre.
+
+-
+[Image : Lama] Images/Guide_Decembre/Galerie_Lama_Portrait.jpg
+Lama
+Le modèle exposé sous le nom de Lama 02.
+
+-
+[Image : Gorille] Images/Guide_Decembre/Galerie_Gorille_Portrait.jpg
+Gorille
+La silhouette et le pelage du Gorille 04.
+
+-
+[Image : Éléphant] Images/Guide_Decembre/Galerie_Elephant02_Portrait.jpg
+Éléphant
+Les différences entre l’ancien modèle et Éléphant 02.
+
+-
+[Image : Sauterelle] Images/Guide_Decembre/Galerie_Sauterelle_Ancienne.jpg
+Sauterelle
+Le modèle historique agrandi sur son socle.
+
+La liste des 34 présentations indique les différentes robes, formes ombrales et versions historiques des douze espèces. La galerie se visite depuis l’éditeur.
+

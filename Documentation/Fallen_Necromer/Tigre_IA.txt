@@ -1,0 +1,10 @@
+Les points de départ
+
+Le tigre solitaire du Nexus commence dehors, à l’est de l’enceinte. Sur la carte multijoueur des huit forts, les deux tigres d’une nouvelle partie partent à proximité de sorties donnant vers le centre. La reprise d’un monde sauvegardé peut rendre un tigre blessé ou conserver son absence.
+
+Quand le tigre te poursuit
+
+Il suit la position du joueur visible et peut réajuster sa course après un virage. Pour bondir, il anticipe le déplacement de sa cible et vérifie que le passage est libre. Une fois le bond engagé, le tigre continue sur la direction choisie. À portée de patte, il peut passer à la griffe au sol. Réagir à l’approche et au cri.
+
+La distance d’arrêt dépend aussi de l’animal qu’il affronte. Dans le duel frontal du Nexus, les deux tigres ont gardé environ 7,5 cm entre leurs museaux tout en se touchant avec les griffes. Cette mesure correspond à cette pose de face. Voir le face-à-face dans le Nexus.
+

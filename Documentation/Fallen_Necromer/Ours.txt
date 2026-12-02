@@ -1,3 +1,9 @@
+[Image : Ours en vue de référence dans le projet] Images/Actuel/Ours_Modele.png
+
+Ours · modèle et apparence. Parcourir les douze espèces.
+
+Les premiers essais de posture debout et de pivot restent consultables dans le dossier technique historique de l’ours.
+
 Retrouver le grizzly du Nexus
 
 Le grizzly sauvage commence à l’extérieur des remparts. Le contrôle du déplacement a suivi sa poursuite et son retour dans cette zone. Son pelage et celui de l’allié ombral ont été dégagés autour des yeux. Les vues rapprochées montrent les iris du corps utilisé au Nexus.
@@ -349,3 +355,15 @@ Références techniques : réduction avec groupe de sommets — Blender ; option
 Téléchargement : OursStylisé.glb, 80 607 288 octets. SHA-256 : b1aacf2d6705fb37b9ce4a0b51276fc0d6d4336203a4270ac87dada99319c65a. Mise à jour : 17 octobre 2026.
 
 Sources du corps animé et pelage V6 mises à jour le 19 octobre 2026. Les retouches statiques V1 à V3 restent archivées ; la validation du combat est suivie dans le guide des animations et de l’IA.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Présentation du combat et recrutement · solo V32
+
+Le corps naturel reçoit les nouveaux impacts de sang sur perte effective de PV ; les taches suivent sa surface animée. Après recrutement réussi, le cadavre et les flèches incrustées suivent la transition V32. Ces effets ne remplacent pas le modèle ni les animations de l’espèce.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches. Contrôles V32 réussis dans les scènes de test isolées ; périmètre solo.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

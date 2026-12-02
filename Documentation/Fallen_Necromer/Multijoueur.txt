@@ -1,3 +1,9 @@
+Quel code partager après une reprise
+
+Dans la version de décembre, Reprendre la partie recrée le salon de l’hôte et récupère le code de huit caractères enregistré avec son monde, lorsqu’il est valide. Une sauvegarde ancienne qui ne contenait pas encore de code en reçoit un. Après reprise, utilise Copier pour partager le code affiché. La procédure d’octobre qui demandait systématiquement un nouveau code décrit l’ancien comportement.
+
+Le code sert à trouver le salon. L’identité du compte Steam permet de retrouver son fort, son inventaire et ses ombres même après un changement de pseudo. Les essais locaux de décembre ont vérifié la règle de conservation du code et la reprise d’une équipe avec son expérience. L’essai par Internet entre deux comptes distincts reste ouvert. Reprendre et comprendre la sauvegarde du monde
+
 Rejoindre le salon d’un ami · 2 décembre 2026
 
 Dans le menu Multijoueur, renseignez votre pseudo. L’hôte crée le salon, puis partage son code ou choisit Inviter des amis Steam dans le hub. La version réseau de décembre est 261201001. Elle figure dans le menu multijoueur et près du code du salon. Le salon prévoit huit places, hôte compris.
@@ -469,3 +475,91 @@ Dépannage et prochaines vérifications
 Avant envoi à un ami : exécuter un vrai essai à deux comptes Steam, vérifier création, invitation, code, voyage, combat, fermeture brutale d’invité et reprise d’hôte. Ce sera aussi le moment de mesurer le débit et les corrections en conditions réelles. Le packaging reste volontairement reporté.
 
 Document établi à partir du code, des assets et des essais locaux du projet. Les valeurs d’asset, de classe et d’instance sont distinguées lorsqu’elles diffèrent. Les évolutions ultérieures nécessitent une mise à jour de cette documentation.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Huit joueurs et rapprochement du solo · V35
+
+24 octobre 2026 · Prêt pour essai utilisateur — validation partielle. Les tests ont été arrêtés à la demande de l’équipe. L’éditeur normal est ouvert sur Base, hors partie, avec un joueur solo et le module V35 utilisateur. Aucune validation globale à huit joueurs n’est annoncée.
+
+Les huit forts sont installés et relus depuis les cartes enregistrées. Le niveau conserve son chemin historique /Game/Maps/Multijoueur/L_Quatre_Forts. Il contient 56 créatures naturelles : 40 loups, 8 ours et 8 aigles, soit le double des 28 créatures initiales. Les huit points de départ du terrain et du salon sont présents ; les identités et placements des éléments originaux surveillés sont conservés. La relecture MultiplayerEightV35/Verify_Installed.json est réussie.
+
+Admission au salon : le banc séparé Admission_Ninth.json est réussi : huit joueurs admis, indices et couleurs uniques, neuvième demande refusée avec retour dans Base. Le dernier Runtime_EightPlayers.json a passé le voyage des huit joueurs, leurs forts et la navigation, mais reste en échec sur l’observation Prisme 0:1. Le déplacement, l’animation et le quatrième geste ont été vus pour cette paire ; cela ne valide pas les autres observations interrompues ni les huit rituels non exécutés.
+
+Impacts réseau : 32 contrôles réussis sur un hôte local et un véritable client PIE distant. Sur loup, ours et aigle, le serveur applique la perte de PV, la réplique et confirme une seule fois le contact ; chaque poste rendu présente l’effet et la tache. Un contact sans dégâts ne crée pas d’effet. Un vrai clic d’épée du client atteint aussi le serveur et déclenche les étincelles. Les gerbes expirent sur les deux postes ; les sauvegardes utilisateur, préférences et packages sont préservés. Preuve : NetworkImpacts_20261024_181806/Validation.json. Ce banc ne valide pas toutes les attaques, l’IA de l’aigle ou Steam/Internet.
+
+Transitions ombrales : campagne antérieure de 162 contrôles réussis sur deux pairs avec 60 ms de latence simulée et 3 % de pertes. Six recrutements des trois espèces, T puis Y, conservation des identités et de la mana, parents de matériaux, masques et poses sont suivis. Y relance bien son rituel de 6,2 s, avec corps révélé à 1,1 s. Placement, chance et mana initiale sont préparés ; dégâts, demandes réseau et touches T/Y suivent les chemins réels. Les images doivent être jugées séparément : ces contrôles ne constituent pas un test de FPS. Preuve : ShadowTransitions_20261024_185658/Validation.json.
+
+Menu et collection : 90 contrôles réussis dans les mêmes conditions réseau : quatre recrutements réels, I, 23 fiches, transfert rapide, confirmation de suppression, contrat serveur de dépôt, KO conservé, zoom optique, endurance et vie répliquées. Ce banc ne prouve pas un glisser-déposer physique à la souris ni les pixels du portrait KO. Preuve : ShadowMenuParity_20261024_190436/Validation.json.
+
+Combat réseau : 135 contrôles réussis. Sur deux pairs locaux, les vraies entrées ZQSD/souris de l’invité vérifient la direction du corps et de la caméra, les pas arrière/latéraux, le quatrième geste, Prisme, le relâchement et les changements arc/épée. Le sol répliqué est une fixture temporaire. Visée aux poings : 47 contrôles réussis avec clics droits/gauches réels, buste borné, réticule, sensibilité partagée, zoom et restitution avant arc/épée. Ce dernier banc ne valide pas l’équilibrage des dégâts ou des portées.
+
+Aigle : 17 contrôles réussis avec recrutement réel par l’invité, acquisition autonome, trajectoire et contact autoritaires sur une cible préparée. Alliés terrestres : 50 contrôles réussis des décisions loup/ours : acquisition sans ordre F, obstacle, distances bornées, propriétaire KO, absence de tir ami, contact et interruption par le vrai rappel T. Affiliations/PV/positions sont injectés, vitesse de marche nulle : ce banc ne valide ni la navigation ni toutes les décisions de meute solo.
+
+Ruban Prisme et ray tracing : consolidation de 13 critères à partir du test natif de géométrie et du banc combat ci-dessus, pas 13 nouvelles parties. Les 31 composants de chaque pair ont tous soumis leur géométrie au rendu RT (776 soumissions hôte, 955 invité), sans attente ni avertissement dans l’extrait de journal surveillé. Le rendu RT est conservé ; cela ne prouve ni gain FPS ni récupération après une éviction forcée.
+
+Animation distante : 68 contrôles réussis dans Runtime_Smoothing_20261024_192552.json. Quatre cas hôte ↔ invité, d’abord sans perturbation puis 60 ms de délai sortant et 3 % de pertes sur chaque liaison (environ 120 ms aller-retour synthétique). De vraies touches produisent une translation dans chaque segment ; le quatrième geste, Prisme et le retour au repos sont observés sur chaque pair. Aucune pose figée, aucun intervalle de translation arrêtée pendant le déplacement ni correction de montage au-delà de 80 ms ne sont observés dans ces fenêtres.
+
+Le lissage natif reste à 80 ms en translation et 60 ms en rotation. L’essai à 120 ms de 19 h 33 n’a pas appliqué ce réglage aux instances : le banc l’a rejeté avant la mesure et les valeurs par défaut ont été restaurées. Aucun gain à 120 ms n’est revendiqué. L’ancien rapport de 19 h 17 est exclu : ses entrées ne déplaçaient pas les acteurs. Les mesures actuelles portent sur deux PIE locales, pas Steam ou huit joueurs, et ne constituent pas une garantie subjective de fluidité. Les captures right_Guest/back_Guest montrent le viewport hôte et ne servent pas de preuve visuelle de fluidité de l’invité.
+
+12 tests natifs réussis : capacité, identités et migration simulée, intégrité des sauvegardes, invitations simulées, protection des forts, contacts sur os mobiles, géométrie du ruban, visée aux poings, passage de l’aigle et limites d’acquisition des alliés terrestres. Ils vérifient des règles de code, pas une partie complète ni une invitation Steam réelle. Preuve : Native_20261024_191326/Validation.json.
+
+Les sources de session, d’admission, de couleurs, de structures et de sauvegarde utilisent une capacité de huit joueurs. Leur validation complète à huit pairs reste ouverte. La migration distingue les nouvelles créatures V35 des anciennes absentes et doit préserver leurs identités, statistiques et attributions lors des reprises.
+
+Les invitations Steam conservent le parcours V33 vers le salon exact. Hôte et invité doivent utiliser la même version V35. Les tests locaux et le contrôle historique à un compte ne prouvent pas l’acceptation d’une invitation entre deux comptes sur deux PC. Aucun nouvel exécutable n’est produit.
+
+Comparaison solo / multijoueur · Preuves V35 et contrôles restants.
+
+Correctif récent de l’aigle réseau : ses matériaux CimesV2/DuvetV12 n’étaient pas tous couverts par les variantes de dissolution initiales. Six variantes privées manquantes, bases et instances, complètent cette couverture sans remplacer les sources naturelles. L’installation EagleCorpseCoverage_20261024_201634_199419/Validation.json est réussie ; les textures, masques et réglages RT des composants source sont conservés. Le dernier contrôle étendu des transitions, antérieur à cette correction, échoue sur quatre observations du corps temporaire de l’aigle. Aucun nouveau résultat de transition après correction n’est revendiqué.
+
+Deux points restent ouverts : le dernier banc à huit joueurs a passé le voyage, la navigation et la préparation des déplacements, puis s’est arrêté car la géométrie Prisme n’a pas été observée pour une paire joueur/observateur. Le test complet de présentation à huit n’est donc pas validé et les huit recrutements simultanés n’ont pas été exécutés. Les variantes manquantes du cadavre d’aigle réseau ont été ajoutées et leur installation vérifiée, mais les transitions n’ont pas été rejouées après cette correction.
+
+La migration réelle des anciennes sauvegardes reste différée à la demande de l’équipe ; ses règles natives seulement ont été testées. Les essais locaux ne prouvent pas une partie Steam sur huit PC. Les rapports en échec sont conservés. Documentation locale, sans publication, Git ni nouvel exécutable.
+
+Rejoindre un ami par invitation Steam · V33
+
+Le parcours V33 relie l’acceptation d’une invitation Steam à la connexion au salon précis de l’ami. Il n’est plus nécessaire de retrouver son code ou de confirmer une seconde fois dans le menu du jeu. Le code de salon reste une autre méthode de connexion.
+
+Depuis le hub
+
+- Sur chaque PC, ouvrir Steam et se connecter au compte voulu. Pour ce prototype, lancer d’abord le jeu en mode autonome, avec la même version et l’overlay Steam activé.
+
+- L’hôte crée ou ouvre son salon, puis utilise Inviter des amis Steam depuis le hub. Ce bouton est disponible pour l’hôte tant qu’une place reste libre parmi les quatre places, hôte compris.
+
+- L’invité accepte dans Steam. Le jeu conserve la destination de l’invitation et tente de rejoindre ce salon automatiquement. Si le démarrage, une opération de salon ou un changement de carte est encore en cours, il attend que le jeu soit prêt ; un message indique l’état de la connexion.
+
+Si un pseudo valide existe déjà dans le jeu, il est conservé. Sinon, le nom Steam fournit un pseudo temporaire compatible ; si ce nom ne peut pas être utilisé, le libellé « Joueur » est employé. Ce choix reste en mémoire et n’écrase pas le pseudo enregistré. L’identité persistante continue de dépendre du compte Steam, pas du pseudo affiché.
+
+Si l’invité occupe déjà un autre salon, le jeu le quitte avant de rejoindre la destination acceptée. Une notification répétée pour le même salon ne doit pas créer une seconde connexion. Quitter explicitement annule l’invitation en attente. La pause locale est levée au départ vers la carte réseau pour éviter de transporter un état de pause.
+
+Le jeu vérifie le projet, la version, les paramètres du salon et la présence d’une place libre. Un salon complet, fermé, expiré ou incompatible est refusé avec un message. L’invitation ne contourne pas la limite de quatre joueurs. Une nouvelle invitation peut être nécessaire après un refus ou une expiration.
+
+Développement Steam et vérifications
+
+Le projet utilise encore l’AppID de développement 480 ; aucun nouvel exécutable distribuable n’est livré par ce lot. Pour les essais, garder le jeu déjà ouvert en autonome est le parcours recommandé. Le mode Jouer intégré à l’éditeur ne constitue pas un test de connexion Internet Steam.
+
+Steam décrit le démarrage d’une application fermée avec +connect_lobby <identifiant du salon>, chemin pris en charge par l’intégration moteur. Avec l’AppID 480, le lancement automatique de la bonne application Fallen Necromer depuis l’état fermé n’est pas prouvé. Cette possibilité documentée par Steam n’est donc pas présentée comme un résultat du projet. Référence Steamworks sur l’acceptation d’une invitation de salon.
+
+Validation locale V33 réussie le 24 octobre 2026. Les trois tests natifs de compatibilité, de pseudos et de flux d’invitation sont réussis. Le test du flux utilise des notifications de session simulées : il ne représente pas l’acceptation réelle par un second compte Steam.
+
+Le contrôle Steam réel à un seul compte a réussi : hôte prêt, bouton d’invitation disponible, salon compatible, recherche par code terminée, transport SteamSocketsNetDriver et écouteur d’acceptation Steam enregistré. Aucun invité distant n’a rejoint le salon dans ce contrôle. L’essai à deux comptes sur deux PC et le lancement de la bonne application depuis l’état fermé avec l’AppID 480 restent à effectuer.
+
+Conditions exactes et bilan V33 · Rapport final des invitations Steam V33. Les preuves V32 restent celles de leur campagne solo datée.
+
+Ce lot traite les invitations et le passage entre salons. Il ne porte pas en multijoueur l’orientation d’épée, les pas latéraux, le sang, les étincelles ou les disparitions du lot V32.
+
+Repères techniques : AvatarSessions.cpp et AvatarSteamInviteBridge.cpp. La carte de hub actuelle est /Game/Maps/Multijoueur/L_Hub_Multijoueur. Le raccord utilise la session reçue à l’acceptation, attend le joueur local puis rejoint l’adresse publiée par l’hôte ; il ne se contente pas d’ouvrir une copie locale du hub.
+
+L’interface de sessions gère la création, la recherche, l’entrée et la sortie d’un salon ; son événement d’acceptation transmet la session choisie. Epic — Online Subsystem Session Interface · Epic — IOnlineSession. Steam fournit l’identifiant du salon demandé dans GameLobbyJoinRequested_t : Steam — ISteamFriends.
+
+Portée des nouveautés V32
+
+Ces nouveautés V32 concernent uniquement le solo. Aucun port de ces mouvements, impacts ou masques de disparition vers le multijoueur n’est annoncé. La protection des forts en réseau reste le correctif distinct déjà documenté.
+
+Les données et règles communes décrites dans le socle V27 restent une référence distincte : elles ne signifient pas que la nouvelle orientation d’épée, les pas latéraux, les impacts de sang ou la disparition des flèches sont portés en réseau.
+
+Épée et déplacements · Sang et étincelles · Cadavre et flèches. Contrôles V32 réussis en solo isolé ; cette campagne ne valide pas le multijoueur.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.

@@ -88,3 +88,12 @@ details#historique-aigle{margin-top:28px;border:1px solid #34495e}
 
 /* Documentation captures */
 .doc-capture{margin:1.5rem 0;padding:12px;background:#101f2d;border:1px solid #34495d;border-radius:10px}.doc-capture img{display:block;width:100%;max-height:650px;object-fit:contain;border-radius:6px}.doc-capture figcaption{padding:12px 4px 2px;color:#a9c5de;font-size:.93rem;line-height:1.6}
+
+/* Bestiaire : portraits des spécimens et accès aux fiches par le clavier. */
+.especes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:16px;list-style:none;padding:0}
+.especes li{min-width:0;padding:12px;background:#132435;border:1px solid #345064;border-radius:10px}
+.especes a{display:block}.especes img{display:block;width:100%;height:125px;object-fit:contain;background:#0c1421}
+.especes strong{display:block;margin-top:8px}.especes p{margin:4px 0 0;font-size:.92em}
+main figure img[width]{max-width:100%;height:auto}
+main{overflow-wrap:anywhere}
+@media print{.especes li{break-inside:avoid;background:white;border-color:#aaa}.especes img{height:85px}}

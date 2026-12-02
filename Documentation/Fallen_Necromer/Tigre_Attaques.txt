@@ -1,0 +1,14 @@
+Griffe au sol et bond griffé
+
+À courte distance, le tigre balaie de la patte l’espace devant lui. Trois traînées rouge orangé suivent la griffe boréale. À moyenne distance, il peut porter le coup en bondissant. Chaque geste inflige 10 dégâts au contact et repousse la cible une seule fois. Un mur derrière le joueur peut raccourcir ce recul.
+
+Lors des essais en solo, un déplacement en diagonale pendant l’armement a évité la griffe et la poussée. Un obstacle sur le trajet du bond a empêché son départ. Courir tout droit à découvert laisse au tigre la possibilité de te rattraper. Comment il prépare son approche.
+
+Hurlement bestial
+
+Le tigre s’arrête, ouvre la gueule et projette une onde conique orange et rouge. Le front de l’onde s’élargit en avançant. Si tu es atteint, ta pose se fige pendant 3 secondes. Tu retrouves ensuite le déplacement et le changement d’objet. Cette immobilisation a été observée sur l’hôte et l’invité lors de parties locales.
+
+[Image : Onde orange en forme de cône entre la gueule du tigre et un personnage placé devant lui.] Images/Guide_Decembre/Tigre_Onde_Conique.jpg
+
+L’onde est étroite près de la gueule du tigre. Sa partie la plus large se trouve du côté du joueur.
+

@@ -57,3 +57,153 @@ Les comptes rendus conservent leur date et leurs anciens chemins. L’état V27 
 - Retoucher une animation dans Blender
 
 Organisation documentaire du 23 octobre 2026 · État du projet V27.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Doigts des nouvelles mains · 4 novembre 2026
+
+La revue couvre 101 animations compatibles, dont 67 référencées examinées sur 134 gros plans des deux mains. Les rotations des doigts sont corrigées sur 48 séquences ; les autres pistes et durées sont conservées. Les 34 variantes historiques non référencées restent inchangées.
+
+Les déplacements, le saut, l’accroupissement, le dash, les prises épée/arc, la charge, le tir et la visée ont été contrôlés par entrées de jeu. Le combo debout garde ses quatre coups sur clics distincts ; maintien et chemin accroupi sont vérifiés. Les sources du combo précèdent ces corrections de doigts : les revalider après un futur réimport.
+
+Les alertes résiduelles d’étirement à la manchette recouverte ont été examinées visuellement. Cette revue ne garantit pas tous les mélanges de poses possibles et ne constitue pas une nouvelle recette réseau.
+
+Preuves et retour : rapport local des mains.
+
+Mouvements et surfaces animées · V35
+
+24 octobre 2026 · V35 en préparation et validation locale. Cette section décrit les changements présents dans les sources et les raccords à vérifier. Elle ne constitue pas un bilan de tests réussi. Les sections V34 et antérieures conservent leurs résultats datés ; elles ne prouvent pas le fonctionnement de V35 à huit joueurs.
+
+Le raccord réseau préparé réutilise les sources de marche avant de l’épée, leur lecture inversée pour le recul et les dérivés latéraux V32. Seul le bas du corps reçoit le mélange directionnel approprié ; la garde, le haut du corps et le geste d’épée restent séparés. Le quatrième geste garde son accélération ×1,20.
+
+À l’arc, le raccord des jambes hors visée est repris dans l’animation native réseau ; les branches de visée et les sources d’animation existantes sont conservées. La caméra n’est pas forcée par ce raccord. Les essais ZQSD, diagonales, cercle, arrêt, fin de combo et changement d’arme doivent être contrôlés par de vraies entrées sur deux pairs.
+
+Le sang V34 suit les triangles animés, leurs os et les morphs pris en charge. Le port réseau conserve les masques de fibres du pelage et du duvet, les normales lissées et un décalage submillimétrique. Les limites restent explicites : tissu simulé et déformations uniquement GPU non couverts ; pas de promesse générale de performance issue des seuls tests de surface.
+
+[Image : Tache rouge sombre suivant le pelage d’un ours dans le banc V34.] Images/V34/Sang_Ours.jpg
+
+Capture native V34, ours naturel dans un banc solo isolé. La tache suit la surface animée et conserve les fibres du pelage.
+
+[Image : Projection de sang visible sur la tenue de l’avatar dans une scène de test.] Images/V34/Sang_Avatar.jpg
+
+Capture native V34, tenue de l’avatar. Les poses et contacts sont ceux du test ; cette image ne valide pas la réplication ni la simulation de tissu.
+
+Matrice des vérifications solo / multijoueur V35 · Conditions et preuves à compléter.
+
+Bilan solo V34 · taches sur les surfaces animées
+
+Bilan solo V34 clôturé le 24 octobre 2026. Les résultats locaux sont vérifiés dans leurs rapports : sept tests natifs, 34 contrôles d’interactions et de nettoyage, 118 contrôles des six surfaces et 33 contrôles de projections. Un complément de dix contrôles du premier coup après lancement neuf clôt la lisibilité du contact. Ce dernier essai utilise le module V35b en solo ; il ne valide pas le port réseau V35, qui reste présenté séparément au-dessus. Aucun état de l’éditeur normal ni accord sur le ressenti n’est déduit de ces tests.
+
+La marque suit les transformations des os et les morphs réellement liés à ses sommets, notamment le vent et le clignement lorsqu’ils affectent la zone touchée. Des normales lissées et des décalages submillimétriques limitent l’aspect de plaque au-dessus de la peau, des poils ou du duvet. Les masques des fibres sont conservés. Le tissu simulé et les déformations exclusivement calculées sur le GPU ne sont pas couverts ; un changement de niveau de détail incompatible fait disparaître progressivement la marque.
+
+La campagne D mesure une déformation des taches sur les six cas : loup, ours, aigle, vêtement, peau et cheveux de l’avatar. Douze marques sont observées ; les trois cas de l’avatar comportent des sommets liés à des morphs actifs. Les trois créatures valident surtout le suivi des os, sans morph lié sur les zones touchées. Les mouvements de l’IA sont suspendus et son repos est imposé pour la prise de vue ; les animations du modèle et le vent de l’avatar continuent. Les premiers essais immobiles de l’ours et de l’aigle restent historiques, remplacés après correction du démarrage du repos dans la fixture.
+
+Aucun triangle de la surface supportée n’est omis dans ces douze marques. Les mèches de garde plafonnées sont comptées séparément : jusqu’à 67 triangles de garde écartés dans le cas observé. La simplification conservatrice vise 1 024 triangles sans réduire l’empreinte, mais une grande marque dense atteint 14 651 triangles ; le total mesuré reste à 24 250 pour un plafond global de 24 576. L’erreur géométrique maximale mesurée de la simplification est de 0,0228 cm environ. Le coût de simplification atteint 6,28 à 6,59 ms lorsqu’elle utilise son budget ; la création complète monte à 52,18 ms. Ce sont des mesures de ce banc, pas des FPS en partie libre.
+
+Les 118 contrôles réussis vérifient les dégâts réels des flèches, les captures natives, le suivi animé, l’absence d’effondrement géométrique, les budgets et le nettoyage. La présence de sommets animés ne suffit pas à certifier tous les angles de vue : les photos rapprochées complètent ces mesures. Les flèches sont masquées seulement après leurs impacts pour inspecter les surfaces. Les gestes du combo établis en V32 ne sont pas changés par ce lot de taches.
+
+[Image : Marque de sang sombre attachée aux fibres du pelage de l’ours.] Images/V34/Sang_Ours.jpg
+
+Scène de test isolée V34-D : marque sur le pelage de l’ours après deux vraies flèches. Repos animé, IA immobilisée ; cadrage rapproché après disparition des jets. Image native copiée sans retouche.
+
+[Image : Grande marque de sang mate sur le vêtement animé de l’avatar.] Images/V34/Sang_Avatar.jpg
+
+Scène de test isolée V34-D : grande marque sur le vêtement de l’avatar, animation et vent conservés. Les flèches sont masquées pour inspecter la surface. Image native copiée sans retouche.
+
+Rapport consolidé, limites et sources V34 · Flash, étincelles et projections.
+
+Épée face à la caméra et pas latéraux · solo V32
+
+Le combo principal à l’épée s’oriente de nouveau vers l’avant de la caméra. Le corps rejoint progressivement cette direction : limite de 420°/s pendant la préparation et la récupération, puis de 180°/s pendant la fenêtre active du coup. Le contact reste calculé devant l’orientation réelle du personnage ; déplacer seulement la caméra ne téléporte pas le volume de frappe.
+
+Des pas latéraux dédiés, issus de MagicMirror, accompagnent les déplacements de côté pendant la garde du combo principal solo. Le raccord agit sur le bas du corps et conserve les gestes du haut du corps. La marche avant et la lecture arrière déjà retenues, les déplacements à l’arc, la traînée Prisme et l’accélération × 1,20 du quatrième geste sont conservés.
+
+Le raccord latéral est limité au combo principal solo, au sol, en déplacement et hors accroupissement. Il conserve le haut du corps à partir de spine_01 et rejoint sa nouvelle pondération en 0,125 s au maximum. Le changement d’arme rend la main aux réglages de l’action suivante. Les anciens essais de pas Magic/Arc V29 restent datés dans l’historique ; ils ne décrivent pas cette nouvelle branche.
+
+Impacts de sang et étincelles · Cadavres et flèches pendant le recrutement
+
+Ces nouveautés V32 concernent uniquement le solo. Aucun port de ces mouvements, impacts ou masques de disparition vers le multijoueur n’est annoncé. La protection des forts en réseau reste le correctif distinct déjà documenté.
+
+Campagnes V32 terminées le 24 octobre 2026 : les six rapports de tests locaux et les trois tests natifs sont réussis ; les captures ont été inspectées. Cette validation solo ne constitue ni un benchmark global de FPS ni une approbation du ressenti en partie libre. Les rapports V29 et V31 conservés plus bas restent des résultats historiques distincts.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.
+
+Historique · direction des attaques et caméra libre en V31
+
+Dans V31, le personnage attaquait à l’épée dans sa direction de déplacement, avec la rotation progressive de la locomotion. À l’arrêt, il conservait son orientation ; tourner la caméra ne redirigeait pas la lame. Le volume de contact restait devant le corps. Ce choix historique est remplacé, pour le combo principal solo, par l’orientation vers la caméra décrite dans la section V32.
+
+V31 conservait la marche d’origine, son raccord de lecture arrière et le quatrième geste accéléré de 20 %. Les essais directionnels V29c/V29d étaient alors écartés. V32 conserve les lectures avant/arrière et la cadence du quatrième geste, mais ajoute de nouveaux pas latéraux MagicMirror : leur abandon n’est donc plus la règle actuelle. La restitution des réglages au changement d’arme reste nécessaire, y compris en fin de coup.
+
+Cette règle V31 avait remplacé le suivi de caméra et la limite distincte au contact des essais V29 ; V32 rétablit cette orientation progressive avec son propre raccord latéral. Les comptes rendus V29 ci-dessous sont datés ; leurs mesures d’alignement corps/caméra ne décrivent pas l’essai de caméra libre V31 ni une validation de V32. Vérifications V31 et conditions des essais. Essai solo uniquement ; ressenti à confirmer en jouant.
+
+Appuis directionnels avec l’arc · solo V31
+
+Hors visée, le personnage conserve la rotation habituelle vers son déplacement. Quand sa vitesse part momentanément de côté ou vers l’arrière, les jambes utilisent progressivement les pas directionnels déjà présents pour l’arc. Le haut du corps garde le port relâché de l’arme. En marche droite, la pose habituelle reprend ; en visée, le fonctionnement antérieur est conservé.
+
+Cette retouche de pose ne change ni la vitesse du joueur, ni ses commandes, ni la caméra. La vitesse locale des jambes est calculée après le déplacement du corps. Le raccord est réservé au solo, au sol, hors saut, esquive, accroupissement et montage d’attaque. Aucun clip d’origine n’est remplacé et aucun nouveau pas d’arc n’est ajouté à l’épée.
+
+Un premier essai consistant à orienter le corps sur sa vitesse a été écarté : il aggravait le retard de rotation lors du cycle rapide ZQSD. La version retenue conserve le pilotage habituel et corrige la pose des jambes. Les contrôles par entrées et la série d’inspection sans flou sont distingués dans le rapport V31 ; ils ne constituent pas un essai PvP.
+
+Historique · pas d’origine lus à reculons V29f
+
+Le raccord V29f lit la marche de base à l’envers lorsque la vitesse réelle passe derrière le corps. Dans l’essai V31, le personnage se tournait vers son déplacement avec les mêmes poses et le même BlendSpace. V32 conserve la lecture avant/arrière, ajoute le raccord latéral du bas du corps et rétablit l’orientation du combo principal vers la caméra. Le player avant/arrière varie de +1 à −1 ; les attaques du haut du corps gardent leur propre lecture.
+
+Le sens est déterminé par la vitesse réelle projetée sur l’avant du personnage. Au sol, en mouvement et sans accroupissement, le recul commence sous −15 cm/s et cesse au-dessus de −5 cm/s. Cet écart évite les changements répétés près de la limite. L’inversion complète de lecture prend au plus 0,125 seconde, sans remettre la phase des pas à zéro. À l’arrêt, en l’air ou accroupi, la lecture revient à +1. La garde V29d reste tenue pendant récupération et fondu, et le quatrième coup conserve son accélération de 20 %.
+
+Vérification V29f : 14 contrôles réussis dans une partie solo jetable pilotée par Enhanced Input. Après la première seconde de mise en garde, les 669 images échantillonnées du recul avec clics répétés ont toutes une lecture à −1, une garde active et un écart corps/caméra nul ; la marche avant et le repos retrouvent +1. Le graphe a été relu dans les éditeurs normal et isolé : ses 116 nœuds de poses précédents sont conservés, avec seulement le pin de vitesse et son lecteur connecté en plus. Les fichiers de marche, de course, du BlendSpace et du module natif V29d sont inchangés par empreintes. Les deux clips de locomotion n’ont ni root motion ni notifies à inverser.
+
+Trois captures natives ont été inspectées, sans être ajoutées au guide. Le banc utilise une caméra fixe, des clics de 0,06 seconde toutes les 0,18 seconde, un joueur protégé, une endurance entretenue et des interactions de porte suspendues ; il ne remplace pas une partie libre. L’éditeur de test a été fermé et l’éditeur normal laissé ouvert hors partie, sans package non enregistré. Les onze sauvegardes utilisateur sont inchangées. Le ressenti reste à essayer avec l’équipe ; aucun port multijoueur, nouvelle compilation native ou publication n’appartient à ce lot. Rapport V29f et périmètre exact.
+
+Historique · marche d’origine et correction de rotation V29e
+
+Choix historique de l’équipe pour V29e : reprendre la marche de base et corriger uniquement l’alternance de rotation pendant les clics d’épée en recul. Les animations de recul et de côté de l’essai V29c / V29d avaient été abandonnées pour ce combo. La référence retenue était à nouveau la pose SwordLocomotionV3, directement reliée au BasePose du masque d’attaque existant AnimGraphNode_LayeredBoneBlend_0. Les variables et le raccord directionnels ajoutés pour cet essai avaient été retirés de cette branche. Cette description du graphe V29e est historique : V32 conserve les lectures avant/arrière et ajoute un nouveau raccord de pas latéraux MagicMirror.
+
+La correction de direction reste conservée : le même pilotage tient la garde pendant la récupération, le fondu et la transition inertielle, puis pendant un délai supplémentaire de 0,18 seconde. La durée réelle de transition demandée est prise en compte, avec 0,28 seconde comme repli du montage. Cela évite de rendre momentanément l’orientation au déplacement entre deux clics rapprochés. Le saut, l’esquive autorisée en récupération, l’arme rangée ou une autre attaque rendent la main à leur comportement habituel. La condition SoloSwordGuardActive maintient le masque pendant ce raccord, sans substituer, dans V29e, de nouveaux pas aux animations d’origine. V32 conserve le raccord avant/arrière et ajoute ses propres pas latéraux MagicMirror.
+
+L’accélération de 20 % du quatrième geste et de son retour dédié reste conservée : × 1,20 sur [3,15 ; 4,40[ s et [10,90 ; 12,15] s source. Les trois autres coups, les repères de contact, les effets et les fenêtres de dégâts conservent leurs positions source. La cadence V29d est conservée en V32 ; la direction actuelle suit la caméra selon les limites décrites en tête de cette page. L’orientation sur le déplacement de V31 est historique.
+
+Relevé historique de validation V29e : les 116 nœuds du graphe de poses avaient retrouvé les mêmes noms, titres et connexions qu’avant l’ajout directionnel, dans l’éditeur normal et après rechargement dans un éditeur isolé. Neuf contrôles par entrées Enhanced Input avaient réussi ; après la première seconde d’acquisition, les 830 images échantillonnées du recul avec clics répétés avaient toutes conservé la direction de combat, avec un écart maximal nul entre corps et caméra. Le quatrième geste était à × 1,20. Deux captures natives avaient été inspectées pour confirmer le retour à la marche de base. Ces résultats décrivent V29e, sans valider le nouveau raccord latéral V32.
+
+Ce scénario utilise des clics Enhanced Input maintenus 0,06 seconde toutes les 0,18 seconde et un déplacement relatif à une caméra fixe, dans une partie jetable : personnages secondaires masqués et immobilisés, joueur protégé, endurance entretenue et ciblage de porte suspendu. Il ne remplace pas une partie libre. À la clôture V29e, l’éditeur normal était ouvert hors partie, sans package à enregistrer ; le module natif V29d et les onze fichiers de sauvegarde utilisateur étaient conservés. L’éditeur d’essai était fermé. Cet état de session est un relevé historique, pas celui de V32. Voir le rapport de restauration V29e. Les quatre tests natifs et 27 contrôles injectés de cycle restent ceux du module V29d, sans nouveau passage revendiqué. Le ressenti et l’équilibrage attendent l’essai de l’équipe ; aucun port PvP ou multijoueur ni publication n’est effectué.
+
+Historique · essai directionnel V29c / V29d abandonné
+
+Les pas Magic de recul et les pas latéraux d’arc de V29c/V29d avaient été essayés, puis rejetés par l’équipe. Leurs paramètres, contrôles et captures retracent cet ancien essai. Ils sont distincts des nouveaux pas latéraux MagicMirror V32, qui conservent la marche avant et sa lecture arrière déjà retenues.
+
+Les clics répétés en reculant pouvaient rendre la direction au déplacement pendant la récupération, puis reprendre la visée au coup suivant. La correction conserve le même pilotage de direction pendant la récupération, le fondu de sortie et la transition inertielle, puis ajoute 0,18 seconde pour raccorder une reprise rapprochée. La disparition du poids du montage ne marque pas nécessairement la fin du mouvement visible : la durée de transition demandée est prise en compte, avec 0,28 seconde comme valeur de repli du montage. Le saut, l’esquive, le changement d’arme ou une autre attaque rendent immédiatement la main à leur comportement habituel.
+
+Dans cet essai directionnel abandonné, les jambes du combo principal en mouvement utilisaient la vitesse réelle projetée sur les axes avant et droit du personnage : elles peuvent reculer ou se déplacer latéralement au lieu de rejouer une marche avant. Le BlendSpace d’essai dédié BS_Epee_Jambes_Directionnelles_Solo, sous /Game/Avatar/Personnalisation/Animations/Locomotion/Epee, conserve les clips et taux d’attente, marche et course avant de l’épée ; les côtés réutilisent les clips d’arc existants sans les modifier. Pour le recul, deux clips dédiés proviennent des sources FBX du pack Magic : AN_Epee_Recul_Solo et AN_Epee_ReculCourse_Solo. Leur mouvement est converti de root vers pelvis et leur déplacement horizontal retiré, sans redresser artificiellement le bassin. Les taux sont respectivement 1,5319 à 170 cm/s et 1,6334 à 500 cm/s, calculés à partir du déplacement d’origine. Les FBX sources et les BlendSpaces d’origine de l’épée et de l’arc restent conservés. Le haut du corps est préservé dès spine_01 avant le masque d’attaque. Un retour à la pose précédente protège le saut, l’accroupissement et les autres actions. Cette insertion reste limitée au combo principal solo et à son raccord de récupération ; elle ne remplace pas toute la locomotion du jeu.
+
+Le quatrième geste est lu à × 1,20 sur la phase source [3,15 ; 4,40[ s et sur sa sortie dédiée [10,90 ; 12,15] s. Les autres coups gardent leur vitesse précédente. Aucun contact, marqueur de dégâts, repère d’effet ni borne de section n’est déplacé dans la source : le quatrième geste et ses effets synchronisés arrivent simplement plus vite en temps réel. La vitesse d’instance est restaurée à la sortie de ces phases ou à l’interruption.
+
+Vérification finale dans l’éditeur de test avec le module V29d : les quatre tests natifs FourthCutPlayback, GuardExit, Placement et Timing réussissent. Le banc à phases et états imposés runtime_lifecycle.json passe 27 contrôles : vitesse du quatrième geste et restauration, garde pendant récupération et transition inertielle, délai de reprise, retour des réglages antérieurs et priorité de l’esquive, du saut ou du rangement de l’arme. Ce banc appelle directement les fonctions natives ; il ne valide pas une partie libre ni des dégâts.
+
+Clics et recul dans une partie de test distincte : runtime_backpedal_after_isolated.json passe 9 contrôles. Les clics sont envoyés à Enhanced Input pendant 0,06 seconde toutes les 0,18 seconde, avec déplacement continu relatif à une caméra fixe. Après la première seconde d’acquisition de la visée, aucune image échantillonnée de la phase de clics répétés en recul ne perd la garde ; l’écart maximal observé entre orientation du corps et direction de la caméra est de 0°. Le quatrième geste est observé à × 1,20 et les autres phases à × 1. Trois captures natives de ce banc ont été inspectées.
+
+Le banc conserve le point de départ de la carte, mais masque et immobilise les autres personnages, protège le joueur et maintient son endurance à 2 000 pour la durée de l’observation. Le contrôleur de porte est temporairement suspendu dans cette seule partie jetable : un premier essai avait rencontré l’interaction « Fermer la porte », qui interrompait l’attaque et faussait la mesure du recul. Aucun asset de carte n’est modifié. Ce contrôle ciblé ne constitue ni une validation PvP, ni un essai multijoueur, ni une approbation du ressenti par l’équipe. L’activation dans l’éditeur normal reste rapportée séparément.
+
+Sources et copies récupérables : le dossier de vérification du lot. Voir le rapport consolidé de la correction et la cadence et les limites du lot.
+
+[Image : Archive de l’essai directionnel V29c abandonné : attaque en recul dans la cour du fort avec le module V29d.] ../../Art/Combat_Solo_V29/Recul_Attaque_V29c.jpg
+
+Archive de l’essai directionnel abandonné : clics répétés en recul avec le module V29d. Cette capture ne représente pas la locomotion retenue pour V29e. Animation en mouvement et flou du jeu conservés ; les conditions de test sont décrites ci-dessus. Image originale copiée sans retouche.
+
+Variante isolée pour l’essai solo
+
+La séquence AN_Epee_ComboSoloV29 et le montage AM_Epee_ComboSoloV29 résident dans /Game/Avatar/Personnalisation/Animations/Combat/Epee/ClicGauche/ComboSoloV29. Le personnage et l’AnimBP solo utilisent cette variante. La séquence AN_Epee_ComboQuatreCoups et le montage réseau AM_Epee_ComboUneMain restent conservés.
+
+Dans le lot V29, les nouveaux effets et règles étaient limités au monde solo et au montage dédié. Cette portée historique ne décrit pas tous les impacts V32, qui concernent aussi les autres contacts confirmés en solo. Le passage en multijoueur est différé jusqu’à validation du ressenti par l’équipe. Les copies récupérables, l’analyse de la courbe temporelle et les scripts de l’essai sont sous le dossier de vérification du lot.
+
+Deux moments du combo solo V29
+
+Captures natives de 936 × 550 pixels de la première variante V29, antérieures à la correction de recul et de cadence V29c, prises pendant un maintien puis relâchement du clic gauche le 23 octobre 2026. Animation en temps réel, sans pose figée, ralentissement ni vitesse de montage forcée ; flou de mouvement et post-traitement du jeu conservés. Pour ce cadrage de documentation uniquement : caméra temporaire de trois quarts, interface et autres personnages masqués, joueur protégé dans une partie de test jetable.
+
+[Image : Deuxième coup d’épée solo V29 en cours dans la cour du fort, avec sa traînée bleue et le flou de mouvement du jeu.] ../../Art/Combat_Solo_V29/Coup_2.jpg
+
+Deuxième coup, saisi pendant son mouvement près du contact. Le flou visible appartient au rendu du jeu ; la pose n’est pas figée pour la capture.
+
+[Image : Avatar revenu naturellement en garde, épée tenue devant le corps après les quatre coups du combo solo V29.] ../../Art/Combat_Solo_V29/Retour_Garde.jpg
+
+Retour naturel à la garde après les quatre coups et le relâchement du clic, sans arrêt de montage forcé. Cliquez pour ouvrir l’image originale.

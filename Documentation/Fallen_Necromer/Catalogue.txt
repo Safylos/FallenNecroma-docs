@@ -1,3 +1,17 @@
+Accéder aux systèmes jouables
+
+Pour équiper un outil rangé au-delà de la barre rapide, partager une pile de flèches ou retrouver le bois d’un arbre abattu, consulte Inventaire et ressources. Pour comprendre la pause, les onglets, les jauges ou la barre cyan au démarrage, ouvre Interface et chargement.
+
+Si tu reprends une partie avec des amis, Sauvegardes et progression explique qui doit héberger, quel code partager et ce que garde chaque joueur. Pour identifier une créature recrutée, reconnaître son portrait KO ou la remettre en équipe, consulte les sept portraits et la gestion des ombres.
+
+Les différences entre une traînée, un impact confirmé, un halo de ramassage et un portail sont détaillées dans les effets communs. Les mesures de temps de chargement et de fluidité se trouvent dans le guide des performances. Les anciens intitulés de la liste filtrable conservent les dates de leurs documents d’origine.
+
+Trouver une espèce ou une carte
+
+Le bestiaire des rencontres jouables couvre le loup, l’ours, l’aigle, le tigre, la murène, la mouette et le corbeau. La galerie des créatures permet aussi d’examiner les modèles d’exposition du varan de Komodo, du lama, du gorille, de l’éléphant et de la sauterelle.
+
+Pour retrouver une rencontre dans son contexte, choisis la carte qui t’intéresse. Le Nexus accueille la défense solo. Le salon rassemble le groupe multijoueur, puis l’hôte l’emmène sur la carte des huit forts.
+
 Où chercher selon ta question
 
 - Pour lancer le jeu ou jouer à deux, ouvre les premiers pas. Pour un geste précis, consulte les commandes.

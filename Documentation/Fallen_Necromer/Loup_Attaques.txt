@@ -1,3 +1,7 @@
+Observer le contact et l’esquive
+
+Scène de duel du 7 novembre. Le loup part à trois mètres du joueur. Les deux prises montrent le contact, puis le passage de la patte lorsque le joueur esquive.
+
 Esquiver la griffe en vol
 
 À courte distance, le loup peut griffer depuis le sol. Sur une approche dégagée, son bond d’attaque peut couvrir jusqu’à 10 m. Le balayage boréal commence avant la réception, même si sa cible vient de sortir de portée. Pour perdre des PV, la cible doit être devant le loup, visible et à 1,45 m au plus au moment de la frappe. Une esquive peut ainsi laisser passer les griffes.
@@ -35,3 +39,15 @@ Les comptes rendus conservent leur date et leurs anciens chemins. L’état V27 
 - Différences et portage solo / réseau
 
 Organisation documentaire du 23 octobre 2026 · État du projet V27.
+
+Consulter les bilans datés des versions précédentes
+
+Les chiffres, commandes et résultats ci-dessous sont ceux de la version indiquée dans chaque rubrique.
+
+Impacts confirmés · solo V32
+
+En solo, les contacts qui retirent effectivement des PV peuvent produire les nouveaux effets de sang sur la chair, puis des projections cosmétiques sur les surfaces et corps proches. Les ombres ne produisent pas de sang. Les dégâts et animations de référence de cette espèce sont conservés.
+
+Fonctionnement, limites et vérifications des effets V32.
+
+Bilan V32, conditions des tests et limites · Rapport final V32.
