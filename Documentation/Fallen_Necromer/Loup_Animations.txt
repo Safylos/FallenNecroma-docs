@@ -1,3 +1,9 @@
+Marche, course et appuis
+
+Depuis le 11 novembre, les séquences partagées de marche et de course utilisent les cycles Sidekick adaptés au squelette du loup. Les boucles et leurs appuis ont été retravaillés à 60 images par seconde, en gardant la durée de chaque séquence. Lors de la mesure de course en ligne droite à 3,30 m/s dans Blender, l’appui arrière droit glissait encore. Les virages et les pentes restent à mesurer.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Loup · Animations. Une rubrique du dossier, avec ses références techniques dédiées.
 
 Repos et locomotion

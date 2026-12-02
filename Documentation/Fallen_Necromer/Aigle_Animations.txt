@@ -1,3 +1,9 @@
+Du décollage à la pose
+
+Les deux transitions installées le 11 novembre utilisent des prises adaptées au squelette de l’aigle. Au départ, l’amplitude du battement vers le bas est réduite. À l’atterrissage, le freinage devient plus progressif avant le raccord à la pose. Les séquences ont conservé leurs durées à 60 images par seconde. Le vol battu et le stationnaire utilisent les cycles déjà en place.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Aigle · Animations. Une rubrique du dossier, avec ses références techniques dédiées.
 
 Vol et piqué

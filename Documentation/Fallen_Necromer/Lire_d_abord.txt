@@ -1,10 +1,7 @@
-FALLEN NECROMER — DOCUMENTATION
-Ouvrir index.html, ou https://safylos.github.io/FallenNecroma-docs/.
-44 pages HTML/TXT, organisées par dossiers et sous-pages.
-Vue d’ensemble ; Jouer et gérer ses ombres ; Avatar ; Bestiaire ; Monde et développement ; Médias et archives.
-Loup, Ours, Aigle : chaque dossier contient Modèle et apparence, Attaques, Animations, IA et alliés.
-Avatar : Modèle et tenues, Personnalisation, Attaques et armes, Animations et déplacement, Retouches dans Blender.
-La flèche déplie les sous-pages ; cliquer sur le nom ouvre la vue d’ensemble du dossier.
-La branche de la page ouverte reste dépliée. Le fil d’Ariane et les liens de rubriques permettent de revenir au parent ou de passer à une autre partie.
-Sur petit écran, ouvrir Guides. Le menu complet est conservé dans toutes les pages.
-Les comptes rendus historiques conservent leur contenu et leurs liens ; ils restent datés et ne remplacent pas l’état courant V27.
+FALLEN NECROMER — DOCUMENTATION PUBLIQUE
+Édition du 2 décembre 2026. Ouvrir index.html pour parcourir les guides.
+Premiers pas sur Windows : Projet.html#premiers-pas
+Commandes AZERTY : Commandes.html#commandes-decembre
+Notes de version depuis le paquet du 14 novembre au soir : Etat_Projet.html#notes-de-version
+Jouer avec un ami : Multijoueur.html#invitation-jeu-decembre
+Chaque guide possède une version texte et un bouton Imprimer / PDF.

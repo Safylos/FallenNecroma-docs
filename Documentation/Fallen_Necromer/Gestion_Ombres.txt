@@ -1,3 +1,25 @@
+Soigner et retrouver ses compagnons
+
+Le loup, l’ours, l’aigle, le tigre, la murène, le corbeau et la mouette disposent d’une forme ombrale. Après une mort naturelle, R lance la tentative de recrutement pour 25 points de mana. Dès l’apparition du portail, le joueur peut de nouveau bouger pendant que la créature termine son rituel. Les trois places d’équipe occupées, la recrue rejoint la réserve, qui comporte vingt places.
+
+Pour soigner toute la collection, entrer à pied sur sa propre plaque. L’entrée rend tous leurs PV aux ombres, y compris les KO, celles qui sont rappelées et celles en réserve. Elles gardent leur place et leur expérience. Le soin se déclenche au passage sur la plaque. Rester dessus ne le répète pas, et la plaque d’un autre propriétaire refuse le soin.
+
+T rappelle l’équipe et Y demande son retour. Chaque compagnon attend un emplacement praticable pour son portail. Sur une plateforme trop étroite, avancer jusqu’au terrain libre suffit pour reprendre les invocations. Dans l’essai solo du 30 novembre, la murène, le corbeau et le tigre ont retrouvé trois emplacements distincts. Hors combat, le tigre éloigné de 43,5 m est revenu à 3,2 m du joueur.
+
+[Image : Vue de l’invité avec un tigre ombral bleu près du personnage et trois cartes d’alliés en haut à droite.] Images/Decembre_2026/Monde_Equipe_Invite.jpg
+
+Essai à deux joueurs locaux dans la nuit du 1er au 2 décembre 2026. L’invité voit le tigre déployé et les trois cartes de son groupe.
+
+Sur deux joueurs locaux, les portails sont apparus aux positions fixées par le serveur avec une séparation mesurée de 5,54 m. Une élimination a rapporté 25 XP. Après reprise, le groupe a retrouvé ses identifiants et son expérience. Cette recette des compagnons a précédé la dernière correction du contact du poing. La connexion entre deux comptes Steam par Internet reste à essayer.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Contrôles et connexions — 15 novembre 2026
+
+Le personnage retrouve déplacement et orientation dès l’apparition du cercle/portail. Son geste se fond rapidement tandis que le rituel de la créature continue. Le nouvel état de libération empêche la réplication de verrouiller de nouveau le joueur.
+
+La fin de l’invocation et l’arrivée en réserve restent conservées. La recette du lot couvre trois recrutements en équipe puis les sept espèces avec équipe pleine, en solo et entre deux pairs locaux. Les anciens verrous jusqu’à la fin du geste décrits dans les sections historiques sont remplacés par cette règle.
+
 Reconnaître une ombre KO
 
 Une ombre KO reste visible dans son emplacement d’équipe en haut à droite et dans la collection. Le fond bleu d’origine est conservé, avec un voile rouge léger sur les bords (opacité maximale 24 %) et le petit badge KO. La teinte disparaît pour une fiche vivante. Niveau et XP sont conservés ; une case KO ne devient pas un emplacement libre.
@@ -16,9 +38,9 @@ Le menu en jeu
 
 Menu V27 : équipe, réserve, aperçu dans la crypte et fiche des statistiques. Le voile KO des portraits a évolué depuis cette capture. Cliquez sur l’image pour l’agrandir.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Le menu I est commun au solo et au multijoueur : trois places d’équipe, vingt places en réserve, portraits approuvés, niveaux, XP, PV et KO. Glisser-déposer pour déplacer ou échanger ; clic droit pour rejoindre la première case libre de l’autre espace. Équipe pleine, une nouvelle recrue rejoint la réserve. Une collection pleine refuse le recrutement sans dépenser de mana. La suppression simple ou multiple demande confirmation.
 

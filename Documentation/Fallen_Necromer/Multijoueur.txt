@@ -1,3 +1,29 @@
+Rejoindre le salon d’un ami · 2 décembre 2026
+
+Dans le menu Multijoueur, renseignez votre pseudo. L’hôte crée le salon, puis partage son code ou choisit Inviter des amis Steam dans le hub. La version réseau de décembre est 261201001. Elle figure dans le menu multijoueur et près du code du salon. Le salon prévoit huit places, hôte compris.
+
+Si le jeu est déjà ouvert, une invitation affiche le nom de l’ami. Dans le menu, cliquez sur Rejoindre ou Refuser. En partie, utilisez F6 pour rejoindre ou F7 pour refuser. Vous pouvez continuer à vous déplacer et à orienter la caméra pendant que l’offre est affichée. Dans le menu, la saisie du pseudo conserve le curseur à sa place.
+
+[Image : Dans le Nexus, les trois emplacements d’alliés restent visibles au-dessus de l’invitation de Camille et de ses boutons F6 Rejoindre et F7 Refuser.] Images/Decembre_2026/Reseau_Invitation_Nexus.jpg
+
+Invitation simulée de Camille pendant une partie solo dans le Nexus, le 2 décembre. L’invitation apparaît sous les alliés et laisse le viseur dégagé.
+
+L’offre expire après deux minutes. Une nouvelle invitation remplace la précédente et demande un nouvel appui. Après acceptation, le jeu retrouve le salon précis, vérifie sa compatibilité et la présence d’une place libre avant de quitter la partie en cours. Si la recherche expire, si elle renvoie un autre salon ou si celui de l’ami est plein, le joueur reste sur sa carte et reçoit un message.
+
+Le 2 décembre, un compte Steam a créé un salon compatible et mené une recherche par code à son terme. L’envoi et l’acceptation d’une invitation entre deux comptes sur Internet restent à vérifier. Le bilan des essais précise les connexions réalisées sur ce PC.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Pseudos séparés du code — disposition intégrée le 13 novembre 2026
+
+Le panneau supérieur conserve le code, Copier et le nombre de joueurs. La liste des pseudos occupe un panneau distinct immédiatement dessous, avec la même police et les mêmes couleurs. Les annonces d’arrivée et de départ restent sous la liste. Les trois panneaux sont des éléments frères ; un espace de 6 unités sépare le compteur de la liste. Une liste vide se replie.
+
+Contrôles et connexions — 15 novembre 2026
+
+Le menu multijoueur et le panneau du code affichent la version réseau 261115001. Les contrôles de compatibilité sont conservés. Les étapes recherche/invitation, adhésion, adresse, connexion et chargement disposent de traces permettant de comparer hôte et invité.
+
+Les erreurs restent disponibles après retour au menu : disponibilité Steam, recherche, capacité, compatibilité prouvée, adresse, expiration ou chargement. Le correctif conserve une invitation valide pendant l’acquisition de ses métadonnées au lieu de la perdre après une recherche vide.
+
 Essai du combo dans Unreal · 6 novembre 2026
 
 L’invité a joué les trois frappes A, B et C dans une partie locale. Le joueur, le serveur et l’autre invité ont observé le même enchaînement. Sans commande de direction, le personnage avance de 5 cm par frappe, soit 15 cm pour le combo. Avec la commande avant, le premier coup a parcouru 2,37 m. Après le troisième coup, le personnage a repris son déplacement à 0,70 s et sa garde à 1,33 s dans le cas immobile.
@@ -18,9 +44,9 @@ Contrôles hors moteur : le banc autonome du coordinateur réussit 281 assertion
 
 Validation restante : joueur distant, hôte visible et observateur, prédiction refusée, clics en limite de fenêtre, latence et perte de paquets, obstacles, dégâts, endurance, appuis et transitions. Les quatre suites ajoutées n’ont pas été exécutées dans Unreal ; celles de sérialisation/correction et de chargement de la fiche restent entièrement à exercer dans le moteur. La présence du code ou sa compilation ne valide ni son rendu, ni Steam/Internet, ni huit joueurs. Les anciennes campagnes locales conservent leur date et leur portée.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 En multijoueur, le serveur valide les transferts et suppressions de la collection personnelle. Les autres joueurs ne peuvent pas déplacer vos ombres. Les alliés en réserve ne restent pas simulés sur le terrain. Le menu ne met pas la partie réseau en pause. Les identifiants, niveaux, XP et KO sont conservés dans la sauvegarde et lors de la reconnexion. Les animations de l’ours et de l’aigle et les matériaux ombraux utilisent les mêmes assets que le solo.
 

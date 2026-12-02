@@ -1,4 +1,10 @@
-État courant · V27
+Retrouver le grizzly du Nexus
+
+Le grizzly sauvage commence à l’extérieur des remparts. Le contrôle du déplacement a suivi sa poursuite et son retour dans cette zone. Son pelage et celui de l’allié ombral ont été dégagés autour des yeux. Les vues rapprochées montrent les iris du corps utilisé au Nexus.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Repère historique · V27
 
 Ce dossier rassemble le modèle grizzly et sa version ombrale, les griffes croisées et la charge, les raccords d’animation et les décisions de l’IA.
 

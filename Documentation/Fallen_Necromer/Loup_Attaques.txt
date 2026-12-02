@@ -1,3 +1,15 @@
+Esquiver la griffe en vol
+
+À courte distance, le loup peut griffer depuis le sol. Sur une approche dégagée, son bond d’attaque peut couvrir jusqu’à 10 m. Le balayage boréal commence avant la réception, même si sa cible vient de sortir de portée. Pour perdre des PV, la cible doit être devant le loup, visible et à 1,45 m au plus au moment de la frappe. Une esquive peut ainsi laisser passer les griffes.
+
+[Image : Un loup blanc, les quatre pattes en l’air, étend sa patte avant vers le joueur. Son ombre au sol permet de lire la hauteur du bond.] Images/Decembre_2026/Monde_Loup_Bond.jpg
+
+Griffade du loup sauvage, essai solo du 8 novembre 2026. La patte frappe avant la réception. Le rapport du même lot vérifie séparément les dégâts et l’esquive.
+
+Le 8 novembre, treize situations solo ont été vérifiées à 60 images par seconde en simulation à pas fixe. À deux joueurs locaux, l’observateur a vu la frappe pendant la fuite sans perte de PV hors de portée. Ces contrôles réseau portaient sur le loup sauvage.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Loup · Attaques. Une rubrique du dossier, avec ses références techniques dédiées.
 
 Griffes et morsure

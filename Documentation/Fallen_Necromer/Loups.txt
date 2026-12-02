@@ -1,4 +1,12 @@
-État courant · V27
+Le loup autour du Nexus
+
+Les neuf loups sauvages placés en dehors du fort forment la population de départ relevée en novembre. Les six ennemis créés par le directeur de vagues ont leurs propres rôles. Pour reconnaître un bond d’attaque, observer la patte avant pendant la dernière partie du vol. Le loup peut griffer dans le vide si le joueur sort de sa trajectoire.
+
+Voir les conditions de contact et les allures du loup.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Repère historique · V27
 
 Ce dossier rassemble les variantes du loup et sa version ombrale : modèle et visage, griffes et morsure, locomotion, perception, poursuite et comportement de meute.
 

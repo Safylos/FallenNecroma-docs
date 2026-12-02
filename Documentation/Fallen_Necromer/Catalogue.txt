@@ -1,6 +1,16 @@
-État courant · V27
+Où chercher selon ta question
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+- Pour lancer le jeu ou jouer à deux, ouvre les premiers pas. Pour un geste précis, consulte les commandes.
+
+- Pour comparer les paquets des 14 novembre et 2 décembre, lis les notes de version. Les résultats des essais précisent les conditions observées.
+
+- Pour les régions envisagées et les cartes déjà jouables, consulter le guide du monde.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Repère historique · V27
+
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Content/Avatar : personnage, personnalisation, armes et entrées ; Content/Mobs : modèles, animations, IA, alliés et réseau ; Content/UX : interface et HUD ; Content/Maps/Base : niveau solo et éléments de la base ; Content/Maps/Multijoueur : salon et quatre forts ; Content/Environnement : ressources de décor ; Content/Systemes : systèmes partagés. Le plugin natif reste dans Plugins/AvatarRuntime. Les sources artistiques restent dans Art, SourceArt et SourceAssets.
 
@@ -802,11 +812,11 @@ COMBO EN HUIT — V8
 
 SourceArt/Avatar_GardeRobe_V2/Corrections_Combo8_V8/Rapport_Combo8_V8.txt
 Référence actuelle →Blender / garde-robe 05/10/2026 · archive
-C:\Users\Florian\Documents\Unreal Projects\Test3rPersonProject 5.8\Saved\Archives\Avant_Correction_Deformation_20261005_203055
+Saved\Archives\Avant_Correction_Deformation_20261005_203055
 
 SourceArt/Avatar_GardeRobe_V2/Corrections_Deformation/Verification/backup_path.txt
 Référence actuelle →Blender / garde-robe 05/10/2026 · archive
-C:\Users\Florian\Documents\Unreal Projects\Test3rPersonProject 5.8\Saved\Archives\Avant_Correction_Taille_20261005_210010
+Saved\Archives\Avant_Correction_Taille_20261005_210010
 
 SourceArt/Avatar_GardeRobe_V2/Corrections_Deformation/Verification/waist_backup_path.txt
 Référence actuelle →Blender / garde-robe 09/10/2026 · archive
@@ -902,7 +912,7 @@ Nouveaux sauts de l’avatar
 
 SourceArt/Avatar_GardeRobe_V2/Corrections_Sauts_V3/Apercu_Sauts.html
 Référence actuelle →Blender / garde-robe 08/10/2026 · archive
-C:\Users\Florian\Documents\Unreal Projects\Test3rPersonProject 5.8\Saved\Backups\Avant_SautsV3_20261008_182623
+Saved\Backups\Avant_SautsV3_20261008_182623
 
 SourceArt/Avatar_GardeRobe_V2/Corrections_Sauts_V3/backup.txt
 Référence actuelle →Blender / garde-robe 08/10/2026 · archive

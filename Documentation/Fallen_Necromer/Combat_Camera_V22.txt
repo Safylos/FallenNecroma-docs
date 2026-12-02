@@ -1,3 +1,17 @@
+Le cadrage du Nexus et la visée de garde
+
+En vue libre, l’avatar reste décentré lorsqu’on regarde à l’horizontale. Il revient progressivement vers le centre lorsque l’objectif descend près du sol en contre-plongée. Au rempart, la caméra se rapproche pour laisser voir le joueur. Depuis le 30 novembre, le passage de la position debout à la position accroupie change progressivement la hauteur de vue, en vue libre comme en visée.
+
+[Image : Deux colonnes de quatre captures comparent le cadrage de l’avatar à l’horizontale, en contre-plongée et au pied du mur.] Images/Decembre_2026/Avatar_Camera_Orbite.jpg
+
+Qualification de l’orbite basse, 26 novembre 2026. À droite, le cadrage retenu, du regard horizontal jusqu’au pied du mur. Cette caméra a ensuite été intégrée au Nexus principal.
+
+À mains nues, maintenir le clic droit conserve l’angle de vue et réduit progressivement la distance de caméra de 9 %. Sur le réglage de base, le bras passe de 300 à 273 cm. Le joueur reste à gauche du réticule et le relâchement restitue le recul initial. Le parcours de combat du 2 décembre a retrouvé ces distances en réseau local.
+
+Quand la visée à l’arc se lève, le bras continue de projeter l’ombre du soleil sur la tunique. Le comparatif du 30 novembre utilise une pose de charge fixe à trois inclinaisons. À 14° et 26°, le contour de l’ombre diffère encore entre la représentation de visée et le modèle ordinaire.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Combat et caméra · état courant
 
 Le deuxième geste d’épée a été compacté pour limiter le recul du bras et de l’épaule. L’ours garde sa posture debout si la cible reste à portée. Les raccords sol / vol de l’aigle comprennent l’atterrissage, le repos et le décollage après réanimation.

@@ -1,3 +1,11 @@
+Point de départ et fin de poursuite
+
+Le grizzly sauvage du Nexus commence dehors. Depuis le 14 novembre, sa patrouille choisit une destination autour de sa position courante. Quand la chasse prend fin, il reprend son activité dans cette zone. La distance de détection reste locale. Le souvenir d’un retour obligatoire au point de départ vient d’une version antérieure de la carte.
+
+Le contrôle de navigation a calculé un chemin complet vers cinq régions pour chacun des 18 animaux configurés du Nexus. Il mesure l’accessibilité des destinations au sol. La distance réellement parcourue par un ours libre dépend de ses choix et de ses rencontres.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Pour le comportement après recrutement, voir l’IA de l’allié ombral.
 
 Ours · IA et alliés. Une rubrique du dossier, avec ses références techniques dédiées.

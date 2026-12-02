@@ -1,3 +1,9 @@
+Reconnaître les ombres dans l’équipe
+
+Les portraits ombraux du tigre, de la murène, de la mouette et du corbeau complètent ceux du loup, de l’ours et de l’aigle. La carte de chaque ombre apparaît dans la collection et, si elle est équipée, dans le groupe. Le badge KO reste associé à l’ombre même en réserve. La plaque du propriétaire soigne aussi les ombres rappelées ou KO. Gestion et soin des ombres.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Variante KO
 
 Conserver les portraits approuvés et leur fond bleu. Le jeu ajoute un voile rouge translucide léger, concentré sur les bords, et le badge KO ; il n’utilise pas un autre dessin ni un fond orange opaque. Ce traitement est commun au HUD, à la collection et à la vignette déplacée.

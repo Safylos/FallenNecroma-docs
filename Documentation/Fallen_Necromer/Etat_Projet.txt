@@ -1,12 +1,90 @@
+Notes de version · 14 novembre – 2 décembre 2026
+
+Notes de version · fiche imprimable (3 pages)
+
+Cette édition compare la version Windows du 14 novembre au soir à celle du 2 décembre. Les rubriques suivent les gestes et les situations que tu peux essayer dans le jeu.
+
+Course et glissade
+
+- La course reste sélectionnée. Le choix fait avec Maj gauche est mémorisé pendant une attaque, un dash, une visée ou un rituel. La silhouette au-dessus de l’endurance est cyan quand la course est activée et grise en marche.
+
+- Glisse avec l’élan de la course. Appuie sur Ctrl gauche en courant au sol. Tu peux infléchir ta direction, prolonger la glissade en descente ou la quitter avec Ctrl, un saut ou un dash. Tu ralentis sur le plat et en montée. Le personnage suit les crêtes arrondies et tombe en passant un vrai bord. Il reste accroupi sous un plafond bas.
+
+- Enchaîne un saut et une glissade. Garde Ctrl enfoncé pendant la chute avec assez de vitesse pour partir en glissade dès la réception. Relâche avant de toucher terre pour annuler.
+
+- Le personnage prend appui sur la jambe et accompagne le terrain du buste. Il porte l’épée basse vers l’arrière. Hors visée, la caméra peut tourner tout autour de lui. La tête passe progressivement du regard de course au suivi de la caméra en glissade. Le champ de vision et les filets en bord d’écran suivent la vitesse, avec une vibration plus discrète en visée.
+
+Arc et caméra
+
+- En glissade, tu peux bander l’arc et tirer jusqu’à 80° à gauche ou à droite. La main quitte son appui pour saisir la corde. Si tu visais vers l’arrière, le corps revient progressivement dans l’angle de tir. Un lâcher pendant ce retour décoche une seule flèche.
+
+- Tu peux quitter puis reprendre la visée sans perdre la charge tant que le clic gauche reste enfoncé. En tir haut, la main de corde revient devant le buste. Le départ de la flèche et de sa traînée se raccorde à la pointe visible à l’écran. Accroupi, le dos répartit la torsion quand tu vises de côté.
+
+- La vue libre se décale sur l’épaule à l’horizontale et se recentre progressivement quand tu regardes vers le haut. Près d’un rempart, elle rapproche le portrait. Les passages entre vue libre, accroupissement, garde et visée changent de hauteur sans saut brusque. En visée au soleil, l’ombre du bras se dessine sur la tunique.
+
+Épée, hache et pioche
+
+- Un cercle aide à placer tes coups. Avec ces trois équipements, son intensité indique si le geste peut atteindre ce que tu vises. Le cercle se resserre et s’éclaire brièvement après un contact confirmé, y compris au dernier coup sur une ressource. Le corps corrige l’orientation du geste pour tenir compte de la caméra décalée. Une cible hors de portée ou derrière un mur reste protégée.
+
+- À l’épée, tu peux enchaîner le combo habituel dans les airs. Chaque frappe demande un clic. Le premier coup conserve son arc jusqu’à la réception et le saut suit sa trajectoire normale. L’ancien plongeon et son impact spécial à l’atterrissage ont été retirés. L’appui gauche du coup en rotation a aussi été rapproché.
+
+- Les gestes de hache et de pioche sont 25 % plus rapides. Tu peux te déplacer à 1,50 m/s pendant la récolte. Les jambes suivent tes diagonales et tes changements de sens. À la hache, les pieds accompagnent le pivot sur place. Les bras reviennent en garde plus progressivement après le contact avec le tronc, même en marchant. Le retrait de la pioche est également adouci.
+
+Poings et garde
+
+- Le combo au clic gauche a été retravaillé. Le crochet gauche revient vers le buste, le poing droit part près de la cheville pour l’uppercut, puis vient le coup de pied. Chaque frappe accepte une nouvelle direction. Sur place, le pied prend appui. Avec Z, le personnage s’élance et l’uppercut parcourt jusqu’à 4,50 m sur terrain dégagé.
+
+- Accroupi, un clic gauche seul te relève avant le crochet si la hauteur le permet. Sous un obstacle, tu conserves ta posture et ton endurance. Après le coup de pied, tu peux repartir dès la réception ou enchaîner un nouveau crochet avec le clic déjà saisi.
+
+- En garde au clic droit, clique à gauche pour alterner direct gauche et direct droit, debout ou accroupi. La caméra se rapproche légèrement en conservant ton angle de vue. Les yeux, la tête, les épaules et le poing suivent le viseur. La main s’arrête au contact d’une cible proche.
+
+- La garde immobile respire. En marche, le bassin rebondit moins et le pied du côté demandé ouvre le pas chassé, y compris quand tu inverses le sens. Debout ou accroupi, tu avances ou recules à 1,80 m/s. Le déplacement latéral atteint 1,50 m/s debout et 1,25 m/s accroupi. Les pas de côté et les pas arrière en visée accroupie ont aussi été repris pour l’arc.
+
+- Tu peux lire le résultat du coup. Le combo affiche un viseur central. Une traînée rouge orangé suit le poing ou la botte. L’onde reste blanche dans le vide et devient orange au point d’impact quand le coup inflige des dégâts. La victime réagit et le chiffre apparaît une seule fois. Un mur arrête la frappe et une ombre alliée interposée est protégée.
+
+Tenue Originale et visage
+
+- Dans le vestiaire, tu peux afficher ou enlever la ceinture et retrouver ce choix après chargement. Le dessous de la tunique reste visible en contre-plongée. Les cordons de la tunique sont lissés, les éclats sur les gants atténués et les fissures sous le pantalon corrigées. Le haut du pantalon et les reflets du plastron, notamment près de l’étoile, ont été repris.
+
+- Le col et son revers s’écartent du menton quand la tête s’incline. En course à l’arc, le tissu répartit le contact de la nuque dans le haut du dos. Le pantalon conserve mieux le volume des cuisses et des genoux en garde, en glissade et pendant l’uppercut. Des plis serrés subsistent au-dessus des bottes en flexion extrême. L’étirement au repos revient en douceur et cède dès ta prochaine action.
+
+- La coiffure comporte des mèches teintables qui suivent le vent. Les tempes, le sommet et la nuque sont mieux couverts. Les sourcils gardent leur contour en gros plan et les pointes de la frange se détachent mieux devant le visage. La peau retrouve les nuances du portrait et la lumière de la scène se reflète dans les yeux. Au repos, le regard se déplace par petites touches. En déplacement latéral ou en diagonale, la tête cesse progressivement de suivre la caméra. À l’arc et en garde, les yeux rejoignent le viseur avant la fin du mouvement de tête.
+
+Nexus, animaux et ombres
+
+- Lors d’un recrutement, tu peux bouger et te retourner dès l’ouverture du portail, même quand la nouvelle ombre part en réserve. Les invocations simultanées cherchent des places distinctes. Si le terrain est trop étroit, les compagnons attendent puis sortent dès qu’ils ont la place, sans nouvel appui sur Y. Un compagnon très éloigné ou bloqué peut rejoindre son maître hors combat.
+
+- Les animaux tiennent compte de leur tête lorsqu’ils se rapprochent. Deux tigres face à face gardent un espace entre leurs museaux tout en pouvant se toucher avec les griffes. La murène oriente sa nage dans le sens du déplacement. Son ombre reprend sa place et son ondulation même si l’ennemi disparaît pendant l’attaque électrique.
+
+- Les taches laissées par l’œuf de mouette sont plus petites, moins dispersées et s’effacent plus vite. Dans le Nexus, un arbre de récolte dupliqué a retrouvé son propre tronc. Tu peux longer l’arbre sous ses branches et frapper le bon tronc.
+
+Jouer entre amis
+
+- Une invitation reçue en jeu affiche le nom de l’ami. Clique sur Rejoindre ou Refuser dans le menu, ou utilise F6 et F7 en partie. Tu gardes le contrôle de ton personnage. Le jeu vérifie le salon avant de quitter ta partie. Une invitation expirée, un salon plein ou incompatible te laisse sur place. Le jeu redonne sa chance à une invitation Steam quand une première recherche ne retrouve pas encore le salon. La version réseau est affichée dans le salon.
+
+- Hôte et invité voient la ceinture, les paupières, le vent dans les cheveux, le regard en garde et le retour de la main après un tir haut. Tu peux ouvrir ton vestiaire en tant qu’invité sans que le serveur tente de charger ta scène de personnalisation. La réception en glissade, le cadrage de garde, la torsion à l’arc et les contacts des poings suivent les règles du solo. Les deux joueurs voient la couleur de la même onde après la frappe.
+
+- Les portails d’alliés s’ouvrent au bon endroit chez les deux joueurs. Une élimination par un compagnon peut désormais lui rapporter ses XP même contre une créature d’une autre famille. Après reprise, tu retrouves l’équipe dans son ordre avec ses niveaux et son expérience.
+
+Vérifications de cette version
+
+Le dossier du jeu passe d’environ 2,45 à 2,16 Go avant ajout des guides. Utilise la même version sur les deux PC. Le réseau passe de 261114002 le 14 novembre au soir à 261201001 le 2 décembre. Sur le paquet Windows, le Nexus solo a démarré avec le personnage jouable. Deux instances locales se sont connectées au même salon, puis un essai distinct a confirmé la connexion dans les Quatre Forts.
+
+Sur le PC de test, la préparation graphique a pris 60 secondes au premier démarrage et moins d’une seconde au second. Les essais de développement ont aussi couvert le passage du salon aux forts à deux et une création de salon avec un compte Steam. La connexion par Internet entre deux comptes distincts, une partie à huit et le démarrage sur un autre PC restent à vérifier.
+
+Conditions et résultats des essais..
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Documentation vérifiée et illustrée
 
 La page Commandes est désormais une référence actuelle : I, transferts, clic droit, suppression confirmée, rotation et zoom, ressources et recrutement temporairement garanti. Les trois créatures possèdent une page Version ombrale et IA alliée. Les modèles naturels, le fort, le nexus, la porte, le studio et le menu sont illustrés ; les captures de référence plus anciennes gardent leur indication de version.
 
 La lecture des guides a également corrigé la publication GitHub Pages, maintenant active. Les sources de contenu, sommaires, versions texte et liens sont contrôlés ensemble. Les comptes rendus anciens restent accessibles et dépliés ; leurs valeurs datées ne remplacent pas les sections courantes.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Le menu I est commun au solo et au multijoueur : trois places d’équipe, vingt places en réserve, portraits approuvés, niveaux, XP, PV et KO. Glisser-déposer pour déplacer ou échanger ; clic droit pour rejoindre la première case libre de l’autre espace. Équipe pleine, une nouvelle recrue rejoint la réserve. Une collection pleine refuse le recrutement sans dépenser de mana. La suppression simple ou multiple demande confirmation.
 

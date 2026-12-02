@@ -1,3 +1,15 @@
+Ceinture, portrait et regard de la tenue Originale
+
+Dans Échap → Personnalisation → Tenues, la case Ceinture commande la sangle et sa boucle. Sans ceinture, la taille et ses cordons restent visibles. Le choix enregistré se retrouve sur le personnage. Le 2 décembre, l’hôte a également retrouvé sur l’avatar de l’invité la ceinture masquée, l’ouverture des paupières et le réglage du vent choisis dans le vestiaire.
+
+Le vestiaire et le joueur du Nexus emploient les mêmes nuances de peau et le matériau M_Regard_Avatar. Le pigment de l’iris garde un bord sombre et des fibres radiales. Les reflets viennent de la lumière de la scène. Au repos, le regard alterne fixations et petits déplacements. En garde ou à l’arc, les deux yeux visent le point sous le réticule avant que la tête ait fini de tourner. Le contrôle solo du 1er décembre couvre huit changements de direction et deux cibles proches.
+
+[Image : Trois gros plans des yeux rouges de l’Originale. La référence et les portraits avant et après correction montrent le dégradé sombre en haut de l’iris.] Images/Decembre_2026/Avatar_Portrait_Iris.jpg
+
+Atelier de personnalisation, 1er décembre 2026. De haut en bas, le portrait de référence, l’iris avant la retouche, puis le pigment retenu sous le même éclairage.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Le studio en image
 
 [Image : Capture de référence du studio de personnalisation ; les commandes et le profil sont décrits ci-dessous.] Images/Studio.png

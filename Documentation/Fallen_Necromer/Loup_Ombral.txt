@@ -1,3 +1,9 @@
+Le bond du loup allié
+
+Le loup ombral peut lancer la griffade boréale avant de reprendre appui. En solo, une cible qui s’éloigne brièvement puis revient à portée peut subir une touche pendant ce même bond. Si elle reste hors de portée, les griffes se voient à l’écran et les PV sont conservés. Les contrôles de novembre distinguent l’ombre en solo et le loup sauvage observé à deux joueurs locaux.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Loup ombral
 
 Loup ombral · apparence, comportement d’allié et collection. État du 23 octobre 2026.

@@ -1,3 +1,11 @@
+Comment la meute se déplace hors combat
+
+Dans le Nexus, le loup sauvage choisit un point atteignable jusqu’à 10 m de sa position du moment. À chaque choix, ce centre se déplace avec lui. À la perte de sa cible, il reprend sa promenade. Dans un passage étroit, le loup continue de tenir compte des murs proches et des congénères devant lui.
+
+Cette lecture du comportement solo date du 14 novembre. Pendant une défense, les traqueurs et les assaillants suivent les priorités du directeur de vagues.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Pour le comportement après recrutement, voir l’IA de l’allié ombral.
 
 Loup · IA et alliés. Une rubrique du dossier, avec ses références techniques dédiées.

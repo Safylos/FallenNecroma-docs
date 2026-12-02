@@ -1,3 +1,17 @@
+La tenue Originale en mouvement
+
+Le Nexus et le vestiaire utilisent SKM_Avatar_Originale_Retravaillee. Les cordons de cuir lisse suivent les dix coutures de la tunique et reprennent la couleur de bordure choisie. Le bord du col et sa doublure cèdent au passage du menton. En course avec l’arc, le mouvement de la nuque se répartit dans le haut du dos. Le tissu autour de l’étoile suit la clavicule. Sur les sept vues comparées du vestiaire le 30 novembre, la jonction d’environ 3 mm entre les embouts du cordon d’ourlet et l’ombre sous le pan restent perceptibles.
+
+Au repos accroupi, une déformation locale maintient le volume des genoux au-dessus des bottes. Depuis le 1er décembre, chaque jambe reçoit aussi son propre pli arrière entre 72° et 100° de flexion. Il accompagne le pas latéral accroupi à l’arc et s’efface au redressement. Les quatre niveaux de détail possèdent ces formes. En flexion extrême, le tissu peut encore se comprimer au-dessus du revers.
+
+[Image : Vues appariées du pantalon accroupi. Les colonnes comparent le pli à l’arrière des jambes, juste au-dessus du revers de botte.] Images/Decembre_2026/Avatar_Pantalon_Flexion.jpg
+
+Nexus solo, 1er décembre 2026. Comparaison à pose identique avec et sans le pli arrière. La vue serrée permet de suivre le contour du pantalon pendant le pas de côté à l’arc.
+
+Devant les joues, les filaments de la frange ont été élargis localement de 0,17 mm au maximum de chaque côté. L’élargissement s’annule à la pointe. Le matériau installé conserve la teinte des cheveux et leur mouvement au vent. La comparaison couvre l’atelier et le Nexus à 83 et 170 cm. Les derniers pixels de certaines pointes s’atténuent encore.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Avatar · Modèle et tenues. Une rubrique du dossier, avec ses références techniques dédiées.
 
 Squelette commun

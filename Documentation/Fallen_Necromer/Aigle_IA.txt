@@ -1,3 +1,11 @@
+Choisir une destination de vol
+
+Sur le Nexus, l’aigle sauvage en patrouille choisit une destination proche de sa position du moment. Il cherche d’abord un point au sol accessible, puis ajuste son altitude et vérifie les obstacles. Si le choix du sol échoue, l’oiseau marque une pause. À la fin de la poursuite, il peut reprendre sa patrouille dans la zone qu’il vient d’atteindre.
+
+Le contrôle de navigation du 14 novembre porte sur les régions au sol. Les passes de combat et la reprise de hauteur ont leurs propres essais en jeu.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Pour le comportement après recrutement, voir l’IA de l’allié ombral.
 
 Aigle · IA et alliés. Une rubrique du dossier, avec ses références techniques dédiées.

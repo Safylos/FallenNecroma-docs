@@ -1,6 +1,12 @@
-État courant · V27
+Retrouver les preuves du paquet Windows
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Le paquet du 14 novembre au soir sert de point de comparaison aux notes de version. Pour le paquet du 2 décembre, les essais documentés couvrent le menu, le Nexus solo et deux processus connectés localement. Les observations de parité et les essais d’invitation précisent les conditions de chaque contrôle.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Repère historique · V27
+
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Content/Avatar : personnage, personnalisation, armes et entrées ; Content/Mobs : modèles, animations, IA, alliés et réseau ; Content/UX : interface et HUD ; Content/Maps/Base : niveau solo et éléments de la base ; Content/Maps/Multijoueur : salon et quatre forts ; Content/Environnement : ressources de décor ; Content/Systemes : systèmes partagés. Le plugin natif reste dans Plugins/AvatarRuntime. Les sources artistiques restent dans Art, SourceArt et SourceAssets.
 

@@ -1,12 +1,46 @@
+Premiers pas sur Windows
+
+Premiers pas · fiche imprimable (1 page)
+
+Lancer le jeu
+
+Si tu as reçu une archive, extrais-la entièrement. Garde le dossier Windows au complet et double-clique sur Test3rPersonProject.exe, à côté des dossiers Engine et Test3rPersonProject. Au premier lancement, la préparation graphique peut prendre une minute. Attends que le menu affiche Solo et Multijoueur.
+
+Défendre le Nexus en solo
+
+- Choisis Solo. Explore la cour du fort avec Z, Q, S et D. Bouge la souris pour regarder autour de toi et repère le Nexus à protéger.
+
+- Quand tu es prêt, maintiens Verr. Maj pendant 2 secondes pour lancer la première vague. Intercepte les ennemis avant qu’ils ne détruisent le Nexus. Le panneau de vague indique combien il en reste.
+
+- À mains nues, approche-toi et clique à gauche pour frapper. Après le combat, approche-toi d’un corps qui affiche l’invite de recrutement et appuie sur R pour tenter d’en faire une ombre alliée. Retrouve ton équipe avec I.
+
+Pour passer au multijoueur, appuie sur Échap et choisis Retour au menu principal. Pour fermer le jeu, choisis Quitter le jeu.
+
+Jouer avec un ami sur Steam
+
+Prends la même version du jeu que ton ami, celle du 2 décembre. Avant de lancer le jeu, connecte-toi à ton compte Steam et demande à ton ami de se connecter au sien.
+
+Tu crées le salon — Choisis Multijoueur, vérifie ton pseudo, puis clique sur Créer un salon. Avec Copier, récupère le code de huit caractères et envoie-le à ton ami. Tu peux aussi choisir Inviter des amis Steam pour lui envoyer une invitation.
+
+Ton ami t’envoie un code — Choisis Multijoueur, renseigne ton pseudo et clique sur Rejoindre un salon. Saisis le code ou utilise Coller, puis appuie sur Entrée.
+
+Ton ami t’envoie une invitation — Garde le jeu ouvert. Quand Invitation au salon affiche le nom de ton ami, appuie sur F6 pour le rejoindre ou sur F7 pour refuser. Si tu es déjà en partie, rejoindre le salon te fait quitter cette partie.
+
+Une fois vos deux pseudos affichés dans le salon, celui qui l’a créé clique sur Jouer pour partir aux Quatre Forts. Pour sortir du salon, choisis Retour au menu.
+
+Retrouve toutes les touches ou lis les changements depuis le dernier exécutable.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Consulter la documentation
 
 La documentation reste en HTML et TXT. Elle se consulte localement avec index.html et en ligne sur GitHub Pages, depuis le dépôt public séparé FallenNecroma-docs. Le dépôt du jeu reste privé. L’onglet Code de GitHub affiche le HTML source ; Pages affiche les pages rendues.
 
 La publication sélectionne les guides et leurs médias, sans les assets Unreal, sauvegardes ni rapports privés. Elle ne se met pas à jour automatiquement quand le jeu change : reconstruire et vérifier l’export, puis publier le dépôt de documentation. Les références privées sont désactivées dans la version publique.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Content/Avatar : personnage, personnalisation, armes et entrées ; Content/Mobs : modèles, animations, IA, alliés et réseau ; Content/UX : interface et HUD ; Content/Maps/Base : niveau solo et éléments de la base ; Content/Maps/Multijoueur : salon et quatre forts ; Content/Environnement : ressources de décor ; Content/Systemes : systèmes partagés. Le plugin natif reste dans Plugins/AvatarRuntime. Les sources artistiques restent dans Art, SourceArt et SourceAssets.
 

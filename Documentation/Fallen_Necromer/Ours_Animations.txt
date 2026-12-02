@@ -1,3 +1,9 @@
+Les appuis du grizzly à quatre pattes
+
+Les cycles de marche et de course installés le 11 novembre gardent leurs durées et leur squelette. Les appuis ont été recalés pour une marche à 0,80 m/s et une course à 3 m/s, à partir de séquences échantillonnées à 60 images par seconde. Le relevé d’appuis couvre les déplacements en ligne droite. Le guide de la posture de combat décrit la marche debout entre les griffes.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Ours · Animations. Une rubrique du dossier, avec ses références techniques dédiées.
 
 Locomotion

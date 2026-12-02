@@ -1,3 +1,9 @@
+Les trois robes du Nexus et le modèle d’exposition
+
+Le relevé du 10 novembre dans le Nexus retrouve les corps antérieurs à la réduction de géométrie pour les trois robes. La caméra de contrôle permet de lire leurs iris. Dans la galerie, le loup VisageVivant a reçu une retouche des iris, pupilles et bords des paupières. Les budgets du modèle exposé s’appliquent à la galerie.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Modèle dans le jeu
 
 [Image : Loup naturel — capture native du modèle chargé dans le projet, 23 octobre 2026. Pose préparée pour montrer la silhouette.] Images/Actuel/Loup_Modele.png

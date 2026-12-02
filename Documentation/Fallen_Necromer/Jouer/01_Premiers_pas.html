@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Premiers pas · Fallen Necromer</title>
+  <style>
+    :root { color-scheme: light; background: #f8f5e9; color: #242d26; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 1.05rem/1.53 "Segoe UI", Arial, sans-serif; }
+    main { max-width: 46rem; margin: auto; padding: 2.8rem 1.4rem; }
+    header { border-bottom: 2px solid #305746; padding-bottom: 1.1rem; }
+    header p { color: #415a4a; margin: 0; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; color: #194533; }
+    h1 { font-size: clamp(2.3rem, 8vw, 3.5rem); line-height: 1.1; margin: .25rem 0 0; }
+    h2 { font-size: 1.52rem; line-height: 1.2; margin: 1.35rem 0 .45rem; }
+    p { margin: .4rem 0; }
+    ol { padding-left: 1.55rem; margin: .4rem 0; }
+    li { padding-left: .2rem; margin: .3rem 0; }
+    li::marker { color: #27563d; font-weight: 700; }
+    dl { margin: .8rem 0; border-left: 2px solid #abc0ac; padding-left: 1rem; }
+    dt { font-weight: 700; color: #194533; }
+    dd { margin: .12rem 0 .7rem; }
+    code { overflow-wrap: anywhere; font-size: .94em; }
+    kbd { font: 600 .87em/1.25 "Segoe UI", Arial, sans-serif; border: 1px solid #7c897c;
+      border-radius: .24rem; padding: .01em .28em; white-space: nowrap; }
+    footer { border-top: 1px solid #aeb8a6; padding-top: .75rem; margin-top: 1.2rem; }
+    a { color: #1c503b; text-underline-offset: .15em; }
+    @page { size: A4; margin: 16mm 18mm; }
+    @media print {
+      :root { background: white; }
+      body { font-size: 10.5pt; line-height: 1.38; }
+      main { max-width: none; padding: 0; }
+      h1 { font-size: 29pt; } h2 { font-size: 15pt; margin-top: 12pt; }
+      header { padding-bottom: 8pt; }
+      section, footer { break-inside: avoid; } h2, dt { break-after: avoid; }
+      dd { margin-bottom: 5pt; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p>Fallen Necromer · Windows · 2 décembre 2026</p>
+      <h1>Premiers pas</h1>
+    </header>
+    <section>
+      <h2>Lancer le jeu</h2>
+      <p>Si tu as reçu une archive, extrais-la entièrement. Garde le dossier <strong>Windows</strong> au complet et double-clique sur <code>Test3rPersonProject.exe</code>, à côté des dossiers <code>Engine</code> et <code>Test3rPersonProject</code>. Au premier lancement, la préparation graphique peut prendre une minute. Attends que le menu affiche <strong>Solo</strong> et <strong>Multijoueur</strong>.</p>
+    </section>
+    <section>
+      <h2>Défendre le Nexus en solo</h2>
+      <ol>
+        <li>Choisis <strong>Solo</strong>. Explore la cour du fort avec <kbd>Z</kbd>, <kbd>Q</kbd>, <kbd>S</kbd> et <kbd>D</kbd>. Bouge la souris pour regarder autour de toi et repère le Nexus à protéger.</li>
+        <li>Quand tu es prêt, maintiens <kbd>Verr. Maj</kbd> pendant <strong>2 secondes</strong> pour lancer la première vague. Intercepte les ennemis avant qu’ils ne détruisent le Nexus. Le panneau de vague indique combien il en reste.</li>
+        <li>À mains nues, approche-toi et clique à gauche pour frapper. Après le combat, approche-toi d’un corps qui affiche l’invite de recrutement et appuie sur <kbd>R</kbd> pour tenter d’en faire une ombre alliée. Retrouve ton équipe avec <kbd>I</kbd>.</li>
+      </ol>
+      <p>Pour passer au multijoueur, appuie sur <kbd>Échap</kbd> et choisis <strong>Retour au menu principal</strong>. Pour fermer le jeu, choisis <strong>Quitter le jeu</strong>.</p>
+    </section>
+    <section>
+      <h2>Jouer avec un ami sur Steam</h2>
+      <p>Prends la même version du jeu que ton ami, celle du 2 décembre. Avant de lancer le jeu, connecte-toi à ton compte Steam et demande à ton ami de se connecter au sien.</p>
+      <dl>
+        <dt>Tu crées le salon</dt>
+        <dd>Choisis <strong>Multijoueur</strong>, vérifie ton pseudo, puis clique sur <strong>Créer un salon</strong>. Avec <strong>Copier</strong>, récupère le code de huit caractères et envoie-le à ton ami. Tu peux aussi choisir <strong>Inviter des amis Steam</strong> pour lui envoyer une invitation.</dd>
+        <dt>Ton ami t’envoie un code</dt>
+        <dd>Choisis <strong>Multijoueur</strong>, renseigne ton pseudo et clique sur <strong>Rejoindre un salon</strong>. Saisis le code ou utilise <strong>Coller</strong>, puis appuie sur <kbd>Entrée</kbd>.</dd>
+        <dt>Ton ami t’envoie une invitation</dt>
+        <dd>Garde le jeu ouvert. Quand <strong>Invitation au salon</strong> affiche le nom de ton ami, appuie sur <kbd>F6</kbd> pour le rejoindre ou sur <kbd>F7</kbd> pour refuser. Si tu es déjà en partie, rejoindre le salon te fait quitter cette partie.</dd>
+      </dl>
+      <p>Une fois vos deux pseudos affichés dans le salon, celui qui l’a créé clique sur <strong>Jouer</strong> pour partir aux Quatre Forts. Pour sortir du salon, choisis <strong>Retour au menu</strong>.</p>
+    </section>
+    <footer><a href="02_Commandes.html">Toutes les commandes</a> · <a href="03_Notes_de_version.html">Notes de version</a></footer>
+  </main>
+</body>
+</html>

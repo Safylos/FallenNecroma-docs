@@ -1,4 +1,22 @@
-État courant · V27
+Le joueur du Nexus au 2 décembre 2026
+
+Dans le Nexus solo, on joue BP_Avatar_Joueur. Le démarrage de la version Windows du 2 décembre le confirme dans la partie chargée. La tenue Originale emploie SKM_Avatar_Originale_Retravaillee. On peut retirer sa ceinture dans le vestiaire, puis retrouver ce choix sur le personnage en jeu. Retrouver les réglages du vestiaire.
+
+À mains nues, le clic gauche enchaîne un crochet, un uppercut et un coup de pied. Maintenir le clic droit met en garde et permet d’alterner deux directs, même accroupi. Avec l’arc, l’avatar peut viser sur le côté en glissant. À l’épée, son premier coup continue pendant le saut et à la réception. Commandes et contacts · Appuis et glissade.
+
+Les essais du 2 décembre dans les Quatre Forts ont porté sur deux joueurs locaux. L’autre joueur a vu les réglages de la tenue, le regard en garde et le retour du bras après un tir haut. Un essai distinct, avec serveur dédié local, a vérifié les contacts des poings et les reprises du combo. La connexion entre deux comptes Steam sur Internet reste à vérifier.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Contrôles et connexions — 15 novembre 2026
+
+Maj choisit le mode course, même pendant un geste ; le geste engagé se termine puis la course reprend. L’icône au-dessus de l’endurance est grise en marche et cyan quand la course est demandée. Mort et épuisement conservent leurs règles.
+
+Quitter la visée ne détend plus l’arc tant que clic gauche reste maintenu. Le clic gauche en saut ou chute utilise le combo courant et garde la gravité ; il n’ajoute plus de plongeon ni d’impact spécial à la réception. Hache et pioche : cadence accrue de 25 %, déplacement pendant frappe à 150 cm/s, mélange des pas compatible avec les diagonales.
+
+Ctrl en course au sol déclenche la glissade ; Ctrl à nouveau ou saut en sort. À faible vitesse, Ctrl accroupit. La glissade garde son inertie, ralentit sur le plat et en montée, et se prolonge dans une descente suffisante. Elle conserve l’accroupissement sous un plafond bas. La caméra peut tourner autour de l’avatar et le montrer de face. La tête suit le regard dans ses limites et se tourne vers l’objectif quand il passe devant l’avatar. Plus la glissade est rapide, plus le champ de vision s’élargit et la vibration se renforce. Le dash conserve son impulsion courte. Les poses standard remplacent la première remise MotoWrestle rejetée.
+
+Repère historique · V27
 
 Ce dossier sépare le modèle et les tenues, la personnalisation, les armes et attaques, les animations de déplacement et les retouches dans Blender.
 

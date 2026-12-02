@@ -1,3 +1,9 @@
+Retrouver une version ou une sauvegarde
+
+Le dossier Windows du 2 décembre contient le lanceur, les données du jeu et les trois documents joueur. Pour le déplacer sur un autre PC, conserver le dossier complet. La version réseau est 261201001. Les notes de version identifient le paquet précédent et les essais précisent les conditions de vérification.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Maintenir les guides et les captures
 
 La documentation reste en HTML et TXT. Elle se consulte localement avec index.html et en ligne sur GitHub Pages, depuis le dépôt public séparé FallenNecroma-docs. Le dépôt du jeu reste privé. L’onglet Code de GitHub affiche le HTML source ; Pages affiche les pages rendues.
@@ -6,9 +12,9 @@ La publication sélectionne les guides et leurs médias, sans les assets Unreal,
 
 Après une modification de gameplay, mettre à jour les pages du système concerné et Commandes si un geste change. Ajouter une capture native datée pour les changements visuels, puis contrôler liens, ancres, menu et version texte. Conserver les comptes rendus anciens comme historiques, sans leur attribuer une nouvelle validation.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Content/Avatar : personnage, personnalisation, armes et entrées ; Content/Mobs : modèles, animations, IA, alliés et réseau ; Content/UX : interface et HUD ; Content/Maps/Base : niveau solo et éléments de la base ; Content/Maps/Multijoueur : salon et quatre forts ; Content/Environnement : ressources de décor ; Content/Systemes : systèmes partagés. Le plugin natif reste dans Plugins/AvatarRuntime. Les sources artistiques restent dans Art, SourceArt et SourceAssets.
 

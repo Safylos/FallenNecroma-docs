@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Notes de version du 2 décembre 2026 · Fallen Necromer</title>
+  <style>
+    :root { color-scheme: light; background: #f8f5e9; color: #242d26; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 1.05rem/1.53 "Segoe UI", Arial, sans-serif; }
+    main { max-width: 52rem; margin: auto; padding: 2.8rem 1.4rem; }
+    header { border-bottom: 2px solid #305746; padding-bottom: .8rem; }
+    header p { margin: .2rem 0; }
+    .edition { color: #415a4a; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; color: #194533; line-height: 1.15; }
+    h1 { font-size: clamp(2.3rem, 8vw, 3.5rem); margin: .25rem 0 .55rem; }
+    h2 { font-size: 1.65rem; margin: 1.65rem 0 .6rem; }
+    p { margin: .5rem 0; }
+    ul { padding-inline-start: 1.2rem; margin: 0; }
+    li { margin-bottom: .52rem; padding-left: .1rem; }
+    li::marker { color: #49644e; }
+    nav { display: flex; flex-wrap: wrap; gap: .3rem 1.3rem; margin: .8rem 0; }
+    a { color: #1c503b; text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid #27563d; outline-offset: 3px; }
+    strong { color: #283e2e; }
+    kbd { font: 650 .88em/1.3 "Segoe UI", Arial, sans-serif; white-space: nowrap; border: 1px solid #909b8c; border-radius: .2rem; padding: 0 .25em; }
+    @media (max-width: 550px) { main { padding: 1.4rem 1rem; } }
+    @page { size: A4; margin: 15mm 16mm; }
+    @media print {
+      :root { background: white; }
+      body { font-size: 10.5pt; line-height: 1.32; }
+      main { max-width: none; padding: 0; }
+      h1 { font-size: 27pt; } h2 { font-size: 17pt; margin: 11pt 0 5pt; break-after: avoid; }
+      nav { display: none; }
+      li { margin-bottom: 4pt; break-inside: avoid; }
+      p { orphans: 3; widows: 3; }
+      .sheet + .sheet { break-before: page; }
+      .sheet + .sheet > section:first-child h2 { margin-top: 0; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <div class="sheet">
+    <header>
+      <p class="edition">Fallen Necromer · Windows · <time datetime="2026-12-02">2 décembre 2026</time></p>
+      <h1>Notes de version</h1>
+      <p>Depuis la version du 14 novembre au soir, tu peux glisser en course, tirer à l’arc en glissant et reprendre la main dès l’ouverture d’un portail de recrutement. Le combat à mains nues, la tenue Originale et le jeu entre amis ont aussi évolué.</p>
+    </header>
+    <nav aria-label="Guides du jeu"><a href="01_Premiers_pas.html">Premiers pas</a><a href="02_Commandes.html">Commandes AZERTY</a></nav>
+    <section>
+      <h2>Course et glissade</h2>
+      <ul>
+        <li><strong>La course reste sélectionnée.</strong> Le choix fait avec <kbd>Maj gauche</kbd> est mémorisé pendant une attaque, un dash, une visée ou un rituel. La silhouette au-dessus de l’endurance est cyan quand la course est activée et grise en marche.</li>
+        <li><strong>Glisse avec l’élan de la course.</strong> Appuie sur <kbd>Ctrl gauche</kbd> en courant au sol. Tu peux infléchir ta direction, prolonger la glissade en descente ou la quitter avec Ctrl, un saut ou un dash. Tu ralentis sur le plat et en montée. Le personnage suit les crêtes arrondies et tombe en passant un vrai bord. Il reste accroupi sous un plafond bas.</li>
+        <li><strong>Enchaîne un saut et une glissade.</strong> Garde Ctrl enfoncé pendant la chute avec assez de vitesse pour partir en glissade dès la réception. Relâche avant de toucher terre pour annuler.</li>
+        <li>Le personnage prend appui sur la jambe et accompagne le terrain du buste. Il porte l’épée basse vers l’arrière. Hors visée, la caméra peut tourner tout autour de lui. La tête passe progressivement du regard de course au suivi de la caméra en glissade. Le champ de vision et les filets en bord d’écran suivent la vitesse, avec une vibration plus discrète en visée.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Arc et caméra</h2>
+      <ul>
+        <li>En glissade, tu peux bander l’arc et tirer jusqu’à <strong>80° à gauche ou à droite</strong>. La main quitte son appui pour saisir la corde. Si tu visais vers l’arrière, le corps revient progressivement dans l’angle de tir. Un lâcher pendant ce retour décoche une seule flèche.</li>
+        <li>Tu peux quitter puis reprendre la visée sans perdre la charge tant que le clic gauche reste enfoncé. En tir haut, la main de corde revient devant le buste. Le départ de la flèche et de sa traînée se raccorde à la pointe visible à l’écran. Accroupi, le dos répartit la torsion quand tu vises de côté.</li>
+        <li>La vue libre se décale sur l’épaule à l’horizontale et se recentre progressivement quand tu regardes vers le haut. Près d’un rempart, elle rapproche le portrait. Les passages entre vue libre, accroupissement, garde et visée changent de hauteur sans saut brusque. En visée au soleil, l’ombre du bras se dessine sur la tunique.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Épée, hache et pioche</h2>
+      <ul>
+        <li><strong>Un cercle aide à placer tes coups.</strong> Avec ces trois équipements, son intensité indique si le geste peut atteindre ce que tu vises. Le cercle se resserre et s’éclaire brièvement après un contact confirmé, y compris au dernier coup sur une ressource. Le corps corrige l’orientation du geste pour tenir compte de la caméra décalée. Une cible hors de portée ou derrière un mur reste protégée.</li>
+        <li><strong>À l’épée, tu peux enchaîner le combo habituel dans les airs.</strong> Chaque frappe demande un clic. Le premier coup conserve son arc jusqu’à la réception et le saut suit sa trajectoire normale. L’ancien plongeon et son impact spécial à l’atterrissage ont été retirés. L’appui gauche du coup en rotation a aussi été rapproché.</li>
+        <li>Les gestes de hache et de pioche sont <strong>25 % plus rapides</strong>. Tu peux te déplacer à 1,50 m/s pendant la récolte. Les jambes suivent tes diagonales et tes changements de sens. À la hache, les pieds accompagnent le pivot sur place. Les bras reviennent en garde plus progressivement après le contact avec le tronc, même en marchant. Le retrait de la pioche est également adouci.</li>
+      </ul>
+    </section>
+  </div>
+  <div class="sheet">
+    <section>
+      <h2>Poings et garde</h2>
+      <ul>
+        <li><strong>Le combo au clic gauche a été retravaillé.</strong> Le crochet gauche revient vers le buste, le poing droit part près de la cheville pour l’uppercut, puis vient le coup de pied. Chaque frappe accepte une nouvelle direction. Sur place, le pied prend appui. Avec <kbd>Z</kbd>, le personnage s’élance et l’uppercut parcourt jusqu’à <strong>4,50 m</strong> sur terrain dégagé.</li>
+        <li>Accroupi, un clic gauche seul te relève avant le crochet si la hauteur le permet. Sous un obstacle, tu conserves ta posture et ton endurance. Après le coup de pied, tu peux repartir dès la réception ou enchaîner un nouveau crochet avec le clic déjà saisi.</li>
+        <li><strong>En garde au clic droit</strong>, clique à gauche pour alterner direct gauche et direct droit, debout ou accroupi. La caméra se rapproche légèrement en conservant ton angle de vue. Les yeux, la tête, les épaules et le poing suivent le viseur. La main s’arrête au contact d’une cible proche.</li>
+        <li>La garde immobile respire. En marche, le bassin rebondit moins et le pied du côté demandé ouvre le pas chassé, y compris quand tu inverses le sens. Debout ou accroupi, tu avances ou recules à 1,80 m/s. Le déplacement latéral atteint 1,50 m/s debout et 1,25 m/s accroupi. Les pas de côté et les pas arrière en visée accroupie ont aussi été repris pour l’arc.</li>
+        <li><strong>Tu peux lire le résultat du coup.</strong> Le combo affiche un viseur central. Une traînée rouge orangé suit le poing ou la botte. L’onde reste blanche dans le vide et devient orange au point d’impact quand le coup inflige des dégâts. La victime réagit et le chiffre apparaît une seule fois. Un mur arrête la frappe et une ombre alliée interposée est protégée.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Tenue Originale et visage</h2>
+      <ul>
+        <li>Dans le vestiaire, tu peux afficher ou enlever la ceinture et retrouver ce choix après chargement. Le dessous de la tunique reste visible en contre-plongée. Les cordons de la tunique sont lissés, les éclats sur les gants atténués et les fissures sous le pantalon corrigées. Le haut du pantalon et les reflets du plastron, notamment près de l’étoile, ont été repris.</li>
+        <li>Le col et son revers s’écartent du menton quand la tête s’incline. En course à l’arc, le tissu répartit le contact de la nuque dans le haut du dos. Le pantalon conserve mieux le volume des cuisses et des genoux en garde, en glissade et pendant l’uppercut. Des plis serrés subsistent au-dessus des bottes en flexion extrême. L’étirement au repos revient en douceur et cède dès ta prochaine action.</li>
+        <li>La coiffure comporte des mèches teintables qui suivent le vent. Les tempes, le sommet et la nuque sont mieux couverts. Les sourcils gardent leur contour en gros plan et les pointes de la frange se détachent mieux devant le visage. La peau retrouve les nuances du portrait et la lumière de la scène se reflète dans les yeux. Au repos, le regard se déplace par petites touches. En déplacement latéral ou en diagonale, la tête cesse progressivement de suivre la caméra. À l’arc et en garde, les yeux rejoignent le viseur avant la fin du mouvement de tête.</li>
+      </ul>
+    </section>
+  </div>
+  <div class="sheet">
+    <section>
+      <h2>Nexus, animaux et ombres</h2>
+      <ul>
+        <li>Lors d’un recrutement, tu peux bouger et te retourner dès l’ouverture du portail, même quand la nouvelle ombre part en réserve. Les invocations simultanées cherchent des places distinctes. Si le terrain est trop étroit, les compagnons attendent puis sortent dès qu’ils ont la place, sans nouvel appui sur <kbd>Y</kbd>. Un compagnon très éloigné ou bloqué peut rejoindre son maître hors combat.</li>
+        <li>Les animaux tiennent compte de leur tête lorsqu’ils se rapprochent. Deux tigres face à face gardent un espace entre leurs museaux tout en pouvant se toucher avec les griffes. La murène oriente sa nage dans le sens du déplacement. Son ombre reprend sa place et son ondulation même si l’ennemi disparaît pendant l’attaque électrique.</li>
+        <li>Les taches laissées par l’œuf de mouette sont plus petites, moins dispersées et s’effacent plus vite. Dans le Nexus, un arbre de récolte dupliqué a retrouvé son propre tronc. Tu peux longer l’arbre sous ses branches et frapper le bon tronc.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Jouer entre amis</h2>
+      <ul>
+        <li>Une invitation reçue en jeu affiche le nom de l’ami. Clique sur <strong>Rejoindre</strong> ou <strong>Refuser</strong> dans le menu, ou utilise <kbd>F6</kbd> et <kbd>F7</kbd> en partie. Tu gardes le contrôle de ton personnage. Le jeu vérifie le salon avant de quitter ta partie. Une invitation expirée, un salon plein ou incompatible te laisse sur place. Le jeu redonne sa chance à une invitation Steam quand une première recherche ne retrouve pas encore le salon. La version réseau est affichée dans le salon.</li>
+        <li>Hôte et invité voient la ceinture, les paupières, le vent dans les cheveux, le regard en garde et le retour de la main après un tir haut. Tu peux ouvrir ton vestiaire en tant qu’invité sans que le serveur tente de charger ta scène de personnalisation. La réception en glissade, le cadrage de garde, la torsion à l’arc et les contacts des poings suivent les règles du solo. Les deux joueurs voient la couleur de la même onde après la frappe.</li>
+        <li>Les portails d’alliés s’ouvrent au bon endroit chez les deux joueurs. Une élimination par un compagnon peut désormais lui rapporter ses XP même contre une créature d’une autre famille. Après reprise, tu retrouves l’équipe dans son ordre avec ses niveaux et son expérience.</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Vérifications de cette version</h2>
+      <p>Le dossier du jeu passe d’environ 2,45 à 2,16 Go avant ajout des guides. Utilise la même version sur les deux PC. Le réseau passe de <strong>261114002</strong> le 14 novembre au soir à <strong>261201001</strong> le 2 décembre. Sur le paquet Windows, le Nexus solo a démarré avec le personnage jouable. Deux instances locales se sont connectées au même salon, puis un essai distinct a confirmé la connexion dans les Quatre Forts.</p>
+      <p>Sur le PC de test, la préparation graphique a pris 60 secondes au premier démarrage et moins d’une seconde au second. Les essais de développement ont aussi couvert le passage du salon aux forts à deux et une création de salon avec un compte Steam. La connexion par Internet entre deux comptes distincts, une partie à huit et le démarrage sur un autre PC restent à vérifier.</p>
+    </section>
+  </div>
+</main>
+</body>
+</html>

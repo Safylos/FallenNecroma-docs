@@ -1,3 +1,13 @@
+Le pelage autour des yeux
+
+Le grizzly sauvage et l’ours ombral partagent le pelage corrigé autour des iris aux trois niveaux de détail. Les corps du Nexus gardent leur géométrie antérieure à la réduction des modèles d’exposition. Les corps et pelages de la galerie ont leurs propres budgets.
+
+[Image : Gros plan du grizzly dans le Nexus. Les deux iris dorés et leurs pupilles sombres apparaissent sous les mèches du front.] Images/Decembre_2026/Monde_Ours_Iris.jpg
+
+Grizzly sauvage du Nexus, 10 novembre 2026. Une caméra à hauteur des yeux montre le passage entre les mèches du front et les iris.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Modèle dans le jeu
 
 [Image : Ours naturel — capture native du modèle chargé dans le projet, 23 octobre 2026. Pose préparée pour montrer la silhouette.] Images/Actuel/Ours_Modele.png

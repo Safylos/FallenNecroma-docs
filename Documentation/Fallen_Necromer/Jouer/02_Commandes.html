@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Commandes AZERTY · Fallen Necromer</title>
+  <style>
+    :root { color-scheme: light; background: #f8f5e9; color: #242d26; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 1.05rem/1.53 "Segoe UI", Arial, sans-serif; }
+    main { max-width: 52rem; margin: auto; padding: 2.8rem 1.4rem; }
+    header { border-bottom: 2px solid #305746; padding-bottom: 1rem; }
+    header p { color: #415a4a; margin: 0; }
+    h1, h2 { font-family: Georgia, "Times New Roman", serif; color: #194533; line-height: 1.15; }
+    h1 { font-size: clamp(2.3rem, 8vw, 3.5rem); margin: .25rem 0 0; }
+    h2 { font-size: 1.62rem; margin: 1.6rem 0 .45rem; }
+    p { margin: .4rem 0 .65rem; }
+    nav { display: flex; flex-wrap: wrap; gap: .3rem 1.1rem; margin: .8rem 0 1.1rem; }
+    a { color: #1c503b; text-underline-offset: .15em; }
+    a:focus-visible { outline: 2px solid #27563d; outline-offset: 3px; }
+    dl { margin: .5rem 0 1rem; }
+    dl > div { display: grid; grid-template-columns: minmax(10rem, 30%) 1fr; gap: 1rem; padding: .5rem 0; border-top: 1px solid #c6ccbd; }
+    dt { color: #194533; font-weight: 650; }
+    dd { margin: 0; }
+    kbd { font: 650 .88em/1.3 "Segoe UI", Arial, sans-serif; border: 1px solid #7c897c; border-radius: .24rem; padding: .02em .28em; white-space: nowrap; }
+    footer { border-top: 1px solid #aeb8a6; padding-top: .8rem; margin-top: 1.3rem; }
+    @media (max-width: 550px) {
+      main { padding: 1.4rem 1rem; }
+      dl > div { grid-template-columns: 1fr; gap: .14rem; }
+    }
+    @page { size: A4; margin: 12mm 14mm; }
+    @media print {
+      :root { background: white; }
+      body { font-size: 10pt; line-height: 1.28; }
+      main { padding: 0; max-width: none; }
+      h1 { font-size: 26pt; } h2 { font-size: 16pt; margin-top: 11pt; break-after: avoid; }
+      header { padding-bottom: 6pt; }
+      nav { display: none; }
+      .sheet + .sheet { break-before: page; }
+      dl { margin: 4pt 0 7pt; }
+      dl > div { grid-template-columns: 25% 1fr; gap: 9pt; padding: 2.5pt 0; break-inside: avoid; }
+      footer { margin-top: 8pt; } a { color: inherit; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <div class="sheet">
+    <header>
+      <p>Fallen Necromer · Windows · 2 décembre 2026</p>
+      <h1>Commandes AZERTY</h1>
+    </header>
+    <nav aria-label="Sommaire de la fiche">
+      <a href="#deplacement">Déplacement</a><a href="#combat">Combat et arc</a><a href="#objets">Inventaire et outils</a><a href="#ombres">Alliés</a><a href="#modes">Solo et multijoueur</a><a href="#menus">Menus</a>
+    </nav>
+    <section id="deplacement">
+      <h2>Se déplacer</h2>
+      <dl>
+        <div><dt><kbd>Z</kbd> <kbd>Q</kbd> <kbd>S</kbd> <kbd>D</kbd> et souris</dt><dd>Maintiens <kbd>Z</kbd> pour avancer, <kbd>Q</kbd> pour aller à gauche, <kbd>S</kbd> pour reculer ou <kbd>D</kbd> pour aller à droite. Combine deux touches pour une diagonale. Bouge la souris pour orienter la caméra.</dd></div>
+        <div><dt><kbd>Maj gauche</kbd></dt><dd>Appuie une fois pour activer la course, puis une autre fois pour revenir à la marche. L’icône cyan indique que la course est activée.</dd></div>
+        <div><dt><kbd>Espace</kbd></dt><dd>Debout, tu sautes. Accroupi, le premier appui te relève si la hauteur le permet.</dd></div>
+        <div><dt><kbd>Ctrl gauche</kbd></dt><dd>À l’arrêt ou au pas, appuie pour t’accroupir ou te relever. En pleine course au sol, le même appui lance une glissade. Appuie de nouveau sur <kbd>Ctrl gauche</kbd> pour en sortir. Sous un plafond bas, tu restes accroupi.</dd></div>
+        <div><dt>Course, saut et <kbd>Ctrl gauche</kbd></dt><dd>Pour glisser dès la réception, garde de la vitesse et maintiens Ctrl pendant la chute jusqu’au contact avec le sol. Relâche avant de toucher terre pour annuler. En glissade, <kbd>Espace</kbd> demande aussi la sortie.</dd></div>
+        <div><dt>Direction et <kbd>Alt gauche</kbd></dt><dd>Fais un dash (une ruée) dans la direction demandée, avec n’importe quel équipement. Sans direction, tu pars vers l’avant du personnage. Un appui donne un seul dash.</dd></div>
+      </dl>
+    </section>
+    <section id="combat">
+      <h2>Combattre selon l’équipement</h2>
+      <dl>
+        <div><dt>Mains nues · clic gauche</dt><dd>Clique pour lancer le crochet. Clique de nouveau autour de l’impact pour enchaîner l’uppercut, puis le coup de pied. Chaque coup demande son propre clic. Maintiens <kbd>Z</kbd> pour avancer dans le combo. Accroupi, le premier clic te relève avant le crochet si tu as assez de place.</dd></div>
+        <div><dt>Mains nues · clic droit maintenu</dt><dd>Tu prends la garde. Garde le bouton droit enfoncé et clique à gauche pour donner des directs alternés, debout ou accroupi. Tu peux te déplacer en garde. Relâche le bouton droit pour la quitter.</dd></div>
+        <div><dt>Épée · clic gauche</dt><dd>Un clic lance une frappe. Un nouveau clic près du contact prépare la suivante, jusqu’au troisième geste. Un maintien seul donne un seul coup. Depuis la position accroupie, tu te relèves pour frapper si l’espace le permet. En l’air, le combo conserve ta chute.</dd></div>
+        <div><dt>Épée · clic droit</dt><dd>Lance un dash avec coupe. Un ennemi sur la trajectoire peut raccourcir la ruée. Pour repartir, attends la fin du geste et clique de nouveau. <kbd>Alt gauche</kbd> avec l’épée donne le dash ordinaire sans coupe.</dd></div>
+        <div><dt>Arc · tir libre</dt><dd>Équipe l’arc avec des flèches en stock. Maintiens le bouton gauche pour tendre la corde, puis relâche pour tirer. La jauge indique la charge. Un clic bref produit un tir peu chargé.</dd></div>
+        <div><dt>Arc · tir en visée</dt><dd>Maintiens le bouton droit pour zoomer et viser. Charge et tire avec le bouton gauche. Tu peux relâcher ou reprendre le bouton droit pendant que le gauche reste enfoncé sans perdre la charge. Tu peux aussi viser accroupi ou en glissade, où l’angle latéral est limité.</dd></div>
+        <div><dt>Arc · annuler une charge</dt><dd>Appuie sur <kbd>Alt gauche</kbd> pour partir en dash sans consommer de flèche. Relâche le bouton gauche puis appuie de nouveau pour recharger. Un tir réussi consomme une flèche, y compris dans le salon.</dd></div>
+      </dl>
+    </section>
+  </div>
+  <div class="sheet">
+    <section id="objets">
+      <h2>Équiper, récolter et gérer les objets</h2>
+      <dl>
+        <div><dt>Molette en jeu</dt><dd>Fais défiler le poing et les cinq cases de la barre rapide. Pour retrouver les mains nues, sélectionne l’icône du poing. <kbd>R</kbd> y revient aussi en l’absence de cadavre à recruter.</dd></div>
+        <div><dt><kbd>&amp;</kbd> <kbd>é</kbd> <kbd>"</kbd> <kbd>'</kbd> <kbd>(</kbd></dt><dd>Sur la rangée supérieure du clavier AZERTY français, ces touches sélectionnent respectivement les cases <strong>1, 2, 3, 4 et 5</strong>, sans Maj. Regarde l’icône de la case pour connaître son contenu.</dd></div>
+        <div><dt>Hache ou pioche · clic gauche</dt><dd>Équipe la hache pour frapper un arbre récoltable, ou la pioche pour frapper un rocher récoltable. Approche-toi, tourne-toi vers la ressource et clique. Maintiens le bouton pour répéter les coups, puis relâche. Approche-toi du bois ou de la pierre au sol pour les ramasser.</dd></div>
+        <div><dt>Ramasser en passant</dt><dd>Approche-toi d’un objet récupérable avec de la place dans le stock. Une flèche plantée dans le décor se récupère à proximité après un bref délai. Celles fichées dans les créatures y restent.</dd></div>
+        <div><dt><kbd>A</kbd> maintenu et molette</dt><dd>Avec une case d’objet sélectionnée, maintiens <kbd>A</kbd> pour préparer le lancer. Oriente la trajectoire et tourne la molette pour régler la distance. Relâche <kbd>A</kbd> quand le repère au sol te convient. Pour déposer une quantité précise, passe par l’inventaire.</dd></div>
+        <div><dt><kbd>I</kbd> puis <strong>Inventaire</strong></dt><dd>Clique sur une des vingt cases pour consulter son contenu. Au clavier, les flèches gauche et droite passent d’une case à l’autre, haut et bas changent de rangée. <strong>Équiper</strong> prend l’arme ou l’outil sélectionné, même au-delà de la barre rapide.</dd></div>
+        <div><dt><strong>Déposer…</strong> ou <strong>Supprimer…</strong></dt><dd>Règle la quantité avec le curseur ou ses flèches gauche et droite, puis confirme ou choisis <strong>Annuler</strong>. Un dépôt place les objets devant toi, une suppression les efface définitivement. Le salon bloque le lancer, le dépôt et la suppression d’objets.</dd></div>
+      </dl>
+    </section>
+    <section id="ombres">
+      <h2>Recruter et commander les ombres</h2>
+      <dl>
+        <div><dt><kbd>R</kbd> près d’un cadavre</dt><dd>Approche-toi, regarde la créature vaincue et appuie sur <kbd>R</kbd> quand le recrutement est proposé. Prévois <strong>25 mana</strong> et une place libre. La recrue rejoint l’équipe, puis la réserve si l’équipe est pleine. En multijoueur, recrute rapidement la créature que tu as abattue.</dd></div>
+        <div><dt><kbd>F</kbd> · <kbd>T</kbd> · <kbd>Y</kbd></dt><dd>Regarde un ennemi et appuie sur <kbd>F</kbd> pour le désigner aux alliés. <kbd>T</kbd> rappelle tes ombres en conservant leurs places d’équipe. <kbd>Y</kbd> invoque les membres vivants de l’équipe. Pour soigner tes ombres, même KO ou en réserve, marche sur ta plaque de réapparition.</dd></div>
+        <div><dt><kbd>I</kbd> puis <strong>Ombres</strong></dt><dd>Clique sur un portrait pour voir ses PV, son niveau, son expérience et ses attaques. Tu disposes de trois places d’équipe et de vingt places de réserve. Un clic droit transfère le portrait vers la première case libre de l’autre groupe. Les boutons <strong>Placer en réserve</strong> et <strong>Placer dans l’équipe</strong> font le même transfert.</dd></div>
+        <div><dt>Déplacer un portrait</dt><dd>Maintiens le bouton gauche, glisse le portrait et relâche sur la case voulue. Deux cases occupées échangent leurs ombres. Un dépôt hors case ramène le portrait à sa place.</dd></div>
+        <div><dt>Examiner l’ombre</dt><dd>Glisse horizontalement dans l’aperçu avec le bouton gauche ou maintiens le bouton de rotation. La molette sur l’aperçu et les boutons de zoom <strong>+</strong> et <strong>−</strong> changent le cadrage.</dd></div>
+        <div><dt>Retirer une ou plusieurs ombres</dt><dd>Choisis <strong>Supprimer l’ombre</strong> sur sa fiche, ou active <strong>Sélection multiple</strong>, clique sur les portraits puis sur <strong>Supprimer la sélection</strong>. <strong>Oui, supprimer</strong> efface aussi leur progression.</dd></div>
+        <div><dt>Boutons au clavier</dt><dd>Dans les onglets Ombres et Inventaire, <kbd>Tab</kbd> passe au bouton suivant, <kbd>Maj</kbd> + <kbd>Tab</kbd> au précédent. Appuie sur <kbd>Entrée</kbd> ou <kbd>Espace</kbd> pour activer le bouton sélectionné.</dd></div>
+        <div><dt><kbd>I</kbd> ou <kbd>Échap</kbd></dt><dd>Ferme le menu comme la croix <strong>×</strong>. Pendant un glisser-déposer ou une confirmation, la touche annule d’abord l’action. Si un rituel retarde l’ouverture, un second <kbd>I</kbd> annule l’attente.</dd></div>
+      </dl>
+    </section>
+  </div>
+  <div class="sheet">
+    <section id="modes">
+      <h2>Jouer en solo, au salon ou dans les forts</h2>
+      <dl>
+        <div><dt>Solo · Nexus</dt><dd>Au menu principal, clique sur <strong>Solo</strong>. Près de la porte du fort, utilise le clic gauche lorsque l’invite propose de l’ouvrir ou de la fermer. Pour lancer la prochaine vague, maintiens <kbd>Verr. Maj</kbd> pendant <strong>2 secondes</strong>, entre deux vagues. Relâcher avant la fin annule la demande.</dd></div>
+        <div><dt>Créer ou reprendre</dt><dd>Choisis <strong>Multijoueur</strong> et saisis ton pseudo. <strong>Créer un salon</strong> démarre une nouvelle partie. Si tu es l’hôte et qu’une sauvegarde est disponible, <strong>Reprendre la partie</strong> retrouve le monde enregistré. Partage le code du salon actuel avec <strong>Copier</strong>.</dd></div>
+        <div><dt>Rejoindre par code</dt><dd>Clique sur <strong>Rejoindre un salon</strong>, saisis le code de huit caractères ou clique sur <strong>Coller</strong>. Appuie sur <kbd>Entrée</kbd> dans le champ du code ou clique une seconde fois sur <strong>Rejoindre un salon</strong>.</dd></div>
+        <div><dt>Invitation · <kbd>F6</kbd> ou <kbd>F7</kbd></dt><dd>Quand l’invitation est affichée et que le jeu est au premier plan, appuie puis relâche <kbd>F6</kbd> pour <strong>Rejoindre</strong> ou <kbd>F7</kbd> pour <strong>Refuser</strong>. Tu peux aussi cliquer sur ces boutons. Accepter une invitation réelle te fait quitter la partie en cours.</dd></div>
+        <div><dt>Salon · <kbd>Tab</kbd></dt><dd>Libère le pointeur pour cliquer sur les boutons ou modifier ton pseudo. Appuie de nouveau pour reprendre la caméra. L’hôte peut choisir <strong>Inviter des amis Steam</strong> lorsque le bouton est disponible, puis <strong>Jouer</strong> pour emmener le groupe aux Quatre Forts.</dd></div>
+        <div><dt>Quatre Forts</dt><dd>Tu apparais dans le fort qui t’est attribué. Tu peux combattre, recruter et lancer tes objets. Tes attaques épargnent tes propres structures. Les vagues commandées par <kbd>Verr. Maj</kbd> sont réservées au Nexus solo. <kbd>Tab</kbd> affiche les commandes du salon, dont le code à copier et <strong>Retour au menu</strong> pour quitter la session.</dd></div>
+      </dl>
+    </section>
+    <section id="menus">
+      <h2>Mettre en pause et régler le jeu</h2>
+      <dl>
+        <div><dt><kbd>Échap</kbd></dt><dd>Ouvre le menu. <strong>Reprendre</strong> rend les commandes au personnage. En solo, le menu et l’inventaire suspendent le temps. En multijoueur, la partie continue pour tout le monde.</dd></div>
+        <div><dt><strong>Caméra et souris</strong></dt><dd>Règle séparément la sensibilité de la caméra et celle de la visée. Tu peux inverser l’axe vertical ou choisir <strong>Réinitialiser les réglages</strong>. <strong>Retour</strong> te ramène au menu.</dd></div>
+        <div><dt>Affichage</dt><dd><strong>Qualité graphique</strong> propose Basse, Moyenne ou Élevée. <strong>Résolution</strong> alterne entre 1 920 × 1 080 et 2 560 × 1 440. Choisis <strong>Plein écran</strong> ou <strong>Mode fenêtré</strong> selon le cadrage voulu.</dd></div>
+        <div><dt><strong>Personnaliser l’avatar</strong></dt><dd>Utilise les onglets <strong>Tenues</strong>, <strong>Couleurs</strong> et <strong>Effets</strong>. Dans l’aperçu, glisse au clic gauche pour tourner, et tourne la molette pour zoomer. Après un zoom, glisse verticalement pour recadrer. Essaie <strong>Repos</strong>, <strong>Marche</strong> ou <strong>Course</strong>. <strong>Enregistrer mon avatar</strong> conserve le choix dans l’atelier. <strong>Enregistrer et revenir</strong> te ramène au menu de jeu.</dd></div>
+        <div><dt>Quitter</dt><dd><strong>Retour au menu principal</strong> te ramène au choix Solo ou Multijoueur. <strong>Quitter le jeu</strong> ferme l’application.</dd></div>
+      </dl>
+      <p><strong>À propos de l’invitation de Camille.</strong> Elle a servi à tester les boutons de l’invitation sur ce PC. Pour rejoindre ton ami, utilise son invitation Steam ou son code de salon. Les commandes de console utilisées pour tester la version ne sont pas nécessaires pour jouer.</p>
+    </section>
+    <footer><a href="01_Premiers_pas.html">Premiers pas</a> · <a href="03_Notes_de_version.html">Notes de version</a></footer>
+  </div>
+</main>
+</body>
+</html>

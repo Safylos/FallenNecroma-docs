@@ -1,3 +1,23 @@
+Les appuis en garde et en glissade
+
+À mains nues, maintenir le clic droit place l’avatar en garde. Il avance ou recule à 180 cm/s. Le pas de côté atteint 150 cm/s debout et 125 cm/s accroupi. Le pied du côté demandé ouvre le pas, puis l’autre déroule du talon à l’avant-pied. En avançant dans le Nexus le 29 novembre, le bassin oscillait de 1,86 cm sur la prise corrigée, contre 4,71 cm auparavant. Ces vitesses ont aussi été retrouvées en réseau local le 2 décembre.
+
+Nexus solo, 29 novembre 2026. La caméra suit le joueur de profil pendant qu’il avance en garde, lance deux directs et s’arrête. Film muet de 3,67 s.
+
+En visée accroupie, les pas latéraux utilisent la variante A des prises Mixamo Crouch Walk Left/Right. Avec l’arc, la torsion se répartit sur trois articulations du dos. Après le coup de pied du combo à mains nues, la course demandée reprend dès la réception, vers l’image 111. Dans le Nexus solo, le joueur atteint 6 m/s environ 0,63 s après le contact, contre 0,87 s auparavant. Sur une reprise demandée tardivement, la semelle gauche s’est enfoncée de plus de 4 cm dans le sol pendant environ 33 ms.
+
+Pour glisser dès la réception, maintenir Ctrl pendant un saut ou une chute en sprint. Il faut un sol praticable et au moins 500 cm/s de vitesse horizontale à l’arrivée. Relâcher Ctrl en l’air annule la demande. Sur les crêtes du terrain sculpté, la glissade a franchi le repère à 9,97 m tout en conservant la chute au bord d’une falaise. À l’épée, le port retenu est la variante D, lame basse vers l’arrière. Avec l’arc porté, la main droite prend appui paume vers le sol puis rejoint la corde à la mise en visée.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Pioche V2 et raccord course → hache — intégrés le 13 novembre 2026
+
+La V2 accompagne progressivement le coude droit vers la garde. Elle ne modifie que le haut du bras, l’avant-bras et la main droits entre les phases 212/392 et 380/392. Le bras gauche, l’armement, la frappe, les appuis et les prises sont conservés par rapport à la V1. Le retrait dédié reste celui de la V1, inclus dans le lot importé. Le déport commun outil/mains de la V1, jusqu’à 34,73 cm hors contact par rapport à l’ancienne source, est conservé ; il n’augmente pas la portée de récolte.
+
+La hache adopte directement la bonne pose lors d’un départ en courant. Le raccord choisit une phase de pas proche des appuis visibles et utilise un fondu cubique d’au moins 0,20 seconde. Le chargement des animations avant est anticipé à l’initialisation de l’avatar. Sur les trois entrées mesurées du nouveau module, le calcul prend 1,73 à 2,86 ms ; le premier essai précédent prenait 117,95 ms, dont 110,21 ms de chargement. Ce sont des mesures ciblées, pas un gain général de FPS ni une mesure du chargement total.
+
+Les exports ont été réimportés dans Blender, puis les poses contrôlées dans Unreal après import et réouverture. Compression DefaultRecorderBoneCompression, suppression d’images désactivée, retarget AnimationRelative. Le contrat de marche avant reste 72 cellules ×215 clés, avec 212 repères de frappe non uniformes. L’atlas ne se joue pas comme une animation continue. Les autres directions conservent leurs variantes historiques.
+
 Combo debout solo · état du 6 novembre 2026
 
 Trois frappes Quaternius A/B/C, commandées par des clics distincts : un clic lance un geste, un clic accepté prépare au plus le suivant, et le maintien ne répète rien. C peut enchaîner vers A. Les descriptions antérieures ci-dessous restent historiques pour ce combo.

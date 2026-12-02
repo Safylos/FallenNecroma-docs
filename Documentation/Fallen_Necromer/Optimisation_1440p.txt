@@ -1,3 +1,15 @@
+Démarrage du paquet Windows et fluidité du Nexus
+
+Le 2 décembre 2026, l’attente de préparation graphique du paquet Windows a atteint sa limite de 60 s au premier lancement sur ce PC. À la seconde mesure, cette étape a duré 0,29 s. Ces durées concernent la préparation graphique avant le menu. La cadence en partie du paquet de décembre à 2 560 × 1 440 reste à mesurer. Voir les conditions de l’essai Windows.
+
+Premier lâcher d’œuf dans le Nexus · 11 novembre 2026
+
+Le test solo dans l’éditeur utilisait une Radeon RX 7900 XTX, une résolution de 2 560 × 1 440 à 100 %, le ray tracing actif, une caméra fixe et dix créatures. Le premier lâcher d’œuf occupait 50,21 et 51,44 ms avant le préchargement. Dans les deux passages comparatifs du candidat, l’appel a pris 0,93 et 1,10 ms. Avec le module finalement retenu, limité au préchargement de l’œuf, il a pris 1,36 ms lors du passage de confirmation.
+
+Pendant les séquences de vingt secondes à chaud, 99 % des images ont pris au plus 16,14 à 16,90 ms selon le passage. Le candidat de comparaison incluait également une modification des traces de sang dont le gain variait selon l’ordre des essais. Seul le préchargement de l’œuf a été intégré dans ce lot. L’objectif de 144 images/s constantes en 1440p reste à démontrer en partie.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Coût des impacts sur le personnage · mesure en moteur du 6 novembre 2026
 
 Une trace de sang dense sur le corps du personnage peut occuper le fil de jeu pendant plusieurs images. Deux comparaisons dans Unreal ont rejoué les quatre mêmes contacts, sur le même modèle et dans la même pose. Chaque version a reçu 96 impacts mesurés, avec une chauffe avant chaque série. L’ordre de passage des versions a été inversé pour la seconde comparaison.
@@ -16,9 +28,9 @@ Mesures antérieures relues : les captures solo récentes à 1100 × 800 sur RX 
 
 La réduction récente du modèle diminue la passe principale d’environ 0,24 à 0,11 ms dans les mesures solo, mais les temps GPU totaux se recouvrent. Le problème historique des sockets répétées était déjà corrigé : ce n’est pas un nouveau gain de ce lot. Aucun profil en jeu, contrôle visuel ou essai réseau n’est rejoué aujourd’hui ; aucun gain FPS global ni objectif de 144 images/s en 1440p n’est établi. La comparaison avant/après sans capture synchrone reste à réaliser lors d’une session autorisée.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 4658 fichiers sont conservés dans Corbeille, soit 15.82 Gio. Ce dossier est exclu de Git. L’inventaire versionné contient les chemins d’origine, les tailles et les empreintes SHA-256. Les anciens chemins des sauvegardes sont redirigés vers les assets actuels. SideFX_Labs est conservé : les effets d’invocation en dépendent.
 

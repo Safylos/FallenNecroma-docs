@@ -1,6 +1,16 @@
-État courant · V27
+Reprendre les sources de la tenue et des gestes de novembre
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Les prises de référence montrent le combo à mains nues sur place et en avançant. La comparaison porte sur la pose du genou, le contact et la réception.
+
+Les prises de référence montrent le combo à mains nues sur place et en avançant. La comparaison porte sur la pose du genou, le contact et la réception.
+
+Pour distinguer un changement de silhouette d’un changement de longueur de jambe, comparer la même pose du maillage rendu, puis les distances hanche–genou et genou–cheville. Le lot du 1er décembre a relevé 34 059 images dans 156 séquences du squelette du joueur et 572 images de jeu pendant les transitions. Les longueurs des jambes restent stables dans les transitions mesurées, alors que le tissu se comprime en flexion profonde. Voir le pli au-dessus de la botte.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Repère historique · V27
+
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Content/Avatar : personnage, personnalisation, armes et entrées ; Content/Mobs : modèles, animations, IA, alliés et réseau ; Content/UX : interface et HUD ; Content/Maps/Base : niveau solo et éléments de la base ; Content/Maps/Multijoueur : salon et quatre forts ; Content/Environnement : ressources de décor ; Content/Systemes : systèmes partagés. Le plugin natif reste dans Plugins/AvatarRuntime. Les sources artistiques restent dans Art, SourceArt et SourceAssets.
 

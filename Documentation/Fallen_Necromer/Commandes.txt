@@ -1,3 +1,109 @@
+Commandes AZERTY du 2 décembre 2026
+
+Commandes AZERTY · fiche imprimable (3 pages)
+
+Se déplacer
+
+Z Q S D et souris — Maintiens Z pour avancer, Q pour aller à gauche, S pour reculer ou D pour aller à droite. Combine deux touches pour une diagonale. Bouge la souris pour orienter la caméra.
+
+Maj gauche — Appuie une fois pour activer la course, puis une autre fois pour revenir à la marche. L’icône cyan indique que la course est activée.
+
+Espace — Debout, tu sautes. Accroupi, le premier appui te relève si la hauteur le permet.
+
+Ctrl gauche — À l’arrêt ou au pas, appuie pour t’accroupir ou te relever. En pleine course au sol, le même appui lance une glissade. Appuie de nouveau sur Ctrl gauche pour en sortir. Sous un plafond bas, tu restes accroupi.
+
+Course, saut et Ctrl gauche — Pour glisser dès la réception, garde de la vitesse et maintiens Ctrl pendant la chute jusqu’au contact avec le sol. Relâche avant de toucher terre pour annuler. En glissade, Espace demande aussi la sortie.
+
+Direction et Alt gauche — Fais un dash (une ruée) dans la direction demandée, avec n’importe quel équipement. Sans direction, tu pars vers l’avant du personnage. Un appui donne un seul dash.
+
+Combattre selon l’équipement
+
+Mains nues · clic gauche — Clique pour lancer le crochet. Clique de nouveau autour de l’impact pour enchaîner l’uppercut, puis le coup de pied. Chaque coup demande son propre clic. Maintiens Z pour avancer dans le combo. Accroupi, le premier clic te relève avant le crochet si tu as assez de place.
+
+Mains nues · clic droit maintenu — Tu prends la garde. Garde le bouton droit enfoncé et clique à gauche pour donner des directs alternés, debout ou accroupi. Tu peux te déplacer en garde. Relâche le bouton droit pour la quitter.
+
+Épée · clic gauche — Un clic lance une frappe. Un nouveau clic près du contact prépare la suivante, jusqu’au troisième geste. Un maintien seul donne un seul coup. Depuis la position accroupie, tu te relèves pour frapper si l’espace le permet. En l’air, le combo conserve ta chute.
+
+Épée · clic droit — Lance un dash avec coupe. Un ennemi sur la trajectoire peut raccourcir la ruée. Pour repartir, attends la fin du geste et clique de nouveau. Alt gauche avec l’épée donne le dash ordinaire sans coupe.
+
+Arc · tir libre — Équipe l’arc avec des flèches en stock. Maintiens le bouton gauche pour tendre la corde, puis relâche pour tirer. La jauge indique la charge. Un clic bref produit un tir peu chargé.
+
+Arc · tir en visée — Maintiens le bouton droit pour zoomer et viser. Charge et tire avec le bouton gauche. Tu peux relâcher ou reprendre le bouton droit pendant que le gauche reste enfoncé sans perdre la charge. Tu peux aussi viser accroupi ou en glissade, où l’angle latéral est limité.
+
+Arc · annuler une charge — Appuie sur Alt gauche pour partir en dash sans consommer de flèche. Relâche le bouton gauche puis appuie de nouveau pour recharger. Un tir réussi consomme une flèche, y compris dans le salon.
+
+Équiper, récolter et gérer les objets
+
+Molette en jeu — Fais défiler le poing et les cinq cases de la barre rapide. Pour retrouver les mains nues, sélectionne l’icône du poing. R y revient aussi en l’absence de cadavre à recruter.
+
+& é " ' ( — Sur la rangée supérieure du clavier AZERTY français, ces touches sélectionnent respectivement les cases 1, 2, 3, 4 et 5, sans Maj. Regarde l’icône de la case pour connaître son contenu.
+
+Hache ou pioche · clic gauche — Équipe la hache pour frapper un arbre récoltable, ou la pioche pour frapper un rocher récoltable. Approche-toi, tourne-toi vers la ressource et clique. Maintiens le bouton pour répéter les coups, puis relâche. Approche-toi du bois ou de la pierre au sol pour les ramasser.
+
+Ramasser en passant — Approche-toi d’un objet récupérable avec de la place dans le stock. Une flèche plantée dans le décor se récupère à proximité après un bref délai. Celles fichées dans les créatures y restent.
+
+A maintenu et molette — Avec une case d’objet sélectionnée, maintiens A pour préparer le lancer. Oriente la trajectoire et tourne la molette pour régler la distance. Relâche A quand le repère au sol te convient. Pour déposer une quantité précise, passe par l’inventaire.
+
+I puis Inventaire — Clique sur une des vingt cases pour consulter son contenu. Au clavier, les flèches gauche et droite passent d’une case à l’autre, haut et bas changent de rangée. Équiper prend l’arme ou l’outil sélectionné, même au-delà de la barre rapide.
+
+Déposer… ou Supprimer… — Règle la quantité avec le curseur ou ses flèches gauche et droite, puis confirme ou choisis Annuler. Un dépôt place les objets devant toi, une suppression les efface définitivement. Le salon bloque le lancer, le dépôt et la suppression d’objets.
+
+Recruter et commander les ombres
+
+R près d’un cadavre — Approche-toi, regarde la créature vaincue et appuie sur R quand le recrutement est proposé. Prévois 25 mana et une place libre. La recrue rejoint l’équipe, puis la réserve si l’équipe est pleine. En multijoueur, recrute rapidement la créature que tu as abattue.
+
+F · T · Y — Regarde un ennemi et appuie sur F pour le désigner aux alliés. T rappelle tes ombres en conservant leurs places d’équipe. Y invoque les membres vivants de l’équipe. Pour soigner tes ombres, même KO ou en réserve, marche sur ta plaque de réapparition.
+
+I puis Ombres — Clique sur un portrait pour voir ses PV, son niveau, son expérience et ses attaques. Tu disposes de trois places d’équipe et de vingt places de réserve. Un clic droit transfère le portrait vers la première case libre de l’autre groupe. Les boutons Placer en réserve et Placer dans l’équipe font le même transfert.
+
+Déplacer un portrait — Maintiens le bouton gauche, glisse le portrait et relâche sur la case voulue. Deux cases occupées échangent leurs ombres. Un dépôt hors case ramène le portrait à sa place.
+
+Examiner l’ombre — Glisse horizontalement dans l’aperçu avec le bouton gauche ou maintiens le bouton de rotation. La molette sur l’aperçu et les boutons de zoom + et − changent le cadrage.
+
+Retirer une ou plusieurs ombres — Choisis Supprimer l’ombre sur sa fiche, ou active Sélection multiple, clique sur les portraits puis sur Supprimer la sélection. Oui, supprimer efface aussi leur progression.
+
+Boutons au clavier — Dans les onglets Ombres et Inventaire, Tab passe au bouton suivant, Maj + Tab au précédent. Appuie sur Entrée ou Espace pour activer le bouton sélectionné.
+
+I ou Échap — Ferme le menu comme la croix ×. Pendant un glisser-déposer ou une confirmation, la touche annule d’abord l’action. Si un rituel retarde l’ouverture, un second I annule l’attente.
+
+Jouer en solo, au salon ou dans les forts
+
+Solo · Nexus — Au menu principal, clique sur Solo. Près de la porte du fort, utilise le clic gauche lorsque l’invite propose de l’ouvrir ou de la fermer. Pour lancer la prochaine vague, maintiens Verr. Maj pendant 2 secondes, entre deux vagues. Relâcher avant la fin annule la demande.
+
+Créer ou reprendre — Choisis Multijoueur et saisis ton pseudo. Créer un salon démarre une nouvelle partie. Si tu es l’hôte et qu’une sauvegarde est disponible, Reprendre la partie retrouve le monde enregistré. Partage le code du salon actuel avec Copier.
+
+Rejoindre par code — Clique sur Rejoindre un salon, saisis le code de huit caractères ou clique sur Coller. Appuie sur Entrée dans le champ du code ou clique une seconde fois sur Rejoindre un salon.
+
+Invitation · F6 ou F7 — Quand l’invitation est affichée et que le jeu est au premier plan, appuie puis relâche F6 pour Rejoindre ou F7 pour Refuser. Tu peux aussi cliquer sur ces boutons. Accepter une invitation réelle te fait quitter la partie en cours.
+
+Salon · Tab — Libère le pointeur pour cliquer sur les boutons ou modifier ton pseudo. Appuie de nouveau pour reprendre la caméra. L’hôte peut choisir Inviter des amis Steam lorsque le bouton est disponible, puis Jouer pour emmener le groupe aux Quatre Forts.
+
+Quatre Forts — Tu apparais dans le fort qui t’est attribué. Tu peux combattre, recruter et lancer tes objets. Tes attaques épargnent tes propres structures. Les vagues commandées par Verr. Maj sont réservées au Nexus solo. Tab affiche les commandes du salon, dont le code à copier et Retour au menu pour quitter la session.
+
+Mettre en pause et régler le jeu
+
+Échap — Ouvre le menu. Reprendre rend les commandes au personnage. En solo, le menu et l’inventaire suspendent le temps. En multijoueur, la partie continue pour tout le monde.
+
+Caméra et souris — Règle séparément la sensibilité de la caméra et celle de la visée. Tu peux inverser l’axe vertical ou choisir Réinitialiser les réglages. Retour te ramène au menu.
+
+Affichage — Qualité graphique propose Basse, Moyenne ou Élevée. Résolution alterne entre 1 920 × 1 080 et 2 560 × 1 440. Choisis Plein écran ou Mode fenêtré selon le cadrage voulu.
+
+Personnaliser l’avatar — Utilise les onglets Tenues, Couleurs et Effets. Dans l’aperçu, glisse au clic gauche pour tourner, et tourne la molette pour zoomer. Après un zoom, glisse verticalement pour recadrer. Essaie Repos, Marche ou Course. Enregistrer mon avatar conserve le choix dans l’atelier. Enregistrer et revenir te ramène au menu de jeu.
+
+Quitter — Retour au menu principal te ramène au choix Solo ou Multijoueur. Quitter le jeu ferme l’application.
+
+À propos de l’invitation de Camille. Elle a servi à tester les boutons de l’invitation sur ce PC. Pour rejoindre ton ami, utilise son invitation Steam ou son code de salon. Les commandes de console utilisées pour tester la version ne sont pas nécessaires pour jouer.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Contrôles et connexions — 15 novembre 2026
+
+Maj : activer/désactiver le mode course, y compris pendant les gestes. L’icône cyan indique la demande de course, même si une animation ralentit momentanément le personnage.
+
+Ctrl : glisser si le personnage court au sol avec assez de vitesse ; sinon s’accroupir. En glissade, Ctrl ou Espace permet de sortir. Sous plafond bas, le personnage reste accroupi. En accroupissement ordinaire, Espace conserve le redressement existant.
+
+Clic gauche en l’air : combo habituel, avec chute normale. Arc : garder clic gauche en quittant ou reprenant la visée conserve la charge ; relâcher tire. Alt : dash avec une brève vibration de caméra. La visée pendant glissade est différée.
+
 Commandes actuelles · 23 octobre 2026. Les gestes ci-dessous dépendent du contexte : la molette change d’objet en jeu, mais règle le zoom dans l’aperçu des ombres.
 
 Déplacement et menus

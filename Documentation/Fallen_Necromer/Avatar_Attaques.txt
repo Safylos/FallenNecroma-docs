@@ -1,3 +1,27 @@
+Frappes à mains nues, épée en saut et arc en glissade
+
+Mains nues. Le premier clic gauche lance le crochet, les deux suivants enchaînent l’uppercut et le coup de pied. Avec Z, l’uppercut parcourt 4,50 m sur terrain dégagé et le bassin commence à remonter vers 95 % du trajet. Un quatrième clic mémorisé relance le crochet. Depuis la position accroupie, le premier clic relève le joueur si la hauteur libre le permet. Sous un plafond bas, il garde sa posture et son endurance. Une fois dégagé, il doit cliquer de nouveau.
+
+En garde. Maintenir le clic droit et appuyer sur le clic gauche alterne le direct gauche et le direct droit, debout ou accroupi. Le viseur donne la direction. Le déplacement des jointures ou du pied détermine le contact. Un coup confirmé produit un chiffre de dégâts et une onde orangée sur la cible. Dans le vide ou derrière un mur, l’onde reste blanche. Le 2 décembre, avec deux clients et un serveur dédié locaux, un direct sur une mouette hostile et un crochet sur le joueur adverse ont retiré chacun 8 PV. Le compagnon interposé a conservé ses PV.
+
+[Image : L’avatar touche de la botte une mouette placée en hauteur. Le chiffre 8 apparaît sous sa barre de vie.] Images/Decembre_2026/Avatar_Kick_Contact.jpg
+
+Nexus solo, 30 novembre 2026. Pour vérifier le troisième coup, la mouette d’essai a été placée à hauteur du pied. La prise montre le contact et le chiffre de dégâts.
+
+Épée et arc. Le premier geste d’épée conserve sa course à la réception d’un saut. Sur 164 poses solo, l’écart maximal à la pointe par rapport au même geste au sol est de 1,31 cm, mesuré dans le repère du joueur. À l’arc, la visée latérale en glissade atteint 80° de chaque côté. Debout, après une décoche en hauteur, la main droite revient le long du trajet de la corde. Les essais solo à 65°, 80° et 85° ont atteint la cible.
+
+Récolte. La hache et la pioche peuvent pivoter jusqu’à 540°/s pendant la frappe. La hache accélère jusqu’à ce plafond en 45 ms. Quand le tranchant se dégage du tronc, les bras reviennent en garde et le joueur peut reprendre son pivot. En marche, le cycle des jambes continue pendant le retrait. Le 2 décembre, l’invité a récolté trois bois et trois pierres sur deux passages à profils neufs, avec les mêmes quantités sur chaque pair.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Récolte : raccords et coude droit corrigés — 13 novembre 2026
+
+Le lot activé corrige l’entrée course → hache et le retour du coude droit de pioche. La hache garde le même temps nominal à l’arrêt et en marche : 1,10 seconde source jouée à ×1,10, soit environ une seconde réelle par coup. Le geste mobile suit la même horloge de frappe ; les appuis ont leur propre phase. Un contact peut interrompre le geste et modifier le retrait selon la collision acceptée : cette égalité nominale ne signifie pas que toutes les frappes sur un arbre ont exactement la même durée.
+
+La pioche reste à ×1,65, le déplacement de récolte à 75 cm/s et la rotation progressive à 270°/s. Les règles de portée, obstacles, un seul contact accepté par coup, quantités, traînées blanches et impacts rouge orangé sont conservés. La retouche V2 se situe après la fenêtre nominale de contact ; elle n’ajoute pas d’allonge de récolte. Le candidat indépendant de dégâts selon l’amplitude de hache n’est pas intégré.
+
+Import, réouverture et essais ciblés sont terminés sur les fichiers installés. Le détail des scénarios réellement exécutés et des limites réseau figure dans le bilan de vérification. Voir aussi les sources, raccords et limites visuelles. Aucun distribuable n’a été créé.
+
 Combo debout solo · état du 6 novembre 2026
 
 Trois frappes Quaternius A/B/C, commandées par des clics distincts : un clic lance un geste, un clic accepté prépare au plus le suivant, et le maintien ne répète rien. C peut enchaîner vers A. Les descriptions antérieures ci-dessous restent historiques pour ce combo.

@@ -1,6 +1,24 @@
-État courant · V27
+Essayer Fallen Necromer · 2 décembre 2026
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Tu commences dans la cour du fort. Le cristal orange est le Nexus à défendre. Tu peux te familiariser avec les déplacements et le combat avant de lancer toi-même la première vague.
+
+- Premiers pas — ouvrir le jeu, défendre le Nexus et rejoindre un ami.
+
+- Toutes les commandes AZERTY — choisir une arme, combattre, recruter et donner des ordres.
+
+- Notes de version — ce qui a changé depuis le paquet Windows du 14 novembre au soir.
+
+[Image : L’avatar sur sa plaque bleue face au cristal orange. L’invite de vague est à gauche et les trois places d’alliés à droite.] Images/Decembre_2026/Nexus_Executable_Windows.png
+
+Première entrée en solo dans le Nexus. Capture du jeu Windows du 2 décembre, avant le déclenchement de la vague.
+
+Pour suivre le développement, consulter les essais sur le paquet et le projet, l’avatar et les cartes et les projets de biomes.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Repère historique · V27
+
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Le menu I est commun au solo et au multijoueur : trois places d’équipe, vingt places en réserve, portraits approuvés, niveaux, XP, PV et KO. Glisser-déposer pour déplacer ou échanger ; clic droit pour rejoindre la première case libre de l’autre espace. Équipe pleine, une nouvelle recrue rejoint la réserve. Une collection pleine refuse le recrutement sans dépenser de mana. La suppression simple ou multiple demande confirmation.
 

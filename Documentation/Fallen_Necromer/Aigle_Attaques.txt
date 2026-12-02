@@ -1,3 +1,15 @@
+La passe de serres et le piqué
+
+Pour la passe de serres, l’aigle tourne autour de sa cible, donne deux coups en mouvement puis reprend de la hauteur. Le 14 novembre, deux joueurs locaux ont observé les impacts, la chute des plumes et la remontée. En solo, l’essai de l’aigle a produit ses mesures avant qu’une erreur d’inspection de la mouette interrompe la recette commune.
+
+[Image : Un aigle aux ailes déployées arrive à hauteur de tête devant le personnage sur un terrain dégagé.] Images/Decembre_2026/Monde_Aigle_Serres.jpg
+
+Attaque de serres en solo, 14 novembre 2026. La prise montre la hauteur de la passe. Les deux contacts et la remontée ont aussi été contrôlés à deux joueurs locaux.
+
+Au piqué, un vent en spirale monte pendant la préparation, accompagne le trajet et se dissipe avant la remontée. L’éclat aérien apparaît après un impact qui retire des PV. À deux joueurs locaux, chacun a vu un éclat pour une seule perte de 20 PV. Dans les réglages vérifiés le 14 novembre, le passage dure 1,9 s en réseau et 2,5 s en solo.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Aigle · Attaques. Une rubrique du dossier, avec ses références techniques dédiées.
 
 Piqué

@@ -1,3 +1,25 @@
+Défendre le Nexus en solo
+
+Dans /Game/Maps/Base/L_Base_Nexus, la préparation dure jusqu’à ce que le joueur lance la vague. Une fois prêt, maintenir Verr. Maj deux secondes, avec le joueur et le Nexus en vie, la vague précédente terminée et les menus fermés. Relâcher avant la fin annule le départ. La minuterie de dix minutes reste désactivée.
+
+Six loups apparaissent à l’extérieur. Deux traqueurs cherchent le joueur et les quatre assaillants visent le Nexus accessible ou un passage à ouvrir. D’une vague à la suivante, la vie et les dégâts augmentent de 10 % par niveau. La destruction du Nexus met fin aux vagues. Le contrôle du placement extérieur en novembre a suivi une vague de six et son déplacement vers le fort.
+
+Rencontres en dehors des vagues
+
+Les créatures déjà présentes autour des remparts peuvent poursuivre le joueur jusque dans la cour. En novembre, le placement de l’ours, de l’aigle, du tigre, du corbeau et de la mouette a été déplacé dehors, où se trouvaient déjà neuf loups. Le lot suivant a vérifié quatre murènes extérieures. Les chemins calculés vers cinq régions du Nexus portent sur 18 animaux.
+
+- Le tigre bondit et frappe de la griffe. Son hurlement produit une onde conique orange et rouge qui immobilise la cible touchée pendant trois secondes. Le 30 novembre, dans un duel frontal entre deux tigres, leurs museaux sont restés espacés d’environ 7,5 cm et leurs griffes ont pu toucher dans les deux sens.
+
+- La murène ondule au-dessus du terrain. Son projectile électrique se prépare pendant 0,65 s. On peut l’esquiver de côté ou s’abriter derrière un obstacle. Une touche enlève 4 PV et fige la cible pendant une demi-seconde. La murène ombrale reprend sa nage si sa cible disparaît pendant l’attaque.
+
+- La mouette monte, survole le joueur pour lâcher un petit œuf ou enchaîne trois bonds avec des coups de bec. L’œuf inflige 14 dégâts dans un rayon de 1,85 m.
+
+- Le corbeau décrit un cercle, donne deux coups d’ailes et reprend de l’altitude. Ses plumes noires oscillent pendant la chute et disparaissent après avoir touché le sol.
+
+Ces quatre espèces rejoignent le loup, l’ours et l’aigle parmi les créatures recrutables. Le guide des ombres détaille le soin, le rappel et le retour des compagnons.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 La base à défendre
 
 [Image : Le fort solo, capture native du 23 octobre 2026.] Images/Actuel/Fort_Ensemble.png
@@ -6,9 +28,9 @@ Le fort solo, capture native du 23 octobre 2026. Cliquez sur l’image pour l’
 
 Voir la cour, le nexus et la porte en détail.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 L’avatar dispose de 2 000 points d’endurance et récupère 45 points par seconde dans les états qui autorisent déjà la récupération. Les coûts d’action restent inchangés. Après trois secondes sans subir de dégâts, il récupère un point de vie par seconde, sans dépasser ses PV maximum. De nouveaux dégâts réinitialisent ce délai ; la pause solo ne le fait pas avancer.
 

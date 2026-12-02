@@ -1,0 +1,143 @@
+Retrouver une créature dans le projet
+
+Les ressources propres à une espèce se trouvent sous Content/Mobs/<Espece>, classées par fonction. Les ressources d’exposition vont dans le sous-dossier Galerie de l’espèce. La carte et son décor commun restent dans Content/Maps/Galerie. Pour le détail des présentations, consulter le guide des cartes et de la galerie.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
+Conventions du projet — V108
+
+Décisions du projet, 3 novembre 2026. Ce guide définit les noms à utiliser pour les nouveaux éléments et la migration progressive autorisée. Le bilan V108 intégré ci-dessous est fondé sur les preuves terminées du coordinateur. La reprise documentaire V107 reste historique.
+
+Noms des assets métier
+
+Format : Prefixe_Entite_Fonction_Variante. Entité et fonction en français sans accents, mots en PascalCase, séparateurs soulignés ; variante facultative et utile au sens métier. Exemples cibles illustratifs : AN_Avatar_Marche_Accroupi, AM_Avatar_Attaque_Epee, MI_Loup_Corps_Ombral. Ces exemples ne désignent pas des assets déjà migrés.
+
+Les noms actifs sont stables : pas de numéro de livraison Vxx ni de Another dans un nouveau nom actif. Une variante décrit une différence utile, pas l’historique des corrections. Conserver les archives et sources datées, les noms de fournisseurs et les paquets tiers ; ne pas les renommer en masse.
+
+Les racines existantes restent en place : Content/Avatar, Content/Mobs, Content/UX, Content/Maps, Content/Environnement, Content/Systemes et le plugin Plugins/AvatarRuntime. Aucun déplacement global n’est induit par cette convention.
+
+Hiérarchie des ressources
+
+Conserver les grandes racines et les dossiers communs existants. Dans le domaine propriétaire, regrouper les ressources d’une entité sous des dossiers fonctionnels français sans accents : Modeles, Animations, Materiaux, Textures, IA, Effets et Interface, uniquement lorsque ces fonctions existent. Ne pas créer de dossiers vides systématiques ni dupliquer une ressource partagée dans chaque espèce.
+
+Exemples de rangement : Content/Mobs/Loup/Animations, Content/Avatar/Gameplay/Blueprints, Content/UX/Interface/CollectionOmbres/Textures. Les sous-dossiers existants Blueprints, Definitions, Entrees ou Courbes restent adaptés à leur fonction. Une carte et ses éléments restent dans leur domaine Maps ; les ressources communes restent dans leur emplacement commun réel. Les packs tiers, archives, références conservées et sources artistiques gardent leur provenance et leur arborescence.
+
+Pour la galerie, ranger les modèles d’exposition, leurs matériaux et leurs textures sous Content/Mobs/<Espece>/Galerie. La carte, les socles, le décor et les réglages partagés de la galerie restent sous Content/Maps/Galerie.
+
+Pour chaque mob, réutiliser le dossier de son espèce sous Content/Mobs/<Espece> et classer ses ressources par fonction. Vérifier la destination avant chaque création, import ou déplacement, puis contrôler le chemin dans le navigateur de contenu après intégration. Pour un réimport, vérifier le chemin de l’asset existant et ses références avant de le remplacer.
+
+Préfixes et types réels
+
+Lire la classe de l’asset dans Unreal avant de proposer son préfixe. Le nom seul ne prouve ni le type, ni l’usage actif. Les choix locaux AN_, SKM_, MF_ et L_ sont maintenus ; les recommandations Epic servent de référence pour les autres types.
+
+| Préfixe | Type vérifié | Application
+
+| AN_ | Animation Sequence | Convention locale ; Epic propose AS_.
+
+| AM_ | AnimMontage | Montage, pas une séquence.
+
+| ABP_ | Animation Blueprint | Vérifier la classe générée.
+
+| BS_ | Blend Space | Conserver axes et échantillons.
+
+| SKM_ | Skeletal Mesh | Convention locale ; Epic propose SK_.
+
+| SKEL_ | Skeleton | Conserver os et sockets.
+
+| SM_ | Static Mesh | Maillage statique.
+
+| BP_ | Blueprint | Vérifier son type réel.
+
+| WBP_ | Widget Blueprint | Interface jouable.
+
+| M_ | Material | Matériau parent.
+
+| MI_ | Material Instance | Instance de matériau.
+
+| MF_ | Material Function | Convention locale.
+
+| T_ | Texture | Décrire la fonction si nécessaire.
+
+| L_ | World / carte | Convention locale pour les cartes existantes.
+
+| AC_ | Actor Component Blueprint | Recommandation Epic.
+
+| BI_ | Blueprint Interface | Recommandation Epic.
+
+| F_ | User Defined Struct | Préfixe d’asset ; ne déduit pas une structure C++.
+
+| E_ | User Defined Enum | Préfixe d’asset ; vérifier le type.
+
+| DT_ | Data Table | Recommandation Epic.
+
+| CT_ | Curve Table | Ne pas confondre avec une courbe autonome.
+
+| FXS_ | Niagara System | Recommandation Epic.
+
+| FXE_ | Niagara Emitter | Recommandation Epic.
+
+Classes supplémentaires rencontrées dans V108
+
+Les sept règles locales suivantes complètent le socle pour les classes effectivement observées. Elles sont définies explicitement pour les nouvelles créations du même type ; un ancien préfixe ne dispense jamais de vérifier la classe réelle.
+
+| Préfixe | Classe ou type observé | Portée
+
+| PHYS_ | PhysicsAsset | Modèle physique d’un Skeletal Mesh ; corps et contraintes préservés.
+
+| IA_ | InputAction | Action Enhanced Input ; les noms courts comparés dans le code restent des exceptions conservées.
+
+| IMC_ | InputMappingContext | Contexte Enhanced Input ; associations, touches et priorités conservées.
+
+| CF_ | CurveFloat | Courbe scalaire ; clés et extrapolation conservées.
+
+| CV_ | CurveVector | Courbe vectorielle ; trois canaux conservés.
+
+| DA_ | Instance du Blueprint DefinitionObjet | Asset de données métier ; le type généré inventorié BP_ItemDefinition_C ne désigne pas une classe C++ native.
+
+| SSP_ | SubsurfaceProfile | Profil de diffusion sous-surface ; paramètres et matériaux référents préservés.
+
+Un type encore sans règle définie reste inchangé et doit être signalé avant proposition de nom. Les types et préfixes observés ne justifient ni fusion ni renommage d’un pack tiers.
+
+Code C++ et contrats persistants
+
+Le C++ emploie l’anglais technique et PascalCase ; préfixes Unreal selon le type : A pour Actor, U pour UObject, F pour structure et types usuels concernés, E pour enum, I pour interface, T pour template, S pour widget Slate. Les booléens commencent par b, par exemple bIsReady. Respecter les signatures et conventions du système existant.
+
+Un nettoyage de noms ne doit pas casser UCLASS, UPROPERTY, UFUNCTION, signatures RPC, propriétés répliquées, références Blueprint, sections de configuration ou formats de sauvegarde. Conserver les identités internes, clés persistantes et noms d’objets utilisés comme contrats ; toute évolution nécessaire exige un lot explicite de compatibilité et ses preuves.
+
+Pour les nouvelles propriétés et fonctions exposées, réutiliser la catégorie du système propriétaire, par exemple Combat, Interface ou Development, et ses sous-catégories si elles existent. Éviter de créer un deuxième groupe par une variation de casse ou de langue. Les catégories et identifiants historiques réfléchis restent des exceptions ; cette règle ne les renomme pas rétroactivement.
+
+Conserver le nom du projet, le module AvatarRuntime et ses dossiers Public/Private. Les nouveaux composants C++ emploient des noms techniques anglais descriptifs ; conserver les noms existants passés à CreateDefaultSubobject et ceux des composants sérialisés. Une meilleure étiquette affichée ne justifie pas une nouvelle identité interne.
+
+Labels visibles des acteurs
+
+Pour les acteurs placés, rendre les labels de l’Outliner lisibles en français et sans accents si nécessaire. Modifier seulement le label visible : ne pas changer le nom interne de l’objet, son identifiant persistant ni les clés de sauvegarde pour harmoniser la présentation. Inventorier avant/après pour constater cette séparation.
+
+Classer les acteurs placés par fonction dans les dossiers de scène existants : par exemple Base/Regles, Gameplay/Vagues, Environnement/Herbe et les groupes d’éclairage ou de créatures de la carte. Les labels décrivent le rôle ou l’entité ; un numéro distingue les exemplaires réellement distincts. Ne pas modifier le FName, le nom interne du composant ou une clé persistante pour obtenir cette présentation.
+
+Migration par lots séquentiels
+
+- Inventorier l’état local réellement utilisé, le type et les références des candidats ; établir la correspondance ancien chemin → nouveau chemin et les exclusions tiers/archives/contrats.
+
+- Conserver une sauvegarde récupérable des fichiers, dépendances et empreintes. Créer une copie de validation de cet état local actuel, sans repartir d’une ancienne livraison.
+
+- Dans cette copie, réaliser un petit lot cohérent via les outils Unreal. Mettre à jour références dures et souples, chemins dans le code et la configuration, chemins de réimport pertinents ; traiter les redirecteurs avec contrôle des appelants. Ne pas renommer les fichiers .uasset directement sur disque.
+
+- Fermer et rouvrir la copie ; vérifier chargement des cartes et assets concernés, absence de références cassées, comportement touché, persistance et réseau selon les dépendances. Un contrôle de chemins ne vaut pas une recette de jeu.
+
+- Après preuve terminée, l’intégrateur unique applique le même lot au principal, compare les fichiers, relance et contrôle les références réellement chargées. Conserver manifeste, journal, résultats et retour ciblé refusant les retouches ultérieures imprévues.
+
+- Passer au lot suivant seulement après verdict du précédent. Un échec ou rapport manquant reste non validé ; corriger ou restaurer ce lot avant de poursuivre.
+
+Migration V108 intégrée — 4 novembre 2026
+
+536 assets ont été renommés dans Unreal : interfaces 22, systèmes 41, créatures 209, avatar 234, cartes et dépendances 30. Les ressources d’environnement, tierces et historiques sans candidat propre au projet certain sont conservées. Quatre corrections de dossier sur les mêmes assets portent à 540 les redirectors physiques conservés. Les 408 labels et dossiers de scène harmonisés préservent les noms internes des acteurs et composants.
+
+Les correspondances ancien → nouveau et exceptions V108 contiennent les 536 mouvements, 363 décisions d’exclusion/compatibilité et onze noms de matériaux de démonstration M_RI_M_* conservés explicitement. Ces exceptions ne définissent pas les noms des nouvelles créations. Pawn courant : /Game/Avatar/Gameplay/Blueprints/BP_Avatar_Joueur.
+
+Qualification : 917 anciens chemins d’objet et 64 classes chargés, 32 Blueprints compilés, zéro nouvelle dépendance manquante ; 1 421 signatures d’assets et 536 acteurs conservés. Les 206 fichiers sources de réimport, leurs MD5, dates et labels sont maintenus sans réimport. Huit tests natifs, les commandes solo et deux vrais pairs PIE locaux réussissent. Le principal a été rouvert après transfert contrôlé par empreintes, avec le module ConventionsV108.
+
+29 copies d’anciennes sauvegardes ont été relues/réenregistrées avec parité T3D à la précision texte d’Unreal, sans égalité binaire revendiquée. Les lecteurs natifs acceptent 24 dérivés multijoueur dont seul HostIdentity est adapté à la fixture et 3 collections solo ; ce contrôle ne constitue pas une restauration jouée de leurs anciennes sessions. Les sauvegardes personnelles restent intactes. Le réseau testé comprend un client et l’hôte observant sa copie autoritaire, sans troisième client indépendant. Pas de nouvelle campagne Steam/Internet, huit pairs connectés, benchmark ou exécutable distribuable.
+
+Sources et portée
+
+Règles locales décidées pour Fallen Necromer le 3 novembre 2026 ; maintenance et retours. Références Epic consultées le même jour : Recommended Asset Naming Conventions et Epic C++ Coding Standard. Les préfixes sont une aide de classement ; les références réelles déterminent l’état actif.

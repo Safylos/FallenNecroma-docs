@@ -1,3 +1,25 @@
+Ce que les deux joueurs voient aux forts · 1er et 2 décembre 2026
+
+Dans l’éditeur, l’hôte et l’invité ont vu les deux pseudos à des emplacements distincts dans le hub. L’invité a quitté le salon, puis un client l’a rejoint de nouveau. Quand l’hôte a choisi Jouer, les deux joueurs sont arrivés ensemble sur la carte des huit forts avec leurs pseudos et leurs affectations. Cette carte porte encore le nom technique L_Quatre_Forts. La défense du Nexus contre les vagues reste propre au solo.
+
+Avatar et combat
+
+Huit situations ont été contrôlées pour l’avatar. L’hôte voit les choix de l’invité concernant la ceinture, les paupières et le vent. Le regard suit la garde à gauche et à droite. Les deux joueurs voient le bras revenir après un tir haut et une seule flèche est consommée. Le pantalon accompagne la flexion du genou. Sur terrain plat, maintenir Ctrl jusqu’à la réception déclenche la glissade et relâcher la touche en l’air l’annule.
+
+Quatorze situations de combat ont été jouées avec deux joueurs et un serveur dédié local. La caméra de garde garde la hauteur de la vue libre et se rapproche d’environ 27 cm. Le direct et le crochet testés retirent chacun 8 PV à la cible et affichent un seul nombre de dégâts. Le serveur protège le compagnon interposé et le mur arrête le coup. Les contrôles couvrent aussi l’arc accroupi, la frappe d’épée à la réception et la reprise du combo.
+
+Compagnons et récolte
+
+Avec une murène, un tigre et un loup rappelés, un appui sur Y garde l’ordre en attente tant qu’aucun sol n’est praticable. Les trois compagnons ressortent dès qu’ils ont de la place. Dans cet essai, leurs portails sont espacés de 5,54 m sur les deux postes simulés. Le tigre éloigné de 43,5 m est revenu. Une élimination a rapporté 25 XP et la reprise de la sauvegarde a conservé l’équipe, ses identifiants et son expérience.
+
+[Image : Vue de l’invité aux forts. Les deux pseudos apparaissent à gauche, les fiches de la murène, du tigre et du loup à droite, avec les commandes de rappel et d’invocation.] Images/Decembre_2026/Reseau_Equipe_Invite.jpg
+
+Fenêtre de l’invité pendant l’essai local des compagnons, commencé le 1er décembre. Le loup ombral se tient près du joueur.
+
+Lors de deux passages sur des profils neufs, l’invité a épuisé un arbre à la hache et un rocher à la pioche. Les deux côtés ont enregistré le même rendement de trois unités de bois et trois de pierre. Ces observations portent sur les situations jouées en réseau local. Le bilan de qualification détaille la portée des essais Steam et Windows.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Changement de direction vu par un autre joueur · 6 novembre 2026
 
 Dans le deuxième coup du combo, le joueur a quitté la direction avant pour tourner de 90°. Avant correction, le modèle affiché chez l’observateur dépassait de 36,10 cm la position la plus avancée du serveur sur l’axe relâché. En rejouant les mêmes commandes, ce dépassement est descendu à 0,33 cm. Pour la capsule de collision, il est passé de 47,78 à 1,65 cm.
@@ -18,9 +40,9 @@ Contrôles hors moteur : le banc autonome du coordinateur réussit 281 assertion
 
 Validation restante : joueur distant, hôte visible et observateur, prédiction refusée, clics en limite de fenêtre, latence et perte de paquets, obstacles, dégâts, endurance, appuis et transitions. Les quatre suites ajoutées n’ont pas été exécutées dans Unreal ; celles de sérialisation/correction et de chargement de la fiche restent entièrement à exercer dans le moteur. La présence du code ou sa compilation ne valide ni son rendu, ni Steam/Internet, ni huit joueurs. Les anciennes campagnes locales conservent leur date et leur portée.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Le menu I est commun au solo et au multijoueur : trois places d’équipe, vingt places en réserve, portraits approuvés, niveaux, XP, PV et KO. Glisser-déposer pour déplacer ou échanger ; clic droit pour rejoindre la première case libre de l’autre espace. Équipe pleine, une nouvelle recrue rejoint la réserve. Une collection pleine refuse le recrutement sans dépenser de mana. La suppression simple ou multiple demande confirmation.
 

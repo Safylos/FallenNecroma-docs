@@ -1,3 +1,44 @@
+Où aller dans le projet
+
+Solo et défense du Nexus
+/Game/Maps/Base/L_Base_Nexus est la carte habituelle. La cour abrite le Nexus et la plaque de réapparition. La faune est placée dehors. Voir le déroulement d’une défense.
+Sculpture du terrain
+/Game/Maps/Base/Sculpture/L_Base_Nexus est la copie d’atelier. Elle porte un terrain sculptable de 320 × 320 m. Le 30 novembre, un creux temporaire de 1 m a permis de vérifier que la collision suivait le relief. Les touffes d’herbe existantes se recalent séparément après la sculpture.
+Accueil et partie multijoueur
+/Game/Maps/Multijoueur/L_Hub_Multijoueur accueille le groupe. L’hôte lance le voyage vers /Game/Maps/Multijoueur/L_Quatre_Forts. Ce niveau compte huit forts. Le voyage depuis le salon a été joué à deux sur le même PC le 2 décembre. Voir le guide multijoueur.
+Galerie et cartes d’essai
+/Game/Maps/Galerie/L_Galerie_Creatures permet de parcourir l’exposition avec l’avatar. Les cartes de duel du loup et de glissade servent à isoler ces comportements. /Game/Maps/Base/L_MondePrincipal conserve la première carte du projet.
+
+Animaux des huit forts
+
+Sur une partie neuve, le contrôle du 14 novembre relève 23 animaux sauvages. On trouve sept loups, trois ours, cinq aigles, deux murènes, deux tigres, deux mouettes et deux corbeaux. Ces quatre dernières espèces apparaissent à l’extérieur des enceintes, près des sorties tournées vers l’intérieur de la carte. Les 56 animaux des tableaux V35 correspondent à la population du 24 octobre.
+
+Sur une ancienne sauvegarde de test, la première reprise a déplacé les quatre animaux encore vivants et introduit les seconds exemplaires. À la reprise suivante, la murène retirée était toujours absente et le tigre avait gardé sa blessure.
+
+Bois et pierre sur le terrain
+
+Quatre rochers de récolte sont placés hors de l’enceinte en solo et seize autour des forts en multijoueur. Dans les deux cartes du Nexus, Arbre_Base_2 dispose de son propre tronc de récolte. Le contrôle du 30 novembre distingue le passage sous les branches et le contact avec le tronc. À deux joueurs locaux en décembre, l’invité a épuisé un arbre et un rocher avec ses outils. Les deux joueurs ont vu apparaître trois bois et trois pierres lors de chacun des deux essais.
+
+Ce qu’on peut voir dans la galerie
+
+Les 34 présentations comprennent plusieurs versions d’une même espèce. L’exposition comprend notamment le Komodo, le lama, le gorille et l’éléphant. Le contrôle du 9 novembre a suivi le joueur jusqu’aux nouveaux socles d’Éléphant 02, Gorille 04 et Mouette 02. Les contrôles de ces pièces portent sur leurs modèles, leurs appuis, leurs cartels et leur rendu. La mouette qui combat au Nexus a sa propre logique de vol et d’attaque.
+
+[Image : Neuf gros plans de la galerie montrent le tigre, le Komodo, la murène, le lama, le corbeau, deux éléphants, la mouette et le gorille.] Images/Decembre_2026/Monde_Galerie_Especes.jpg
+
+Galerie, 10 novembre 2026. Ces vues de la copie de contrôle permettent de comparer les textures des modèles exposés. Le projet principal a ensuite chargé les 34 présentations.
+
+Le projet de biomes autour du Nexus
+
+Le plan du 1er décembre place la base au centre. Au nord se succèdent le plateau enneigé, les montagnes et le volcan. La forêt des géants occupe l’ouest et le cimetière l’est. Au sud, les chemins rejoignent la zone aquatique, les champs et le désert. Des ponts relient les rives du cours d’eau qui descend vers le lac.
+
+[Image : Plan vu de dessus avec le Nexus au centre, le volcan au nord-est et le lac au sud-ouest. Une légende situe trois créatures et un site de métallurgie.] Images/Decembre_2026/Monde_Plan_Biomes.jpg
+
+Proposition du 1er décembre 2026. Le dessin situe les chemins et les passages d’eau envisagés. Les distances restent à régler en jeu.
+
+Le dragon de la caldeira, le monstre du lac, le griffon du col et la métallurgie sur la route des minerais sont des sites proposés. La construction de ces régions, leurs dimensions et le nombre de bases par région restent à décider. Les contrôles de terrain réalisés dans la copie de sculpture concernent le sol du Nexus.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Le fort et le nexus
 
 Captures natives du niveau solo L_Base_Nexus chargé le 23 octobre 2026. Le cadrage de documentation masque les personnages ; la carte et ses assets ne sont pas modifiés.
@@ -24,9 +65,9 @@ Les quatre forts
 
 Capture de référence de la carte multijoueur : implantation des quatre forts. Cliquez sur l’image pour l’agrandir.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Content/Avatar : personnage, personnalisation, armes et entrées ; Content/Mobs : modèles, animations, IA, alliés et réseau ; Content/UX : interface et HUD ; Content/Maps/Base : niveau solo et éléments de la base ; Content/Maps/Multijoueur : salon et quatre forts ; Content/Environnement : ressources de décor ; Content/Systemes : systèmes partagés. Le plugin natif reste dans Plugins/AvatarRuntime. Les sources artistiques restent dans Art, SourceArt et SourceAssets.
 

@@ -1,12 +1,36 @@
+Essais de décembre sur le projet et la version Windows
+
+Les essais des 1er et 2 décembre 2026 utilisent la version réseau 261201001 et des profils de jeu distincts. La qualification s’est déroulée sur le PC de développement.
+
+- Partie à deux dans l’éditeur. Le départ de l’invité, son retour au salon et le voyage commun vers les huit forts ont abouti. Quatorze tests des règles réseau ont réussi. Les essais de jeu couvrent aussi huit cas d’avatar, quatorze cas de combat, le rappel des compagnons, leur sauvegarde et la récolte. Voir les résultats en jeu.
+
+- Invitation en jeu. Une invitation simulée a permis de vérifier le clic dans les menus, F6 et F7 en partie et la conservation des commandes. Quatre tests automatisés couvrent notamment le refus, l’expiration, le remplacement et le choix du salon exact parmi deux résultats. Voir les commandes et conditions de connexion.
+
+- Service Steam. Le seul compte connecté a créé un vrai salon compatible. Le bouton d’invitation était disponible et la recherche par code s’est terminée. La réception chez un second compte et son arrivée par Internet restent à vérifier, par invitation comme par code.
+
+Exécutable Windows du 2 décembre
+
+Le paquet de test Win64 Development a été construit avec Unreal Engine 5.8.2. Le lanceur Test3rPersonProject.exe se trouve dans Windows. Garder ce dossier entier avec les 46 fichiers du jeu et les trois documents joueur ajoutés après la construction. La préparation des ressources a traité 3 192 packages et s’est terminée avec 19 avertissements et zéro erreur. Les avertissements portent sur l’IA du loup et la mobilité de composants d’herbe.
+
+[Image : Menu du paquet Windows avec les choix Solo et Multijoueur au centre et l’invitation locale de Camille en haut à droite.] Images/Decembre_2026/Reseau_Menu_Windows.jpg
+
+Menu obtenu depuis le lanceur Windows le 2 décembre. L’offre de Camille est une invitation locale de test.
+
+Le choix Solo, activé par la commande de qualification, a ouvert le Nexus avec l’avatar BP_Avatar_Joueur et son interface. Côté multijoueur, deux processus du paquet ont rejoint le même hub sur la boucle locale. Dans un second essai, deux processus ont chargé directement la carte des forts et l’invité s’y est connecté. Ces deux lancements distincts complètent le voyage continu vérifié dans l’éditeur.
+
+Le démarrage du paquet sur un autre PC, la connexion entre deux comptes Steam par Internet et une partie à huit joueurs distants restent à vérifier. Les mesures de démarrage et de fluidité précisent ce qui a été chronométré.
+
+Les rubriques suivantes conservent les observations et les réglages de leurs versions d’origine.
+
 Contrôles des portraits KO · 23 octobre 2026
 
 Compilation Unreal réussie. Quatre tests natifs de cartes d’alliés réussis, dont la conservation d’une fiche KO sans acteur. Dix-huit contrôles de présentation en session solo isolée : absence de teinte sur les vivants, trois espèces KO visibles dans le HUD et le menu, conservation des identifiants, transfert aller-retour d’un ours KO sans réanimation. Captures examinées après réduction du voile rouge à 24 %.
 
 Le HUD réseau utilise la même conversion des fiches et le même dessin de carte. Cette retouche ne constitue pas une nouvelle campagne complète de partie multijoueur ou de mort au combat ; les essais V27 ci-dessous gardent leur portée.
 
-État courant · V27
+Repère historique · V27
 
-Version V27 · 23 octobre 2026. Les précisions ci-dessous constituent l’état courant ; les campagnes et versions précédentes restent consultables dans le volet historique.
+Version V27 · 23 octobre 2026. Ces précisions décrivent la version du 23 octobre ; les campagnes et versions précédentes restent consultables dans le volet historique.
 
 Contrôles automatisés V27 : Menu 18/18, Resources 10/10, Network 38/38, Capacity 50/50. Chargement et compilation de 1233 packages conservés ; aucune dépendance manquante ni ancien chemin dans cet audit. Les essais réseau utilisent des pairs PIE locaux et un délai de paquets simulé de 80 ms. Ils ne remplacent pas une partie entre deux PC via Internet/Steam et ne prouvent pas une égalité de FPS avec le solo. Aucun nouvel exécutable distribuable n’a été produit.
 
