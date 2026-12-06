@@ -1,5 +1,7 @@
 Explorer le jeu
 
+Construire la carte principale→
+Ateliers des arbres, palettes et neige→
 Bestiaire · les douze espèces→
 Nexus, salon, forts et galerie→
 Inventaire, outils et récolte→

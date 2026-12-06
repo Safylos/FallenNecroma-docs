@@ -1,0 +1,324 @@
+Fallen Necromer · Atelier de cartographie
+
+Construire la carte principale
+
+Commence par un chemin de 100 mètres entre la future base centrale et la lisière de la forêt. En le parcourant avec ton avatar, tu sauras où élargir le passage, adoucir la pente et placer le premier arbre.
+
+Guide pour Unreal Engine 5.8.2 sur Windows. Les libellés de l’éditeur sont en anglais. Le projet ouvre /Game/Maps/Monde/L_Monde_Biomes par défaut. À sa création, le terrain plat mesure 4 032 m de côté. En appuyant sur Play, tu prends directement les commandes de ton avatar au centre. Les emplacements des huit biomes sont des repères pour ton aménagement.
+
+Ouvrir la carte et retrouver le joueur
+
+État de départ du 2 décembre, avant l’ajout du ciel et des décors. La couche Dirt couvre le sol et l’éclairage provisoire permet de commencer à sculpter. (Images/Decembre_2026/Monde_Biomes_Depart.png)
+
+1. Dans Unreal Editor, clique sur Content Drawer en bas à gauche (raccourci Ctrl + Espace). Dans l’arborescence Content → Maps → Monde, double-clique sur L_Monde_Biomes. Lis le nom de l’onglet de niveau avant toute retouche. Le préfixe /Game/ correspond au dossier Content.
+
+2. Le Viewport est ta vue de travail. L’Outliner liste les objets placés, appelés acteurs. Details affiche les propriétés de la sélection. Rouvre un panneau fermé avec Window → Outliner ou Window → Details. Pour cadrer un acteur, sélectionne-le dans la liste, passe la souris sur la vue et presse F. Molette pour approcher, clic droit maintenu et souris pour regarder autour de toi.
+
+3. Ouvre Window → World Partition → World Partition Editor. Cette grille permet de charger une partie du monde pour la travailler. Trace un rectangle autour du centre avec le bouton gauche, puis clic droit dans la sélection → Load Region from Selection. Cherche Landscape dans l’Outliner. Le parent désigne le terrain entier et les LandscapeStreamingProxy ses morceaux. Un secteur absent de la vue peut simplement être déchargé.
+
+4. Repère le Player Start central (label Depart_Joueur) dans l’Outliner. Dans le menu à côté de Play, choisis Selected Viewport et Spawn Player At → Default Player Start. Clique sur Play, puis dans la vue. Vérifie que tu peux marcher, tourner la caméra et revenir au point de départ. Échap arrête cet essai, appelé Play In Editor (PIE).
+
+Si tu apparais ailleurs. Vérifie d’abord le réglage de départ et les éventuels autres Player Start. Window → World Settings → GameMode Override permet de lire la règle de jeu de ce niveau. Pendant PIE, F8 permet de libérer la caméra et d’inspecter dans l’Outliner le personnage réellement créé. La classe attendue est /Game/Avatar/Gameplay/Blueprints/BP_Avatar_Joueur. Si tu tombes, recharge le secteur central, contrôle la présence du sol sous le départ et sa collision.
+
+Lire les huit biomes et mesurer un trajet
+
+Illustration — Plan orienté nord en haut. Le Nexus central distribue les sentiers. La rivière descend du plateau enneigé, traverse la forêt à l’ouest et rejoint le lac au sud-ouest.
+Images/Decembre_2026/Monde_Plan_Biomes.jpg
+
+Ouvre le plan pour l’agrandir. Suis d’abord les traits ocre des sentiers. Les traits bleus indiquent l’eau. Les courbes de relief rapprochées signalent une pente forte.
+
+Nord en haut, est à droite. Dans le menu de la vue, passe de Perspective à Top. Repère le centre et la direction du futur plateau avant de placer les balises. Garde un repère de nord visible ou note ton axe dans l’Outliner. La carte mesure 4 032 m × 4 032 m, soit 2 016 m du centre au milieu d’un bord. La carte dessinée est une proposition de composition. Ses proportions imprimées ne donnent pas la longueur d’un sentier.
+
+Nord-ouest · Plateau enneigé Pars vers la forêt, repère le passage de la rivière, puis monte au plateau. Garde la source en amont.
+
+Nord · Montagnes Depuis le carrefour nord-ouest, fais plusieurs lacets jusqu’au col proposé pour le griffon. Depuis le col, retrouve le Nexus du regard.
+
+Nord-est · Volcan Depuis le Nexus, rejoins le site de métallurgie, puis monte au bord de la caldeira. Le dessin y propose le dragon.
+
+Ouest · Forêt des géants Vise les arbres les plus hauts, puis le franchissement du cours d’eau. Laisse la sortie du pont visible entre deux troncs.
+
+Est · Cimetière Suis la branche est jusqu’au groupe de tombes. Au premier embranchement, réserve une voie qui descend vers le désert.
+
+Sud-ouest · Zone aquatique Prends la branche basse de la forêt et longe la rivière jusqu’au lac. Le site du monstre se situe dans l’eau profonde.
+
+Sud · Champs Quitte la base vers le sud. Ouvre la vue entre les parcelles pour que la liaison des champs au désert reste lisible.
+
+Sud-est · Désert Rejoins-le par les champs ou le cimetière. Place une dune qui signale la jonction des deux routes et ménage un passage autour.
+
+Exercice d’échelle. Un mètre vaut 100 unités Unreal (cm). Dans Selection Mode → Add → Shapes → Cube, place deux cubes et saisis leurs coordonnées dans Details → Transform → Location. Une différence de 10 000 sur un seul axe horizontal donne 100 m. Conserve leur hauteur au niveau du sol. En vue orthographique, fais glisser le bouton du milieu entre deux points pour en mesurer l’écart. Pour un sentier sinueux, additionne les segments ou chronomètre la marche.
+
+Repère de durée. À une allure d’exemple de 5 m/s, 100 m prennent 20 s et 1 km prend 3 min 20 s en ligne droite. Fais l’aller puis le retour avec la même allure dans PIE. Note le temps réel, les détours et le premier endroit où tu perds la sortie de vue.
+
+Construire une première parcelle de 100 m
+
+Choisis la sortie ouest du Nexus vers la forêt, près du départ. Le blockout est la version en volumes simples qui sert à juger les distances et la circulation. Tu dois pouvoir corriger le chemin en quelques gestes.
+
+1. Charge la région de ce trajet. Fais un point de retour selon la rubrique Sauvegarder et reprendre. Pose les deux cubes repères à 100 m de distance. Renomme leurs labels dans l’Outliner avec F2, par exemple « Départ » et « Lisière ».
+
+2. Entre eux, marque les bords d’une piste d’essai de 4 m de large avec des cubes fins. Pour un cube standard de 1 m, Scale de 4 sur un axe lui donne 4 m sur cet axe. Sélectionne un cube et emploie W pour déplacer, E pour tourner, R pour redimensionner. Garde les balises hors de la voie.
+
+3. Marque un coude avec un gros rocher provisoire, une légère montée et une ouverture entre deux futurs arbres. Depuis le départ, regarde à hauteur de joueur. Depuis le coude, tu dois pouvoir choisir la sortie suivante sans ouvrir le plan.
+
+4. Lance PIE, parcours les 100 m à pied puis en course, retourne-toi au coude et pivote la caméra à cet endroit. Si tu heurtes un bord ou perds tout repère, déplace d’abord un seul volume. Recommence le même aller-retour avant de poser des plantes.
+
+Fin de la première séance. Deux repères mesurés, une piste praticable dans les deux sens et un défaut corrigé suffisent. Pour la séance suivante, garde la même parcelle afin de comparer le relief, la terre et la végétation sur un trajet connu.
+
+Sculpter le relief par calques
+
+Le Landscape est une grille de hauteurs. Il convient aux pentes, vallées et lits de rivière. Une grotte ou une roche en surplomb demande aussi un maillage 3D. Un Edit Layer conserve une contribution au relief ou à sa peinture. Son œil permet de comparer deux états.
+
+1. Passe en Landscape Mode (Shift + 2), puis choisis Sculpt. Si tu vois seulement Create, recharge la région et sélectionne le Landscape existant. Dans Edit Layers, repère le calque de base Sol et le calque vide Sculpture. Pour isoler cet exercice, ajoute au-dessus un calque de sculpture avec + ou le menu contextuel de la liste, renomme-le Relief_Lisiere et sélectionne-le. Si aucun calque éditable n’est disponible, vérifie le Landscape et son état avant d’intervenir sur la base.
+
+2. Avec Sculpt, prends une brosse large et douce, puis baisse Tool Strength (essaie 0,1). Brush Size règle la portée, Brush Falloff la douceur des bords. Fais quelques clics courts pour élever une butte. Maintiens Shift en sculptant pour creuser à côté.
+
+3. Avec Smooth, passe une seule fois sur la cassure en travers du chemin. Avec Flatten, commence le trait à la hauteur désirée pour aménager un petit palier. Pour rejoindre deux niveaux, utilise Ramp, pose ses deux points, règle largeur et atténuation puis clique sur Add Ramp.
+
+4. Masque puis réaffiche Relief_Lisiere avec l’œil. La butte doit disparaître et revenir. Réactive le calque, lance PIE et monte puis descends la pente sans sauter. Corrige le sommet si la caméra voit soudain à travers le sol ou si la capsule accroche une marche.
+
+À l’échelle du monde, place d’abord le plateau, les cols et la cuvette du lac. Laisse un corridor bas pour l’eau entre le plateau enneigé, la forêt et la zone aquatique. Garde les petits accidents de terrain pour les bords du sentier.
+
+Peindre une piste en terre
+
+Trois éléments se rencontrent ici. L’Edit Layer mémorise tes coups de pinceau. Chaque Target Layer désigne une surface que le matériau sait afficher, par exemple Grass ou Dirt. L’asset Layer Info décrit cette cible et son mode de mélange. Peindre de la terre change la surface visible. Sculpter change la hauteur sous les pieds.
+
+1. Dans l’Outliner, sélectionne le Landscape parent. Dans Details → Landscape Material, relève le matériau déjà affecté. Le pack fournit SoStylized/Environment/Landscape/Materials/MI_Landscape. Le Landscape utilise son instance locale /Game/Maps/Monde/Materiaux/MI_Monde_Biomes. Une instance de matériau permet de modifier les réglages pour la carte sans changer le matériau maître.
+
+2. Dans Landscape Mode → Paint → Target Layers, repère les cibles. Depuis UE 5.5, si la liste est vide, utilise Create Layers From Assigned Materials (repère l’infobulle dans la barre des cibles). Puis affecte dans le sélecteur de chaque ligne le Layer Info correspondant du dossier SoStylized/Environment/Landscape, par exemple LL_Grass pour Grass et LL_Dirt pour Dirt. Vérifie les noms de cibles de l’instance active avant d’associer roche, neige ou sable.
+
+3. Sur un terrain vierge destiné à une base herbeuse, clic droit sur la cible Grass → Fill Layer. Cette action remplit la couche sur tout le terrain concerné. Le terrain livré est entièrement peint en Dirt. Pour cet exercice, conserve-la. Choisis Grass et peins deux bandes de part et d’autre du passage. La bande de terre entre les deux dessine déjà le chemin.
+
+4. Sélectionne la cible Dirt, une brosse douce et une faible intensité. Redessine les bords trop droits de la piste en empiétant légèrement sur l’herbe peinte. Garde un centre continu. En cas d’erreur immédiate, Ctrl + Z. Sors du mode Landscape, puis vérifie la largeur depuis la caméra du joueur.
+
+Sol noir ou damier. Attends la compilation des shaders, puis vérifie le matériau du parent, la présence des cibles, leurs Layer Info et la base peinte. Si une seule parcelle devient grise après l’ajout d’une couche, regarde Window → Output Log pour une erreur de compilation du matériau. Ne lance pas un remplissage général pour réparer un seul morceau.
+
+Faire reprendre à l’herbe la couleur du sol
+
+Une Runtime Virtual Texture (RVT) transmet des informations du terrain aux matériaux voisins. Ici, une texture donne notamment la couleur du sol, l’autre sa hauteur. Chaque texture a besoin d’un volume qui indique la zone du monde couverte. Commence en recherchant les volumes existants dans l’Outliner.
+
+Le Landscape écrit Deux sorties dans Draw in Virtual Textures.
+
+Les volumes délimitent Un volume pour la couleur, un pour la hauteur.
+
+Les matériaux lisent L’herbe prend une teinte locale et la roche se fond au contact du sol.
+
+1. Dans Edit → Project Settings → Engine → Rendering, recherche Virtual Texture Support. Le support est actif dans le projet. Enable virtual texture on texture import est désactivé pour les futurs imports. Les champs de distance et le stencil nécessaires à l’eau sont également actifs. Un changement de ce réglage touche le projet entier et peut demander un redémarrage et une compilation de shaders. Vérifie le réglage de la copie de travail avant de le changer.
+
+2. Sélectionne le Landscape parent → Details → Virtual Texture → Draw in Virtual Textures. Dans les entrées manquantes, choisis RVT_Landscape et RVT_LandscapeHeight. Ces deux assets se trouvent dans SoStylized/Environment/Landscape/Textures. Évite d’ajouter deux fois la même entrée.
+
+3. Si les volumes sont absents, utilise Create Volumes dans ce panneau. Autre accès si le bouton manque, Place Actors puis recherche Runtime Virtual Texture Volume. Pour chaque volume, contrôle Virtual Texture, affecte le Landscape parent à Bounds Align Actor et clique sur Set Bounds. En vues Top puis latérale, vérifie que la boîte couvre les bords prévus et les hauteurs du terrain. Sous World Partition, un ajustement sur une petite région chargée mérite un contrôle particulier des limites.
+
+4. Sur la parcelle, peins une tache verte à côté de la terre. Compare deux touffes qui lisent la RVT. Vérifie en PIE et près d’un bord de volume. Une teinte qui se perd au même endroit suggère un problème de couverture.
+
+Si l’herbe est rose, grise ou tachée
+
+Vérifie dans cet ordre que le sol est déjà peint, que le parent écrit dans les deux RVT, que chaque volume lit le bon asset et que sa boîte contient la zone. Après une sculpture, refais Set Bounds, attends la mise à jour et compare avec PIE. Des taches colorées fixes peuvent aussi provenir de la carte de couleurs de démonstration. Dans une instance dédiée à cette carte, essaie de désactiver UseColorMap? et compare le même point.
+
+Planter une lisière et raccorder une falaise
+
+Herbe automatique et herbe placée
+
+1. Double-clique sur l’instance de matériau utilisée par le Landscape. Recherche AutoGrass?. Ce réglage est désactivé sur le terrain livré. Pour limiter l’exercice à la parcelle, peins d’abord Grass sur quelques mètres dans la copie de travail, puis active AutoGrass sur son instance dédiée. Coche la case de surcharge et règle la valeur. Le réglage du matériau s’applique à toute la surface qui l’utilise. Compare une zone de Grass et une de Dirt, en laissant le temps aux touffes d’apparaître. LG_Grass, dans Environment/Landscape, porte notamment la densité des variétés automatiques. Modifier cet asset partagé affecterait toutes ses utilisations.
+
+2. Pour couvrir une corniche de roche à la main, passe en Foliage Mode (Shift + 3). Depuis SoStylized/Environment/FoliageTypes, glisse FT_Grass_NoRVT dans la palette, coche ce type seul et active le filtre Static Meshes. Peins sur le dessus de la corniche. Cette herbe garde sa teinte même si le sol situé plusieurs mètres en dessous est en terre. Active le filtre Landscape pour revenir au terrain.
+
+Arbres, rochers et petites plantes
+
+1. Place à la main un arbre repère et un rocher qui indiquent la sortie. Pour le reste, ajoute à la palette quelques Foliage Types, par exemple FT_BirchTree1 et FT_BushLight1. En mode Single, un clic place un sujet. En mode Paint, une brosse en place plusieurs. Sélectionne seulement les types à peindre. Erase permet de retirer les instances sélectionnées dans la brosse.
+
+2. Fais deux groupes de trois à cinq arbres de part et d’autre du chemin, puis laisse une clairière. Dans une copie du type de feuillage, essaie une Scale X uniforme de 0,85 à 1,15, une rotation aléatoire sur la verticale et un angle d’alignement au sol limité pour les troncs. Density règle le nombre recherché et Radius l’espacement minimal entre instances du même type. Ajoute les fougères près des roches et compare depuis le chemin.
+
+3. Pour une falaise, glisse par exemple SM_CliffClassic1 depuis SoStylized/Environment/Rocks/Classic. Enfonce légèrement sa base dans le terrain. Cherche VT Blend dans une instance de matériau de roche compatible, affectée au rocher. Active la surcharge dédiée, puis compare le pied de falaise avec et sans mélange. Une RVT couleur et une hauteur bien alignées rendent cette transition lisible. Ajuste la largeur du raccord ou le niveau de détail de la RVT si l’instance les expose. Le dessus de la roche doit conserver son caractère.
+
+4. Pour donner une paroi rocheuse au Landscape lui-même, regarde AutoCliff? dans son instance. Auto Cliff Start et Auto Cliff Fade règlent l’apparition suivant la pente et la transition. Peins ou sculpte une pente d’essai, change un seul réglage et observe-la de profil.
+
+Teste le passage. En PIE, traverse les herbes, contourne un tronc, puis tourne la caméra entre l’arbre et le joueur. Recherche Collision Presets dans le Foliage Type et inspecte la collision du Static Mesh. Une grosse roche ou un tronc devrait bloquer le canal Pawn si le chemin doit les contourner. Un buisson souple peut laisser passer. Le canal Camera commande séparément la réaction de la caméra. Essaie Ignore sur le feuillage fin si le cadrage bondit, puis vérifie aussi la visée près du tronc.
+
+Comparer les arbres et créer une variante
+
+Pour choisir les arbres d’une lisière, garde un exemplaire d’origine en A et essaie tes idées en B. La galerie du 6 décembre 2026 rassemble 144 modèles du pack SoStylized. Sur les 129 qui ont un matériau de feuilles compatible, tu peux essayer 22 formes et choisir deux couleurs. Les 15 autres gardent leur aspect d’origine.
+
+Pour chercher rapidementSur le PC du projet, ouvre Saved/CodexTools/VisibiliteArbres06/Galerie/Feuillages.html dans Chrome ou Edge. Garde les dossiers atelier3d et vues à côté de la page. Si elle était déjà ouverte, recharge-la avec Ctrl + R.
+
+Pour vérifier le matériau du jeuDans Unreal Editor, ouvre Tools → Atelier des arbres ou saisis AtelierArbres.Ouvrir dans la console. Ce panneau fait partie du projet. Les essais dans les deux ateliers laissent la carte et les originaux intacts.
+
+Ce guide public montre les manipulations. Les modèles, leurs textures et la galerie interactive restent sur le PC de développement. Les valeurs de départ correspondent au pack, même si un arbre de la carte a déjà été personnalisé.
+
+Premier essai en deux minutes
+
+- Dans Parcourir, choisis A, cherche KnotwoodTree03 et clique sur sa miniature. Clique sur Copier A vers B. Les hauteurs sont indiquées en mètres. Comme chaque arbre est cadré séparément, deux silhouettes de même taille à l’écran peuvent avoir des hauteurs très différentes.
+
+- En B, clique sur Automne. Observe la répartition des teintes avant de changer la forme dans Feuillage. Tu peux aussi sélectionner B puis Feuillages à gauche et parcourir les miniatures avec les flèches. Certaines feuilles couvrent mal les branches d’une autre espèce.
+
+- Glisse sur B pour le tourner, zoome à la molette et déplace le cadrage avec Maj + glisser. A reste fixe. Double-clique pour recadrer B. Le bouton en haut à droite agrandit la vue. Recadrer A et B réinitialise les deux caméras.
+
+- La galerie démarre de jour, sans brouillard. Passe en Jour et nuit pour juger si les deux silhouettes restent lisibles. Les deux éclairages du même côté partagent le cadrage.
+
+- Donne un nom à l’essai, par exemple « Lisière ouest · automne », puis clique sur Enregistrer avant de changer de modèle. Recharge-le en A ou B. Dans Sauvegarde et import, exporte la liste en JSON pour la retrouver dans un autre navigateur. Le fichier contient tes choix. Il ne crée aucun matériau Unreal.
+
+[Image : Même Knotwood en A et B. Le témoin vert permet de juger les teintes automnales.] Images/Decembre_2026/Arbres_Comparaison.jpg
+
+La forme de feuille reste identique. Seule la palette change. Clique sur l’image pour lire les réglages.
+
+Choisir une palette ou composer ses propres couleurs
+
+La première pastille règle Main Color, la seconde Gradient Color. Clique sur une pastille ou saisis un code hexadécimal sRGB. Le matériau détermine la répartition des couleurs. Dans la galerie, le mélange dépend surtout de la hauteur du feuillage. Les courbes, textures de couleur et dégradés liés à la position dans le monde peuvent donner un résultat différent dans Unreal.
+
+Printemps #2B7544 → #C0DE5C · Vert forêt et jeunes pousses.
+
+Automne #8C0049 → #E4DC24 · Bordeaux et jaune doré.
+
+Cuivre #722B1D → #F79B38 · Brun rouge et orange.
+
+Lilas #462772 → #EC9EEF · Violet et rose.
+
+Hiver #5A7D92 → #DDF3FB · Bleu ardoise et blanc glacé du matériau MI_PineLeaves_Snow.
+
+Retour au pack « Couleurs du pack » conserve la forme choisie. « Feuillage d’origine » rétablit aussi la forme. Les deux retirent la neige ajoutée.
+
+Obtenir des arbres enneigés
+
+Pour une silhouette chargée de neige, active Neige du pack dans la liste des arbres. Les deux premiers modèles, SM_PineSnowCover01 et SM_PineSnowCover02, possèdent des volumes de neige. Tourne autour du pin pour voir leur épaisseur. Clique à nouveau sur le filtre pour retrouver le catalogue complet.
+
+Pour essayer l’hiver sur un autre arbre, sélectionne la palette Hiver. Le curseur Neige ajoutée simule un dépôt sur les surfaces exposées. Il démarre à 50 % sur les autres modèles compatibles et à 0 % sur ces deux pins. Ramène-le à zéro pour juger le dégradé seul. La neige intégrée au modèle reste visible. La variante mémorise le curseur. Pour obtenir ce dépôt supplémentaire dans le jeu, il faudra le recréer dans le matériau ou ajouter une géométrie adaptée.
+
+[Image : Knotwood avec neige simulée à gauche et pin couvert de neige du pack à droite.] Images/Decembre_2026/Arbres_Hiver.jpg
+
+À gauche, essai sur un feuillu. À droite, la neige du pin reste visible avec le curseur à zéro.
+
+Passer de l’aperçu à la carte
+
+Captures Unreal donne accès à 5 964 images calculées dans le moteur, de jour et de nuit, avec la forme choisie et les couleurs du pack. Tes teintes reviennent quand tu repasses en 3D. Si WebGL 2 est indisponible, les captures restent consultables. Pour vérifier tes propres couleurs sous l’éclairage du moteur, reproduis-les dans l’atelier Unreal.
+
+[Image : Panneau Atelier des arbres dans Unreal avec deux exemplaires du même modèle.] Images/Decembre_2026/Arbres_Unreal.jpg
+
+Dans le panneau Unreal, les deux vues tournent ensemble. La galerie HTML permet de les orienter séparément.
+
+- Dans la galerie, clique sur Copier les réglages. Colle-les dans tes notes. Relève le modèle, le numéro de l’emplacement des feuilles, le matériau, les deux textures et les couleurs. Garde la valeur de neige simulée comme indication visuelle.
+
+- Dans le Content Drawer, retrouve le matériau indiqué. Crée une copie dans ton dossier de travail, par exemple MI_Feuilles_Lisiere_Automne. Une instance de matériau hérite des calculs de son parent et te laisse modifier les paramètres exposés. Modifier une instance partagée change tous les objets qui l’utilisent.
+
+- Dans la copie, coche les paramètres à remplacer. LeafTexture découpe la silhouette des feuilles. Subsurface Texture intervient dans la lumière transmise. Reporte la paire indiquée. Pour les couleurs, utilise le champ Hex sRGB du sélecteur et conserve l’opacité. Si la galerie propose MI_RedMapleLeaves, pars de ce matériau pour obtenir les deux teintes sur une essence qui utilise une autre méthode de coloration.
+
+- Enregistre la copie. Place un arbre d’essai, sélectionne-le dans la scène et affecte la copie à l’emplacement de feuillage dans Details → Materials. Conserve l’écorce et les éventuelles couches de neige. Lance Play, approche-toi puis éloigne-toi lentement avant de planter toute la forêt.
+
+Comprendre un arbre qui change ou disparaît au loin
+
+La galerie montre le LOD 0, la version détaillée. Dans le jeu, un niveau de détail ou LOD allège le modèle lorsqu’il occupe moins de place à l’écran. Le seuil Screen Size dépend du cadrage. Il ne correspond pas à une distance fixe en mètres. Désélectionne l’arbre pour éviter que le contour orange masque sa couleur.
+
+- Le tronc se couvre de feuilles ou la couleur saute. Double-clique sur le maillage et passe manuellement de LOD 0 à LOD 1 puis LOD 2. Dans Sections, vérifie quel matériau recouvre chaque partie. Le Knotwood d’automne testé utilise deux matériaux de près et un matériau combiné au LOD 2. Poser le masque des feuilles sur ce dernier peut découper le tronc. Sur une copie, conserve un matériau combiné compatible avec sa texture et harmonise ses couleurs. Reviens à LOD Auto pour contrôler la transition.
+
+- Les feuilles pâlissent progressivement. Garde un LOD fixe pour isoler le problème. Compare la lumière, le brouillard et les petites versions de la texture utilisées à distance, appelées mipmaps. Si les feuilles fines s’effacent mais que le tronc reste, inspecte aussi le masque d’opacité.
+
+- Tout l’arbre disparaît. Vérifie les distances de visibilité de l’acteur ou les valeurs Cull Distance du type de feuillage peint. Si un secteur entier disparaît, regarde le chargement de World Partition. Pour tester un arbre repère placé individuellement, sélectionne son acteur dans l’Outliner et cherche Is Spatially Loaded dans Details. Décocher cette option le soustrait au chargement par proximité, sous réserve de ses couches de données. Les autres limites de rendu restent actives.
+
+Les LandscapeStreamingProxy sont des portions du même terrain. L’éditeur peut en décharger une partie pour limiter la mémoire utilisée. Pour un panorama, garde quelques silhouettes importantes et étudie les HLOD, des représentations simplifiées de groupes d’objets lointains, avant de maintenir toute la forêt chargée.
+
+Faire réagir le feuillage à l’avatar
+
+Une Material Parameter Collection partage quelques valeurs entre plusieurs matériaux. Le pack emploie SoStylized/Materials/MPC_PlayerInfo. La position du joueur déplace les brins à proximité. La fonction du pack MF_Occlusion utilise cette même position pour estomper le feuillage qui masque le joueur depuis la caméra.
+
+1. Dans le Content Drawer, ouvre SoStylized/Demo/Pawn/BP_ThirdPersonCharacter comme exemple de lecture. Dans l’Event Graph, recherche IsPlaying et Position. Ouvre aussi la collection pour voir les listes Scalar Parameters (un nombre) et Vector Parameters (plusieurs composantes).
+
+2. La carte possède déjà le relais Interaction_Vegetation dans l’Outliner. Il active IsPlaying et transmet la position du joueur local à chaque image. Tu peux peindre ton premier buisson et passer directement à l’essai de l’étape 4. Pour un branchement d’essai dans une copie de travail, conserve le graphe existant du personnage. Sur le chemin de Event BeginPlay du joueur local, appelle Set Scalar Parameter Value avec Collection = MPC_PlayerInfo, Parameter Name = IsPlaying, Value = 1. Choisis la version du nœud qui affiche le champ Collection.
+
+3. Sur Event Tick ou dans la mise à jour de position déjà en place, branche Get Actor Location vers Set Vector Parameter Value, même collection, paramètre Position. Transmets X, Y, Z dans R, G, B si l’éditeur demande une conversion en couleur. Pour plusieurs joueurs, passe par Is Locally Controlled afin que chaque vue lise son propre avatar. Une collection globale au monde demande une solution spécifique pour deux vues locales en écran partagé.
+
+4. Dans la copie, clique Compile, puis Save. Entre dans un buisson compatible, recule, puis fais une orbite de caméra derrière un arbre. Attends deux effets distincts, le pliage des brins aux pieds et l’atténuation des feuilles devant le personnage. Le tronc doit encore avoir la collision choisie. Si tout se passe près de l’origine, inspecte la valeur de Position pendant que le joueur s’éloigne. Si la caméra avance brusquement, reviens au canal Camera.
+
+Le texte de l’auteur appelle un nœud vectoriel pour IsPlaying. Pour cette valeur unique, suis le type de la collection du pack installé et le nœud scalaire du personnage de démonstration. Ce branchement concerne l’apparence locale du feuillage. Le relais est propre à cette carte. Tu peux examiner son graphe dans Maps/Monde/Blueprints/BP_Interaction_Vegetation.
+
+Régler le jour, la nuit et un abri
+
+Si la carte contient déjà le ciel du pack, conserve-le et passe aux réglages de durée ou à la rotation du trou noir. La mise en place ci-dessous décrit le départ avec l’éclairage provisoire.
+
+1. Dans l’Outliner, recherche Sky, DirectionalLight, SkyLight et PostProcess. Identifie d’abord qui éclaire déjà le monde. Dans SoStylized/Maps/Sky/Overview_Sky, tu peux observer les exemples après avoir enregistré ton niveau. Reviens ensuite à la carte de travail.
+
+2. Sur ta copie de travail, repère les trois acteurs Soleil_Provisoire, Lumiere_Ciel_Provisoire et Atmosphere_Provisoire. Sélectionne-les dans l’Outliner et retire-les de la copie lorsque tu passes au ciel complet du pack. Pour un premier essai isolé, glisse Environment/Sky/PRESETS/BP_StylizedSky_Classic à l’origine et assure-toi qu’un seul système éclaire la scène. Si elle devient trop claire, isole les lumières doublées dans la copie et compare en PIE.
+
+3. Sélectionne l’acteur du ciel. Dans Details, règle Day Length, Night Length et Start Time. Les durées sont en secondes. Essaie 60 s de jour et 30 s de nuit. Observe l’ombre d’un cube fixe pendant un cycle de 90 s, puis rétablis les durées voulues. Un chemin de nuit doit rester repérable à la lisière.
+
+4. Dans la rubrique météo du ciel, choisis un temps statique et compare DA_Weather_Clear à DA_Weather_Rain dans Environment/Sky/Weather. Avance légèrement Start Time puis reviens à sa valeur si l’aperçu ne s’actualise pas. Essaie ensuite le cycle dynamique avec un épisode de pluie. Garde le temps statique pour les mesures comparatives.
+
+5. Pose un toit d’essai, puis glisse BP_WeatherKillVolume du dossier Environment/Sky sous le toit. Utilise Transform → Scale de l’acteur pour que la boîte englobe le volume intérieur. Sur le ciel, recherche Use Weather Kill Volumes?. Lance la pluie et marche du chemin à l’abri puis dehors. Les particules doivent cesser à l’intérieur et réapparaître dehors. Si la pluie disparaît devant la porte, réduis l’emprise de la boîte.
+
+Ce volume agit sur les particules météo du pack. Écoute aussi la pluie et regarde le sol humide depuis l’abri pour juger séparément les ambiances sonores et les matériaux.
+
+Incliner le trou noir dans le ciel
+
+Dans la configuration du 3 décembre, BP_StylizedSky_Classic utilise l’emplacement de la lune pour afficher le trou noir. Si le ciel est déjà présent, garde cet acteur et vérifie son champ Moon Material avant de suivre l’exercice de mise en place du ciel.
+
+- Dans l’Outliner, sélectionne le ciel et vérifie que Moon Material désigne MI_Trou_Noir. Tu peux aussi ouvrir cette instance dans Content → Maps → Monde → Materiaux.
+
+- Déplie 0 Inclinaison, coche Rotation (degres) et essaie 35. Observe le disque, puis compare avec 0. Le curseur va de −180 à +180 degrés. Enregistre la valeur qui te convient.
+
+- Le parent M_Astre_Inclinable fait pivoter les coordonnées de l’image autour de son centre. L’astre conserve sa place dans le ciel. Pour voir le disque de profil, il faudrait une autre représentation. Pour changer l’image, examine Body Texture sur une copie. La bande étoilée du fond se règle séparément dans le ciel.
+
+[Image : Le disque du trou noir après une rotation de 35 degrés dans le ciel du projet.] Images/Decembre_2026/Monde_Astre_35.jpg
+
+Essai à 35°. Le réglage agit uniquement sur l’image du trou noir.
+
+Relier le lac, la rivière et la cascade
+
+Sur le plan, suis la rivière du plateau enneigé jusqu’au sud-ouest. Construis d’abord une petite portion près d’une berge. La sculpture dessine le lit, le plan d’eau dessine la surface et les effets dessinent l’écume.
+
+1. Lac. Creuse une cuvette avec Landscape → Sculpt, puis adoucis une berge avec Smooth. Glisse SoStylized/Environment/Water/Blueprints/BP_StylizedWater dans la cuvette. Laisse la surface horizontale et ajuste Location Z pour couper la berge à la ligne voulue. Règle le nombre et la taille des tuiles pour couvrir le lac. Augmente la résolution des tuiles seulement si les vagues proches restent trop anguleuses.
+
+2. Rivière. Trace un lit avec une pente douce. Place BP_StylizedRiver du même dossier, sélectionne sa spline (ligne guidée par des points), puis un point terminal. Alt + glisser sa flèche de déplacement ajoute un point. Descends les points peu à peu vers le lac, règle la largeur et raccorde le débouché. Des courbes larges évitent les pincements de maillage en virage. SoStylized/Maps/Water/Tutorial_Rivers fournit un exemple à ouvrir séparément.
+
+3. Cascade. Entre deux niveaux, place un élément tel que SM_Waterfall1 dans Environment/Water/Waterfalls. Oriente le haut dans le sens du courant, ajuste la hauteur jusqu’au bassin et place NS_WaterfallSplash au pied. Feather Edges, si proposé sur l’eau adjacente, adoucit le raccord. Regarde-le depuis l’amont, depuis la rive et de côté pour repérer les jours entre les surfaces.
+
+4. Essai au bord. En PIE, approche à pied, balaie la ligne d’eau avec la caméra, passe sur un pont et vérifie le passage le long de la rive. Le lac peut fournir un effet sous-marin si Underwater Post Processing est actif. Règle sa profondeur pour éviter qu’un éventuel passage sous le lac prenne la teinte sous-marine. La rivière à spline du pack ne fournit ni cet effet ni les particules de rides d’interaction du lac. Une surface visible ne suffit pas à donner la nage au joueur.
+
+Si l’eau semble incorrecte. En cas de vague aplatie, contrôle la RVT de hauteur et la couverture de sa boîte. Pour l’écume, contrôle Generate Mesh Distance Fields dans Project Settings → Rendering. Pour le sous-marin, contrôle Custom Depth-Stencil Pass → Enabled with Stencil et teste en PIE. L’auteur signale en UE 5.8 un décalage entre stencil et vagues déplacées. Si tu reproduis précisément cette ligne plate, compare dans une copie de l’instance _Stencil le réglage Blend Mode proposé par l’auteur (Opaque ). Garde les mêmes vagues et le même point de vue pour vérifier l’effet.
+
+Mesurer le coût sur le même trajet
+
+Un budget se décide en millisecondes par image. Par exemple, viser 60 images/s donne environ 16,7 ms par image, et 30 images/s donne 33,3 ms. Choisis une cible pour l’essai sur ta machine. Un chiffre relevé dans l’éditeur dépend aussi de la fenêtre et des outils ouverts.
+
+1. Garde les repères de la parcelle. Fixe l’heure, la météo, la résolution de la fenêtre, le niveau de qualité (Engine Scalability Settings ) et le mode PIE. Note ces réglages. Laisse finir compilation et chargements. Fais un aller pour amorcer le rendu.
+
+2. Ouvre la console du jeu avec sa touche assignée, saisis stat unit, puis stat fps. Si la disposition du clavier rend la console inaccessible, ouvre Window → Output Log et utilise la ligne de commande avec le monde PIE actif. Frame indique le temps total, Game le travail du fil de jeu, Draw celui du rendu côté CPU et GPU celui de la carte graphique. Ces travaux se chevauchent.
+
+3. Fais trois fois le même trajet au même rythme. Depuis Départ, regarde vers la Lisière, traverse le coude, tourne-toi vers le Nexus, puis reviens. Au même repère, note les ms habituelles et le pic le plus visible. Si une secousse ne survient qu’à la première traversée de cellule, consigne séparément ce premier passage.
+
+4. Ajoute une seule famille d’objets, par exemple les buissons, puis refais les trois passages. Si GPU augmente surtout face à un massif, réduis d’abord sa densité, sa portée d’affichage (Cull Distance ) ou les ombres des petites plantes dans une variante. Un LOD est une version simplifiée d’un objet à distance. Vérifie depuis le virage que les arbres gardent leur silhouette et que les herbes disparaissent progressivement.
+
+5. Si Game augmente, compare le nombre d’acteurs animés et les collisions actives. Si Draw augmente, compare le nombre d’objets et de matériaux distincts. Reviens au réglage précédent si le coût reste pareil et que le chemin semble plus pauvre. L’eau et la météo se mesurent ensuite à part, avec la même caméra.
+
+Fiche à recopier. Date, matériel et résolution · trajet et allure · heure et météo · variante de densité · Game / Draw / GPU / Frame au coude (ms) · pire pic (ms) · défaut visuel observé. Garde une ligne avant et une ligne après chaque changement.
+
+Sauvegarder et reprendre après une erreur
+
+1. Avant la première retouche, sors de PIE. Dans File → Save All, relis la liste des paquets et enregistre la carte et ses dépendances de travail. Les acteurs World Partition peuvent être stockés dans des fichiers externes. Une copie isolée du.umap est donc insuffisante.
+
+2. Fais un point de retour identifiable avec le système de versions ou la sauvegarde de travail du projet. Inclus le niveau, ses acteurs et objets externes (__ExternalActors__ et __ExternalObjects__ s’il y en a), ainsi que les instances de matériaux et Layer Info propres au monde que tu vas modifier. Note l’heure et le périmètre. Pour un essai du pack, travaille dans la copie de qualification existante quand elle est libre.
+
+3. Après une erreur de pinceau récente, utilise Ctrl + Z. Pour repérer un ancien coup de sculpture, masque son Edit Layer et compare avant de l’effacer. Si le niveau ne montre plus un secteur, recharge d’abord sa région dans World Partition.
+
+4. Après une fermeture imprévue, lis la proposition de récupération d’autosave au redémarrage. Vérifie la date et les fichiers concernés. Si une restauration depuis un point de retour est nécessaire, ferme le niveau, conserve l’état défectueux à part et restaure le lot cohérent dans la copie de travail. Rouvre la carte, recharge la parcelle et contrôle le départ, les deux marques, la peinture et la collision de la butte en PIE.
+
+Avant de passer au biome suivant. Tu dois pouvoir rouvrir le niveau, retrouver la lisière depuis le Nexus, faire l’aller-retour sans accroc et expliquer quel réglage a changé le coût ou le cadrage. Conserve une vue prise au coude et ta fiche de mesure pour la prochaine parcelle.
+
+Retrouver un geste en vidéo
+
+Le tutoriel de démarrage de So Stylized montre le geste à l’écran. Pour les différences de l’outil de peinture depuis UE 5.5 et le comportement de l’eau en 5.8, consulte aussi le manuel écrit, rubriques Landscape Layers Not Appearing et Stylized Water Issues.
+
+• 0:00 · Réglages du projet (https://www.youtube.com/watch?v=oshOSfevP4Q&t=0s)
+
+• 1:10 · Installer le Landscape (https://www.youtube.com/watch?v=oshOSfevP4Q&t=70s)
+
+• 3:10 · Composer le monde (https://www.youtube.com/watch?v=oshOSfevP4Q&t=190s)
+
+• 4:53 · Interaction et occlusion du feuillage (https://www.youtube.com/watch?v=oshOSfevP4Q&t=293s)
+
+• 6:10 · Raccorder les matériaux par VT (https://www.youtube.com/watch?v=oshOSfevP4Q&t=370s)
+
+• 6:30 · Peindre l’herbe (https://www.youtube.com/watch?v=oshOSfevP4Q&t=390s)
+
+Manuel de l’auteur · So Stylized Environment Documentation (https://docs.google.com/document/d/147wCDvZg6-9jZNyqSxX-I_HQkE2tGINZIhyjc2QHirY/edit)
+
+Vidéo complémentaire · Ciel et météo (https://www.youtube.com/watch?v=aQh5plCS9_0) · Vidéo complémentaire · Eau (https://www.youtube.com/watch?v=gogSrC0xTdE)
+
+Epic Games · Landscape Paint Mode (https://dev.epicgames.com/documentation/en-us/unreal-engine/landscape-paint-mode-in-unreal-engine) · Epic Games · Virtual Texturing Settings and Properties (https://dev.epicgames.com/documentation/en-us/unreal-engine/virtual-texturing-settings-and-properties-in-unreal-engine)
+
+Le plan illustré donne les destinations proposées. Les exemples des dossiers SoStylized/Maps permettent de comparer un réglage du pack dans une autre scène. Les essais décrits ici sont à reproduire sur la carte de Fallen Necromer.
