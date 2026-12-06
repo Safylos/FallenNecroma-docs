@@ -4,8 +4,14 @@
     window.removeEventListener('message',first);
     const port=event.ports[0],files=new Map(event.data.files),urls=new Map();
     const storage={getItem:()=>event.data.saved,setItem:(key,value)=>{event.data.saved=value;port.postMessage({type:'save',value})}};
-    const file=(path)=>{const f=files.get(path);if(!f)throw Error('Ressource locale manquante · '+path);return f};
-    const imgurl=(path)=>{if(!urls.has(path))urls.set(path,URL.createObjectURL(file(path)));return urls.get(path)};
+    const waiting=new Map();let seq=0;
+    port.onmessage=e=>{const w=waiting.get(e.data?.id);if(!w)return;waiting.delete(e.data.id);if(e.data.error)w.no(Error(e.data.error));else w.ok(e.data.blob);};
+    const file=async(path)=>{if(event.data.online)return await new Promise((ok,no)=>{const id=++seq;waiting.set(id,{ok,no});port.postMessage({type:'asset',path,id})});const f=files.get(path);if(!f)throw Error('Ressource locale manquante · '+path);return f};
+    const assign=(el,path)=>{async function load(){
+      try{if(!urls.has(path))urls.set(path,file(path).then(f=>URL.createObjectURL(f)));el.src=await urls.get(path);}
+      catch{urls.delete(path);el.alt='Aperçu indisponible';el.dispatchEvent(new Event('error'));}
+    }
+    if(event.data.online&&el.loading==='lazy'&&'IntersectionObserver' in window){const obs=new IntersectionObserver(es=>{if(es.some(x=>x.isIntersecting)){obs.disconnect();load();}},{rootMargin:'180px'});obs.observe(el);}else load();};
     const split=(text,prefix,tail='')=>{
       const s=text.trim();
       if(!s.startsWith(prefix)||(tail&&!s.endsWith(tail)))throw Error('Format de données incompatible');
@@ -13,12 +19,12 @@
     };
     const dec=async(dir,id)=>{
       if(!/^[A-Za-z0-9_ -]+$/.test(id))throw Error('Référence invalide');
-      const value=split(await file(dir+'/'+id+'.js').text(),'receive('+JSON.stringify(id)+',',')');
+      const value=split(await (await file(dir+'/'+id+'.js')).text(),'receive('+JSON.stringify(id)+',',')');
       if(typeof value!=='string'||(dir==='images'?!/^data:image\/webp;base64,[A-Za-z0-9+/=]+$/.test(value):!/^[A-Za-z0-9+/=]+$/.test(value)))throw Error('Données de ressource invalides');
       return value;
     };
-    const tree=async(id)=>split(await file('atelier3d/'+id+'.js').text(),'window.Forest.register('+JSON.stringify(id)+',',');');
-    const blobText=async path=>file(path).text();
+    const tree=async(id)=>split(await (await file('atelier3d/'+id+'.js')).text(),'window.Forest.register('+JSON.stringify(id)+',',');');
+    const blobText=async path=>(await file(path)).text();
     const swap=document.getElementById('autreAtelier');if(swap)swap.onclick=e=>{e.preventDefault();port.postMessage({type:'switch'})};
     async function ask(question){
       const dlg=document.createElement('dialog'),msg=document.createElement('p'),ok=document.createElement('button'),no=document.createElement('button');
@@ -29,7 +35,7 @@
       const dlg=document.createElement('dialog'),area=document.createElement('textarea'),end=document.createElement('button');
       area.value=content;area.rows=7;area.readOnly=true;end.textContent='Fermer';dlg.append('Copie avec Ctrl+C',area,end);document.body.append(dlg);dlg.showModal();area.select();end.onclick=()=>{dlg.close();dlg.remove()};
     }
-    try{await start({storage,imgurl,dec,tree,blobText,split,ask,copyHelp});port.postMessage({type:'ready'})}
+    try{await start({storage,assign,dec,tree,blobText,split,ask,copyHelp});port.postMessage({type:'ready'})}
     catch(e){const msg='Impossible d’ouvrir cet atelier. '+e.message;document.body.replaceChildren(document.createTextNode(msg));port.postMessage({type:'error',message:e.message})}
   });
 })(async function(offline){
@@ -507,7 +513,7 @@ async function update(side){
  for(const l of lights()){
   const box=document.createElement('div'),label=document.createElement('span');box.className='view';label.textContent=l==='jour'?'Jour':'Nuit';
   const c=document.createElement(s.photo?'img':'canvas');box.append(c,label);views.append(box);
-  if(s.photo)c.src=offline.imgurl('captures/'+r.id+'-'+l+'.webp');
+  if(s.photo)offline.assign(c,'captures/'+r.id+'-'+l+'.webp');
   else{c.width=c.height=p.classList.contains('big')?960:640;c.dataset.light=l;c.setAttribute('aria-label',r.id+' · '+l);controls(c,side)}
  }
  if(s.photo)return;
@@ -515,7 +521,7 @@ async function update(side){
  catch(e){
   if(serial[side]!==token)return;
   console.error(e);p.querySelector('.caption').textContent=e.message+' Miniature de jour.';
-  const im=new Image();im.src=offline.imgurl('mini/'+r.id+'.webp');im.style.maxWidth='100%';views.replaceChildren(im)
+  const im=new Image();offline.assign(im,'mini/'+r.id+'.webp');im.style.maxWidth='100%';views.replaceChildren(im)
  }
 }
 function render(side){
@@ -538,7 +544,7 @@ function filter(){
  const list=$('#list');list.replaceChildren();list.scrollTop=0;
  for(const [r] of hits){
   const b=document.createElement('button'),im=new Image();im.loading='lazy';im.alt='';
-  im.src=offline.imgurl(photos?'captures/'+r.id+'-'+lights()[0]+'.webp':'mini/'+r.id+'.webp');
+  offline.assign(im,photos?'captures/'+r.id+'-'+lights()[0]+'.webp':'mini/'+r.id+'.webp');
   b.dataset.id=r.id;b.title=r.path;b.append(im,r.id.replace(/^(SM|BP|NS|NE|DA|MI|T|LL|LG)_/,''));list.append(b);
   b.onclick=()=>{
    const v=q.some(Boolean)&&r.variants.find(v=>q.every(w=>norm(v.path).includes(w)));

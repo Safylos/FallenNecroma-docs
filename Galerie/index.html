@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atelier des décors · Fallen Necromer</title><link rel="stylesheet" href="style.css">
+<title>Atelier des décors · Fallen Necromer</title><meta name="referrer" content="no-referrer"><script src="acces3d.js"></script><link rel="stylesheet" href="style.css">
 <meta name="description" content="Compare les décors SoStylized de Fallen Necromer, leurs variantes et les captures Unreal de jour et de nuit."></head>
 <body><a class="skip" href="#comparaison">Aller au comparateur</a>
 <header><div class="wrap head"><div class="mark" aria-hidden="true"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 41 16-25 8 13 9-19 17 31H3Zm8-2 9-14 5 8m5-4 5-10 5 9m-29 19h32"/><circle cx="10" cy="11" r="3"/></svg></div>
 <div><small>FALLEN NECROMER &nbsp; / &nbsp; ATLAS DU MONDE</small><h1>Atelier des décors</h1></div>
-<nav><a href="../Documentation/Fallen_Necromer/Construire_Map_Principale.html#atelier-decors">Mode d’emploi ↗</a><button type="button" id="local3d">Activer ma 3D locale</button></nav></div></header>
+<nav><a href="../Documentation/Fallen_Necromer/Construire_Map_Principale.html#atelier-decors">Mode d’emploi ↗</a><button type="button" id="web3d">Ouvrir mon atelier 3D</button><button type="button" id="local3d">Utiliser un dossier local</button><button type="button" id="forget3d" hidden>Oublier mon accès</button></nav></div></header>
 <main class="wrap"><div id="localstatus" role="status"></div>
 <div class="intro"><div><p class="over">COLLECTION SOSTYLIZED</p><p id="subtitle">Chargement du catalogue…</p></div>
 <div class="toolbar"><div class="seg" id="lights" aria-label="Éclairage"><button data-light="jour" aria-pressed="true">☀ Jour</button><button data-light="nuit" aria-pressed="false">☾ Nuit</button></div><button id="copy">Copier A vers B</button></div></div>
@@ -19,7 +19,7 @@
 <div class="savegrid"><input id="nom" maxlength="70" placeholder="Nom de ma comparaison" aria-label="Nom de ma comparaison"><button id="save">Enregistrer</button><select id="saved" aria-label="Comparaisons enregistrées"></select><button id="open">Charger</button></div>
 <details><summary>Importer et exporter mes comparaisons</summary><p>Le fichier JSON contient les choix de cette édition web.</p><button id="export">Exporter</button> <label class="file">Importer<input id="import" type="file" accept=".json,application/json"></label></details>
 <p id="info" role="status"></p></section></div></div>
-<footer><strong>À propos des aperçus</strong><p>Les vues tournantes sont préparées sur huit angles. Pour la météo et les effets, les images montrent des instants d’une simulation. Les captures Unreal sont des rendus fixes du moteur. Pour une rotation libre et des réglages continus, active la 3D avec les fichiers de ton atelier local.</p>
+<footer><strong>À propos des aperçus</strong><p>La galerie publique présente huit vues par décor. Pour tourner librement et retrouver les mêmes réglages que dans l’atelier local, ouvre ton lien personnel sur cet appareil. La page chargera les modèles à la demande. Les captures Unreal restent des images fixes. Le bouton « Utiliser un dossier local » reste disponible.</p>
 <a href="https://www.fab.com/listings/f8b6394b-ce09-46b3-94f6-212d95804fff">Pack original · So Stylized ↗</a></footer>
 </main><template id="panel"><article class="card panel"><div class="panelhead"><b class="badge"></b><div><p class="over family"></p><h2 class="name"></h2></div></div>
 <div class="scene" tabindex="0" role="group"><div class="pix"></div><small class="stamp"></small><span class="meter"></span></div>

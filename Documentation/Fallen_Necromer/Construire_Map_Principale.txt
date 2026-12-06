@@ -136,7 +136,7 @@ Teste le passage. En PIE, traverse les herbes, contourne un tronc, puis tourne l
 Essayer les rochers, falaises, plantes, eaux et ciels
 
 Atelier des décors en ligne — https://safylos.github.io/FallenNecroma-docs/Galerie/
-Compare deux fiches, leurs vues tournantes, leurs variantes et les captures Unreal de jour ou de nuit. Pour les réglages libres, active la 3D locale et sélectionne le dossier de ta galerie.
+Compare deux fiches, leurs vues tournantes, leurs variantes et les captures Unreal de jour ou de nuit. Ouvre ton lien personnel une fois sur cet appareil. La page GitHub ouvrira ensuite ton atelier 3D sans dossier à sélectionner, avec les orbites A et B indépendantes, les matériaux et les variantes du studio local. Le bouton « Ouvrir mon atelier 3D » permet aussi de saisir le code personnel.
 
 Depuis la galerie des arbres, clique sur Tous les décors. Tu peux aussi ouvrir directement Saved/CodexTools/VisibiliteArbres06/Galerie/Decors/index.html sur le PC du projet. Cet atelier fonctionne dans le navigateur. Il ne demande aucune modification de la carte.
 
@@ -178,7 +178,7 @@ Pour chercher rapidementSur le PC du projet, ouvre Saved/CodexTools/VisibiliteAr
 
 Pour vérifier le matériau du jeuDans Unreal Editor, ouvre Tools → Atelier des arbres ou saisis AtelierArbres.Ouvrir dans la console. Ce panneau fait partie du projet. Les essais dans les deux ateliers laissent la carte et les originaux intacts.
 
-Dans la galerie publique des arbres, sélectionne « Formes des feuilles · Unreal » ou « Palettes et variantes » pour comparer les rendus. Les modèles et textures du pack restent sur le PC de développement. https://safylos.github.io/FallenNecroma-docs/Galerie/?a=SM_KnotwoodTree03&b=SM_PineSnowCover01 Les valeurs de départ correspondent au pack, même si un arbre de la carte a déjà été personnalisé.
+Dans la galerie publique des arbres, sélectionne « Formes des feuilles · Unreal » ou « Palettes et variantes » pour comparer les rendus. Les vues publiques sont accessibles à tous. Le lien 3D personnel ouvre les modèles et doit rester privé. https://safylos.github.io/FallenNecroma-docs/Galerie/?a=SM_KnotwoodTree03&b=SM_PineSnowCover01 Les valeurs de départ correspondent au pack, même si un arbre de la carte a déjà été personnalisé.
 
 Premier essai en deux minutes
 
