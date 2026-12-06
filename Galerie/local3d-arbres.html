@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="fr">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src blob: data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'"><link rel="stylesheet" href="local3d-arbres.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arbres SoStylized · Fallen Necromer</title>
+
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand">
+<svg aria-hidden="true" width="54" height="66" viewBox="0 0 54 66" fill="none" stroke="#ffce82" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 60Q27 44 36 9M25 38Q4 36 5 16Q24 20 25 38ZM17 50Q28 32 50 37Q39 55 17 50ZM32 22Q22 10 41 2Q44 16 32 22ZM25 38 12 24M17 50 41 40"/>
+</svg>
+<div><div class="eyebrow">Fallen Necromer &nbsp; / &nbsp; SoStylized</div><h1>Arbres et feuillages</h1></div></div>
+<p class="modeNote">Vérifie tes variantes dans l’éditeur.<strong>Unreal → Tools → Atelier des arbres</strong></p>
+<a class="otherGallery" id="autreAtelier" href="#">Tous les décors →</a>
+</div></header>
+<main class="wrap">
+<div class="bar" id="compare">
+<div><b id="total"></b><p>Modèles du pack · LOD 0 · Sans brouillard</p></div>
+<div class="row">
+<div class="group" role="group" aria-label="Éclairage des deux vues" id="lights">
+<button data-value="jour">☀ Jour</button><button data-value="nuit">☾ Nuit</button><button data-value="duo">Jour et nuit</button>
+</div>
+<button id="copy">Copier A vers B</button><a class="jump" href="#library">Miniatures ↓</a>
+</div></div>
+<div class="studio">
+<div class="group" id="mode" role="group" aria-label="Type d’aperçu"><button data-value="3d">Atelier 3D</button><button data-value="photo">Captures Unreal</button></div>
+<button id="home">Recadrer A et B</button><p class="hint" id="instructions"></p>
+</div>
+<div class="layout">
+<aside id="library" aria-label="Miniatures">
+<div class="row"><h2>Parcourir</h2><a class="jump" href="#compare">Comparer ↑</a></div>
+<div class="row"><b>Modifier</b><div class="group" role="group" aria-label="Côté à modifier" id="target"><button data-value="A">A</button><button data-value="B">B</button></div></div>
+<div class="group" id="kind" role="group" aria-label="Miniatures à afficher"><button data-value="trees">Arbres</button><button data-value="leaves">Feuillages</button></div>
+<button id="winter" aria-pressed="false">❄ Neige du pack</button>
+<label class="sr" for="search">Rechercher dans les miniatures</label><input id="search" type="search" autocomplete="off">
+<small id="count" role="status"></small>
+<small>Utilise ← et → pour parcourir les miniatures du côté choisi.</small>
+<div id="grid" aria-label="Résultats" role="group"></div>
+</aside>
+<section aria-label="Comparaison des arbres">
+<div id="panels"></div>
+<footer class="hint">Chaque sélection d’arbre retrouve le feuillage du pack Fab. Le studio recadre chaque modèle pour le montrer en entier. Compare les hauteurs indiquées pour juger de l’échelle. Sur la carte, les modifications locales, la lumière et les niveaux de détail peuvent changer le rendu.</footer>
+</section></div>
+<p class="sr" id="status" role="status"></p>
+<noscript>Active JavaScript pour parcourir les rendus locaux.</noscript>
+</main>
+<dialog id="zoom" aria-labelledby="caption">
+<div class="row modalbar"><b id="caption"></b><div class="row"><button id="magnify" aria-pressed="false">Zoom ×2</button><button id="close" autofocus>Fermer</button></div></div>
+<div id="large" tabindex="0" aria-label="Aperçu agrandi"></div>
+</dialog>
+<!--MOTEUR3D-->
+
+<script src="local3d-arbres.js"></script></body>
+</html>

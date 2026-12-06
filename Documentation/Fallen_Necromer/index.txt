@@ -1,7 +1,7 @@
 Explorer le jeu
 
 Construire la carte principale→
-Galerie des décors · rochers, eau, ciel et effets→
+Galerie des décors · rochers, eau, ciel et effets — https://safylos.github.io/FallenNecroma-docs/Galerie/
 Ateliers des arbres, palettes et neige→
 Bestiaire · les douze espèces→
 Nexus, salon, forts et galerie→

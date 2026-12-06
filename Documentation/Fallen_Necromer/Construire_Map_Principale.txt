@@ -135,6 +135,9 @@ Teste le passage. En PIE, traverse les herbes, contourne un tronc, puis tourne l
 
 Essayer les rochers, falaises, plantes, eaux et ciels
 
+Atelier des décors en ligne — https://safylos.github.io/FallenNecroma-docs/Galerie/
+Compare deux fiches, leurs vues tournantes, leurs variantes et les captures Unreal de jour ou de nuit. Pour les réglages libres, active la 3D locale et sélectionne le dossier de ta galerie.
+
 Depuis la galerie des arbres, clique sur Tous les décors. Tu peux aussi ouvrir directement Saved/CodexTools/VisibiliteArbres06/Galerie/Decors/index.html sur le PC du projet. Cet atelier fonctionne dans le navigateur. Il ne demande aucune modification de la carte.
 
 Le catalogue rassemble 848 fiches dans 20 familles, dont 672 modèles 3D. Les 523 variantes de peinture sont regroupées sous leurs modèles. Une recherche par nom exact, par exemple FT_BushAutumn1, permet de sélectionner directement la variante. Les essais personnels ajoutés dans les dossiers du pack sont exclus.
@@ -175,7 +178,7 @@ Pour chercher rapidementSur le PC du projet, ouvre Saved/CodexTools/VisibiliteAr
 
 Pour vérifier le matériau du jeuDans Unreal Editor, ouvre Tools → Atelier des arbres ou saisis AtelierArbres.Ouvrir dans la console. Ce panneau fait partie du projet. Les essais dans les deux ateliers laissent la carte et les originaux intacts.
 
-Ce guide public montre les manipulations. Les modèles, leurs textures et la galerie interactive restent sur le PC de développement. Les valeurs de départ correspondent au pack, même si un arbre de la carte a déjà été personnalisé.
+Dans la galerie publique des arbres, sélectionne « Formes des feuilles · Unreal » ou « Palettes et variantes » pour comparer les rendus. Les modèles et textures du pack restent sur le PC de développement. https://safylos.github.io/FallenNecroma-docs/Galerie/?a=SM_KnotwoodTree03&b=SM_PineSnowCover01 Les valeurs de départ correspondent au pack, même si un arbre de la carte a déjà été personnalisé.
 
 Premier essai en deux minutes
 

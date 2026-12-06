@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src blob: data:; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'"><link rel="stylesheet" href="local3d-studio.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Décors SoStylized · Fallen Necromer</title>
+
+</head>
+<body>
+<header><div class="bar"><div><small>FALLEN NECROMER &nbsp; / &nbsp; SOSTYLIZED</small><h1>Atelier des décors</h1></div><a id="autreAtelier" href="#">← Atelier des arbres</a></div></header>
+<main>
+<div class="bar toolbar">
+ <div class="group" aria-label="Éclairage"><button data-light="jour" aria-pressed="true">☀ Jour</button><button data-light="nuit">☾ Nuit</button><button data-light="deux">Les deux</button></div>
+ <div class="group"><button id="copy">Copier A vers B</button><button id="home">Recadrer A et B</button><button id="motion">Pause</button></div>
+ <details id="backup"><summary>Sauvegarde et import</summary><p>Les essais restent dans ce navigateur. Exporte un fichier pour les conserver ailleurs. L’import ajoute les essais sans remplacer les tiens.</p><button id="export">Exporter en JSON</button> <label class="button">Importer<input type="file" id="import" accept=".json"></label></details>
+</div>
+<div class="layout">
+ <aside>
+  <h2>Catalogue</h2>
+  <label>Placer la sélection en <button data-target="A">A</button> <button data-target="B">B</button></label>
+  <input type="search" id="search" placeholder="Rechercher un décor, un FT, un chemin…" aria-label="Rechercher">
+  <select id="family" aria-label="Famille"><option value="">Toutes les familles</option></select>
+  <button id="photos" aria-pressed="false">Parcourir les captures Unreal</button>
+  <small id="count"></small><div id="list"></div>
+ </aside>
+ <article id="A"></article><article id="B"></article>
+</div>
+<p class="hint">Glisse pour tourner la vue, utilise la molette pour zoomer et Maj + glisser pour déplacer le cadre. Double-clique pour recadrer. Sur une illustration, glisser déplace la scène.</p>
+<details class="help"><summary>Origine des aperçus et limites</summary>
+<p>Les modèles utilisent la géométrie du premier niveau de détail du pack. Chaque vue adapte le cadrage à la taille du sujet. Compare les dimensions indiquées pour connaître l’échelle. Le rendu local simplifie les matériaux, les masques, les couleurs du monde, les ombres et le vent. Les captures Unreal disponibles montrent le modèle d’origine en studio, sans tes changements, sans brouillard et hors du contexte de la carte.</p>
+<p>Les variantes FT reprennent le modèle et les matériaux de peinture. Certaines changent seulement les règles de placement dans Unreal. Les mélanges de matériaux, teintes, dépôts et mouvements du navigateur sont des essais visuels. Vérifie leur transposition dans Unreal. La page ne modifie aucun asset.</p>
+<p>Les terrains sont des échantillons sur relief synthétique. Les plans d’eau utilisent un maillage représentatif. Le ciel utilise des courbes échantillonnées et des nuages du pack. La météo, les particules, les secousses et les effets sous-marins sont illustrés. Les simulations ne reproduisent ni Niagara, ni les Blueprints, ni le brouillard de scène. Les cartes, collisions, volumes de contrôle, sons et ressources internes ne constituent pas des décors séparés.</p>
+</details>
+<output id="notice" role="status"></output>
+</main>
+<template id="panel">
+ <div class="bar title"><button class="letter"></button><div><small class="family"></small><h2></h2></div><button class="expand" title="Agrandir ou réduire">⛶</button></div>
+ <div class="views"></div><p class="caption"></p>
+ <div class="group tools"><button class="out" aria-label="Réduire le zoom">−</button><button class="in" aria-label="Augmenter le zoom">+</button><button class="resetCam">Recadrer</button><button class="photo">Capture Unreal</button></div>
+ <p class="dimensions"></p><div class="edit"></div>
+ <div class="group"><button class="reset">Valeurs du pack</button><button class="refs">Copier les réglages</button></div>
+ <details><summary>Références Unreal et réglages</summary><pre></pre></details>
+ <div class="save"><label>Nom de l’essai<input class="name" maxlength="90" placeholder="Ex. falaise sous la neige"></label><button class="saveBtn">Enregistrer</button></div>
+ <div class="save"><select class="saved" aria-label="Essais enregistrés"></select><button class="load">Charger</button><button class="del">Retirer</button></div>
+</template>
+
+<script src="local3d-studio.js"></script></body></html>

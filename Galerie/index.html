@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atelier des décors · Fallen Necromer</title><link rel="stylesheet" href="style.css">
+<meta name="description" content="Compare les décors SoStylized de Fallen Necromer, leurs variantes et les captures Unreal de jour et de nuit."></head>
+<body><a class="skip" href="#comparaison">Aller au comparateur</a>
+<header><div class="wrap head"><div class="mark" aria-hidden="true"><svg viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="1.5"><path d="m3 41 16-25 8 13 9-19 17 31H3Zm8-2 9-14 5 8m5-4 5-10 5 9m-29 19h32"/><circle cx="10" cy="11" r="3"/></svg></div>
+<div><small>FALLEN NECROMER &nbsp; / &nbsp; ATLAS DU MONDE</small><h1>Atelier des décors</h1></div>
+<nav><a href="../Documentation/Fallen_Necromer/Construire_Map_Principale.html#atelier-decors">Mode d’emploi ↗</a><button type="button" id="local3d">Activer ma 3D locale</button></nav></div></header>
+<main class="wrap"><div id="localstatus" role="status"></div>
+<div class="intro"><div><p class="over">COLLECTION SOSTYLIZED</p><p id="subtitle">Chargement du catalogue…</p></div>
+<div class="toolbar"><div class="seg" id="lights" aria-label="Éclairage"><button data-light="jour" aria-pressed="true">☀ Jour</button><button data-light="nuit" aria-pressed="false">☾ Nuit</button></div><button id="copy">Copier A vers B</button></div></div>
+<div class="layout"><aside class="card" id="bibli"><div class="title"><h2>Catalogue</h2><span id="found"></span></div>
+<label for="query">Rechercher un décor</label><input id="query" type="search" placeholder="Nom, famille, référence FT…" autocomplete="off">
+<label for="family">Famille</label><select id="family"><option value="">Toutes les familles</option></select>
+<div class="sideRow"><span>Afficher dans</span><div class="seg" id="target"><button data-to="A" aria-pressed="true">A</button><button data-to="B" aria-pressed="false">B</button></div></div>
+<div id="items" class="items" aria-label="Décors"></div></aside>
+<div id="comparaison"><div id="panels"></div>
+<section class="collection card"><div><p class="over">SÉLECTION PERSONNELLE</p><h2>Mes comparaisons</h2><p>Garde les deux décors, leurs réglages et l’éclairage dans ce navigateur.</p></div>
+<div class="savegrid"><input id="nom" maxlength="70" placeholder="Nom de ma comparaison" aria-label="Nom de ma comparaison"><button id="save">Enregistrer</button><select id="saved" aria-label="Comparaisons enregistrées"></select><button id="open">Charger</button></div>
+<details><summary>Importer et exporter mes comparaisons</summary><p>Le fichier JSON contient les choix de cette édition web.</p><button id="export">Exporter</button> <label class="file">Importer<input id="import" type="file" accept=".json,application/json"></label></details>
+<p id="info" role="status"></p></section></div></div>
+<footer><strong>À propos des aperçus</strong><p>Les vues tournantes sont préparées sur huit angles. Pour la météo et les effets, les images montrent des instants d’une simulation. Les captures Unreal sont des rendus fixes du moteur. Pour une rotation libre et des réglages continus, active la 3D avec les fichiers de ton atelier local.</p>
+<a href="https://www.fab.com/listings/f8b6394b-ce09-46b3-94f6-212d95804fff">Pack original · So Stylized ↗</a></footer>
+</main><template id="panel"><article class="card panel"><div class="panelhead"><b class="badge"></b><div><p class="over family"></p><h2 class="name"></h2></div></div>
+<div class="scene" tabindex="0" role="group"><div class="pix"></div><small class="stamp"></small><span class="meter"></span></div>
+<div class="tools"><button class="prev" title="Vue précédente" aria-label="Vue précédente">←</button><button class="play">Lecture</button><button class="next" title="Vue suivante" aria-label="Vue suivante">→</button><button class="zoom">Agrandir</button></div>
+<label>Type d’aperçu<select class="mode"></select></label><div class="subblock"><label class="subLabel"></label><select class="sub"></select></div>
+<p class="hint"></p><details><summary>Référence Unreal et dimensions</summary><code class="path"></code><p class="size"></p><p class="ft"></p></details></article></template>
+<dialog id="large"><div class="title"><h2 id="caption"></h2><button id="close">Fermer</button></div><div id="bigScene" tabindex="0" class="scene"><div class="pix"></div></div><div class="tools"><button id="bigPrev">← Précédente</button><span id="bigCount"></span><button id="bigNext">Suivante →</button></div></dialog>
+<script src="catalogue.js"></script><script src="interface.js"></script><script defer src="local3d.js"></script></body></html>
